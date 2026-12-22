@@ -15,3 +15,7 @@ The bibliographic catalogue contains 494 records: 370 mapped reports, 82 other a
 Supported explicit filters are combined by intersection. Unanswered fields do not create filters. Goal, model preference and practical preferences are not converted into unobserved report labels. Repeated mentions within one report count once. Multi-label category totals can exceed the number of reports. Missing fields remain missing, not zero and not evidence of non-use.
 
 The source workbook, JSON bundle, code and functional tests are included in the prepared software archive. Article PDFs are excluded. The companion review and technical paper are manuscripts, not published sources with fabricated journal or DOI metadata. Citation details must be updated to their real publication status when available.
+
+## English interface
+
+Version 0.4.0 adds a local English display catalogue with 394 entries and an optional Turkish view. The original report-data bundle is byte-for-byte unchanged. Translation does not independently validate provisional annotations. Original source excerpts remain separate from the translated interface.
