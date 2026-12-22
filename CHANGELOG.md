@@ -1,5 +1,15 @@
 # Release history
 
+## 0.5.0 — 2026-12-22
+
+- Neutral device ordering by nominal target-pair state, then model name; family frequencies no longer break ties.
+- Explicitly selected model separated from automatic ordering.
+- Bilingual 45-entry rule catalogue with author-policy/source distinctions and downloadable JSON.
+- Three loadable developer-defined example plans and complete acceptance traces.
+- Positive-code coverage and scoped zero-result explanations.
+- Exported catalogue version and applied rule IDs.
+- 750 engine/acceptance checks, 27 browser workflows and eight language checks passed; no new participant or user study.
+
 ## 0.4.0 — 2026-12-22
 
 - English default interface with an optional Turkish view and persistent language choice.
