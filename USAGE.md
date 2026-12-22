@@ -1,26 +1,24 @@
-# Kullanım / Usage
+# Using EEG Method Planner v0.4.0
 
-1. **Amaç:** Araştırma temasını seçin. İsterseniz analiz hedefini ve ilgili elektrot çiftini belirleyin.
-2. **Deney:** Görevi, karşılaştırma desenini, sunum ortamını, postürü ve EEG'nin hangi evrede analiz edileceğini belirtin. Bilmediğiniz alanları açık bırakın.
-3. **Veri:** Ham sinyal, kanal özellikleri veya üretici indislerinden hangisine erişebileceğinizi belirleyin. Yazılım ve çalışma ortamı tercihlerinizi ekleyebilirsiniz.
-4. **Cihaz:** Cihaz ailesi örneklerini ve nominal model profillerini karşılaştırın. Gerekli kanallar, montaj ve veri dışa aktarımı için açık koşulları okuyun.
-5. **Analiz:** Arşivdeki yazılım, özellik, model, çıktı ve özbildirim anımlarını inceleyin. Matris hücreleri ilgili kaynak kesişimini açar.
-6. **Plan:** Hedef çıktı, kanal kapsamı, platform seçenekleri ve doğrulama koşullarını kaynaklarıyla değerlendirin. JSON planı ve CSV kaynak listesini indirin; isterseniz Yazdır ile PDF oluşturun.
+Open https://bahadircertel.github.io/EEG-method-planner/. The default language is English. The top-right selector offers Turkish without clearing your answers.
 
-## İlk deneme
+1. **Aim:** Select a research theme. Optionally choose an analytical goal and frontal electrode pair.
+2. **Experiment:** Specify task, comparison design, presentation, posture and the phase in which EEG will be analyzed. Leave unknown fields open.
+3. **Data:** Distinguish raw signals, exported channel features and proprietary indices. Add software/environment preferences if known.
+4. **Device:** Compare device families and nominal model profiles. Read channel, montage and data-access conditions.
+5. **Analysis:** Explore software, feature, model, output-role and self-report mentions. Matrix cells open the relevant source intersection.
+6. **Plan:** Inspect targets, channels, conditional platforms, unresolved decisions and sources. Download a JSON plan or CSV bibliography, or print to PDF.
 
-Yeni planda 370 rapor görünür. Aydınlatma/renk/pencere/açıklık teması 85 rapor getirir. Frontal alfa asimetrisi hedefi ve F3/F4 çiftini belirlemek, kaynak kümesini otomatik daraltmadan kanal koşullarını gösterir. Yürüme seçimi tek başına yeterli değildir; EEG'nin görev sırasında mı, ayrı evrede mi analiz edileceği de belirtilir.
+## Try a scenario
 
-## Sonuçları okuma
+A fresh plan shows 370 reports. The light/color/window/openness theme returns 85. Choosing frontal alpha asymmetry and F3/F4 adds channel checks without silently narrowing the report subset. Wayfinding plus walking during the main EEG task returns 18 reports.
 
-- Yüzdeleri paydalarıyla okuyun. Bir rapor birden fazla tema veya yöntem koduna sahip olabilir.
-- Raporlanmayan bir özellik, uygulanmadı anlamına gelmez.
-- Ayrıntılı yöntem anımları arşivden türetilmiş ön kodlardır. Kaynak penceresindeki bağlamı kontrol edin.
-- Cihaz ailesi sıklığı ile belirli bir modelin teknik özelliklerini ayrı değerlendirin.
-- Model özellikleri güncel ürün nesli, lisans ve veri aktarımı açısından ayrıca doğrulanmalıdır.
-- Örneklem medyanı önerilen katılımcı sayısı değildir.
-- Sıfır eşleşmede alternatif filtreler görünür; uygulama seçimlerinizi kendiliğinden değiştirmez.
+## Interpret the results
 
-## English summary
+Read percentages with their denominators. A report may have several themes or codes. Missing coding does not establish non-use. The fine-grained method annotations are provisional archive-derived codes; inspect their source context. Device-family frequency is separate from nominal model specifications and actual experimental performance. Observed sample sizes do not prescribe a new study's sample size.
 
-The six steps are aim, experiment, data access, device, analysis and plan. Leave unknown fields open, inspect source contexts and read every percentage with its denominator. Export the plan and matched bibliography to retain the exact selections. Technical conditions require verification in the intended experiment. The tool does not clean EEG, train classifiers or calculate a study's required sample size.
+Original archive excerpts and bibliographic source text retain their original language; translated controls and explanations are a separate display layer. Canonical report identifiers and filter values remain unchanged across languages. JSON exports retain these values and add readable display labels. Bibliography search accepts case/accent variations.
+
+## Local use and storage
+
+Open the downloaded `index.html` in a current browser for offline operation. External DOI/source links need internet access. Selections are stored in this browser; **New plan** resets them. The tested application workflows do not upload selections to an application server.
