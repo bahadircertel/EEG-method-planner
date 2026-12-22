@@ -1,5 +1,16 @@
 # Release history
 
+## 0.4.0 — 2026-12-22
+
+- English default interface with an optional Turkish view and persistent language choice.
+- English controls, method/device explanations, chart labels, conditional checks and downloadable outputs.
+- Canonical values and report identifiers retained across languages; original archive excerpts kept in their original language.
+- Case/accent-insensitive bibliography search, including uppercase English queries.
+- Unchanged 370-report data bundle; 710 engine regression checks passed, browser checks at five widths, eight language-related checks and a 46-state UI audit.
+- English companion manuscript, native tables and original figures prepared separately.
+
+The application URL remains unchanged. DOI registration for an archived release is pending. V04 labels on document deliveries and software version 0.4.0 describe different versioning layers.
+
 ## 0.3.0 — 2026-12-22
 
 - Public GitHub Pages deployment of the single-file EEG Method Planner prototype.
