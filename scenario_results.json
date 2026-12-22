@@ -1,0 +1,799 @@
+{
+  "version": "0.5.0",
+  "design": "Developer-defined acceptance scenarios evaluated against the existing coded archive; no human participants, expert agreement, device performance or decision-quality outcome.",
+  "checks": 30,
+  "failed": 0,
+  "scenarios": [
+    {
+      "id": "S1",
+      "answers": {
+        "topic": "L",
+        "goal": "faa",
+        "pair": "F3/F4",
+        "dataAccess": "raw",
+        "experience": "python",
+        "profile": "EMOTIV Insight",
+        "task": "viewing",
+        "design": "within"
+      },
+      "expected_count": 85,
+      "actual_count": 85,
+      "matchedReportIds": [
+        "ARCH11755",
+        "R00055",
+        "R00978",
+        "R01492",
+        "ARCH07302",
+        "ARCH06785",
+        "R01675",
+        "ARCH06860",
+        "ARCH09177",
+        "R00213",
+        "ARCH05810",
+        "ARCH06407",
+        "S11",
+        "R01777",
+        "R01758",
+        "R01509",
+        "S09",
+        "ARCH11718",
+        "R01194",
+        "R01677",
+        "S05",
+        "ARCH04980",
+        "ARCH10647",
+        "ARCH10684",
+        "S10",
+        "ARCH09137",
+        "ARCH04620",
+        "ARCH04897",
+        "R01393",
+        "ARCH04795",
+        "ARCH05425",
+        "R01512",
+        "ARCH03838",
+        "R01935",
+        "ARCH03775",
+        "R01541",
+        "ARCH04380",
+        "HAM010",
+        "R01347",
+        "ARCH03625",
+        "R01966",
+        "ARCH03786",
+        "R01139",
+        "ARCH02230",
+        "R01360",
+        "ARCH02400",
+        "HAM007",
+        "ARCH02343",
+        "ARCH10650",
+        "R01464",
+        "R01406",
+        "R01396",
+        "ARCH02647",
+        "ARCH11629",
+        "N10",
+        "ARCH02765",
+        "R01522",
+        "R01540",
+        "ARCH11641",
+        "ARCH02019",
+        "ARCH02272",
+        "ARCH01462",
+        "EK1252",
+        "ARCH11721",
+        "ARCH00971",
+        "ARCH01252",
+        "ARCH01786",
+        "R01743",
+        "R01329",
+        "HAM003",
+        "ARCH10613",
+        "HAM002",
+        "N07",
+        "N17",
+        "EK1253",
+        "ARCH00919",
+        "ARCH01474",
+        "ARCH01437",
+        "ARCH09446",
+        "N09",
+        "ARCH09784",
+        "R01633",
+        "ARCH01448",
+        "ARCH10618",
+        "ARCH11742"
+      ],
+      "notices": [
+        {
+          "id": "goal-not-frequency-filter",
+          "text": "Ölçüm hedefi, görev, deney deseni ve yazılım tercihi yöntem koşullarını düzenler; 370 raporun tamamında aynı ayrıntıyla kodlanmadıkları için kullanım yüzdelerinin filtresi değildir."
+        }
+      ],
+      "requirements": [
+        {
+          "id": "within",
+          "text": "Koşul sırası, tekrar, yorgunluk ve taşıma etkilerini planlayın; kişi içi bağımlılığı analizde koruyun.",
+          "sources": []
+        }
+      ],
+      "platforms": [
+        {
+          "name": "MNE-Python",
+          "status": "Tercihle uyumlu aday",
+          "text": "Kayıt formatının okuyucusu, olaylar ve kanal konumları kontrol edilirse açık bir iş akışı kurulabilir; her cihaz modeli için otomatik uyumluluk doğrulanmadı.",
+          "sources": [
+            "EK1243",
+            "MNE-DOC"
+          ]
+        },
+        {
+          "name": "EEGLAB",
+          "status": "Ham veriyle koşullu aday",
+          "text": "Kayıt formatının yerel veya eklentiyle aktarımı, olaylar ve kanal bilgisi kontrol edilmeli; MATLAB/çalışma ortamına erişim ayrıca değerlendirilir.",
+          "sources": [
+            "EK1223",
+            "EEGLAB-DOC"
+          ]
+        }
+      ],
+      "profile_checks": [
+        {
+          "name": "EMOTIV EPOC X",
+          "check": "pair-present",
+          "familyReports": 23
+        },
+        {
+          "name": "ANT Neuro eego sports",
+          "check": "montage-check",
+          "familyReports": 1
+        },
+        {
+          "name": "B-Alert X10",
+          "check": "montage-check",
+          "familyReports": 0
+        },
+        {
+          "name": "BioSemi ActiveTwo Mk2",
+          "check": "montage-check",
+          "familyReports": 2
+        },
+        {
+          "name": "Bitbrain Versatile EEG 32",
+          "check": "montage-check",
+          "familyReports": 2
+        },
+        {
+          "name": "Brain Products LiveAmp 32",
+          "check": "montage-check",
+          "familyReports": 4
+        },
+        {
+          "name": "EMOTIV Flex 2",
+          "check": "montage-check",
+          "familyReports": 23
+        },
+        {
+          "name": "g.tec g.Nautilus Research 32",
+          "check": "montage-check",
+          "familyReports": 5
+        },
+        {
+          "name": "g.tec Unicorn Hybrid Black",
+          "check": "montage-check",
+          "familyReports": 5
+        },
+        {
+          "name": "Magstim EGI GES 400",
+          "check": "montage-check",
+          "familyReports": 3
+        },
+        {
+          "name": "mBrainTrain SMARTING PRO",
+          "check": "montage-check",
+          "familyReports": 0
+        },
+        {
+          "name": "Neuroelectrics Enobio 8",
+          "check": "montage-check",
+          "familyReports": 3
+        },
+        {
+          "name": "Neuroelectrics Enobio 32",
+          "check": "montage-check",
+          "familyReports": 3
+        },
+        {
+          "name": "Neuroscan SynAmps RT",
+          "check": "montage-check",
+          "familyReports": 3
+        },
+        {
+          "name": "OpenBCI Cyton",
+          "check": "montage-check",
+          "familyReports": 0
+        },
+        {
+          "name": "OpenBCI Cyton + Daisy",
+          "check": "montage-check",
+          "familyReports": 0
+        },
+        {
+          "name": "Wearable Sensing DSI-24",
+          "check": "montage-check",
+          "familyReports": 2
+        },
+        {
+          "name": "EMOTIV Insight",
+          "check": "pair-absent",
+          "familyReports": 23
+        },
+        {
+          "name": "Muse 2",
+          "check": "pair-absent",
+          "familyReports": 4
+        },
+        {
+          "name": "Muse S Gen 2",
+          "check": "pair-absent",
+          "familyReports": 4
+        },
+        {
+          "name": "NeuroSky MindWave Mobile (eski model)",
+          "check": "pair-absent",
+          "familyReports": 5
+        }
+      ],
+      "relaxations": [
+        {
+          "key": "topic",
+          "value": "L",
+          "count": 370
+        }
+      ],
+      "appliedRuleIds": [
+        "goal:faa",
+        "within",
+        "goal-not-frequency-filter",
+        "data-path:raw",
+        "policy:profile-order",
+        "policy:montage-check"
+      ],
+      "checks": [
+        {
+          "criterion": "expected report count",
+          "passed": true
+        },
+        {
+          "criterion": "report IDs match a separate coded-record scan",
+          "passed": true
+        },
+        {
+          "criterion": "declared inputs retained",
+          "passed": true
+        },
+        {
+          "criterion": "required experimental reminders",
+          "passed": true
+        },
+        {
+          "criterion": "required notices",
+          "passed": true
+        },
+        {
+          "criterion": "exported matched IDs and source version",
+          "passed": true
+        },
+        {
+          "criterion": "fixed EPOC X target pair present",
+          "passed": true
+        },
+        {
+          "criterion": "Insight and Muse 2 pair absent",
+          "passed": true
+        },
+        {
+          "criterion": "conditional raw-data platforms",
+          "passed": true
+        },
+        {
+          "criterion": "presentation and phase remain open",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S2",
+      "answers": {
+        "topic": "W",
+        "task": "wayfinding",
+        "posture": "walking",
+        "window": "during",
+        "goal": "erp",
+        "dataAccess": "raw",
+        "experience": "python",
+        "design": "within"
+      },
+      "expected_count": 18,
+      "actual_count": 18,
+      "matchedReportIds": [
+        "R01008",
+        "R01948",
+        "S01",
+        "ARCH07303",
+        "EK1229",
+        "R01959",
+        "R00910",
+        "EK1227",
+        "ARCH09340",
+        "R02559",
+        "R01942",
+        "R01933",
+        "ARCH11621",
+        "R00122",
+        "ARCH09543",
+        "ARCH02287",
+        "ARCH11723",
+        "ARCH09595"
+      ],
+      "notices": [
+        {
+          "id": "goal-not-frequency-filter",
+          "text": "Ölçüm hedefi, görev, deney deseni ve yazılım tercihi yöntem koşullarını düzenler; 370 raporun tamamında aynı ayrıntıyla kodlanmadıkları için kullanım yüzdelerinin filtresi değildir."
+        }
+      ],
+      "requirements": [
+        {
+          "id": "walking",
+          "text": "Yürüyüşte temas kararlılığı, hareket/kas artefaktı, kayıt kaybı ve olay/konum eşlemesi pilotta ölçülmeli. Kablosuz cihaz adı tek başına yeterli değildir.",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "id": "wayfinding",
+          "text": "İpucu, karar ve geçiş zamanlarını; rota süresi/hatasını ve gerçek hareketi ayrı kaydedin.",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "id": "within",
+          "text": "Koşul sırası, tekrar, yorgunluk ve taşıma etkilerini planlayın; kişi içi bağımlılığı analizde koruyun.",
+          "sources": []
+        }
+      ],
+      "platforms": [
+        {
+          "name": "MNE-Python",
+          "status": "Tercihle uyumlu aday",
+          "text": "Kayıt formatının okuyucusu, olaylar ve kanal konumları kontrol edilirse açık bir iş akışı kurulabilir; her cihaz modeli için otomatik uyumluluk doğrulanmadı.",
+          "sources": [
+            "EK1243",
+            "MNE-DOC"
+          ]
+        },
+        {
+          "name": "EEGLAB",
+          "status": "Ham veriyle koşullu aday",
+          "text": "Kayıt formatının yerel veya eklentiyle aktarımı, olaylar ve kanal bilgisi kontrol edilmeli; MATLAB/çalışma ortamına erişim ayrıca değerlendirilir.",
+          "sources": [
+            "EK1223",
+            "EEGLAB-DOC"
+          ]
+        }
+      ],
+      "profile_checks": [
+        {
+          "name": "ANT Neuro eego sports",
+          "check": "unchecked",
+          "familyReports": 3
+        },
+        {
+          "name": "B-Alert X10",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "BioSemi ActiveTwo Mk2",
+          "check": "unchecked",
+          "familyReports": 1
+        },
+        {
+          "name": "Bitbrain Versatile EEG 32",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Brain Products LiveAmp 32",
+          "check": "unchecked",
+          "familyReports": 7
+        },
+        {
+          "name": "EMOTIV EPOC X",
+          "check": "unchecked",
+          "familyReports": 4
+        },
+        {
+          "name": "EMOTIV Flex 2",
+          "check": "unchecked",
+          "familyReports": 4
+        },
+        {
+          "name": "EMOTIV Insight",
+          "check": "unchecked",
+          "familyReports": 4
+        },
+        {
+          "name": "g.tec g.Nautilus Research 32",
+          "check": "unchecked",
+          "familyReports": 1
+        },
+        {
+          "name": "g.tec Unicorn Hybrid Black",
+          "check": "unchecked",
+          "familyReports": 1
+        },
+        {
+          "name": "Magstim EGI GES 400",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "mBrainTrain SMARTING PRO",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Muse 2",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Muse S Gen 2",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Neuroelectrics Enobio 8",
+          "check": "unchecked",
+          "familyReports": 2
+        },
+        {
+          "name": "Neuroelectrics Enobio 32",
+          "check": "unchecked",
+          "familyReports": 2
+        },
+        {
+          "name": "Neuroscan SynAmps RT",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "NeuroSky MindWave Mobile (eski model)",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "OpenBCI Cyton",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "OpenBCI Cyton + Daisy",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Wearable Sensing DSI-24",
+          "check": "unchecked",
+          "familyReports": 0
+        }
+      ],
+      "relaxations": [
+        {
+          "key": "posture",
+          "value": "walking",
+          "count": 61
+        },
+        {
+          "key": "window",
+          "value": "during",
+          "count": 61
+        },
+        {
+          "key": "topic",
+          "value": "W",
+          "count": 32
+        }
+      ],
+      "appliedRuleIds": [
+        "goal:erp",
+        "walking",
+        "wayfinding",
+        "within",
+        "goal-not-frequency-filter",
+        "data-path:raw",
+        "policy:profile-order"
+      ],
+      "checks": [
+        {
+          "criterion": "expected report count",
+          "passed": true
+        },
+        {
+          "criterion": "report IDs match a separate coded-record scan",
+          "passed": true
+        },
+        {
+          "criterion": "declared inputs retained",
+          "passed": true
+        },
+        {
+          "criterion": "required experimental reminders",
+          "passed": true
+        },
+        {
+          "criterion": "required notices",
+          "passed": true
+        },
+        {
+          "criterion": "exported matched IDs and source version",
+          "passed": true
+        },
+        {
+          "criterion": "walking phase is explicitly retained",
+          "passed": true
+        },
+        {
+          "criterion": "unspecified ERP montage is not positively approved",
+          "passed": true
+        },
+        {
+          "criterion": "event-related goal retains timing/clean-trial requirements",
+          "passed": true
+        },
+        {
+          "criterion": "raw-data platforms remain conditional",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "S3",
+      "answers": {
+        "topic": "W",
+        "presentation": "AUD",
+        "software": "EEGLAB",
+        "goal": "erp",
+        "dataAccess": "vendor",
+        "experience": "python",
+        "design": "between"
+      },
+      "expected_count": 0,
+      "actual_count": 0,
+      "matchedReportIds": [],
+      "notices": [
+        {
+          "id": "no-match",
+          "text": "Bu kodlanmış arşivde filtrelerin birlikte görüldüğü rapor bulunmadı. Bu sonuç literatürde böyle bir araştırma bulunmadığını göstermez. Filtreler kendiliğinden değiştirilmedi; teknik koşullar gösterilmeye devam ediyor."
+        },
+        {
+          "id": "vendor-only",
+          "text": "Üretici indisleri, doğrulanmış valans–uyarılma koordinatı veya duygu sınıfı olarak otomatik kabul edilmez."
+        },
+        {
+          "id": "target-data-conflict",
+          "text": "Seçilen hedefin bağımsız yeniden analizi için gereken ham EEG bu veri erişimiyle doğrulanmadı. Hedef veya veri edinim yolu yeniden değerlendirilmeli."
+        },
+        {
+          "id": "goal-not-frequency-filter",
+          "text": "Ölçüm hedefi, görev, deney deseni ve yazılım tercihi yöntem koşullarını düzenler; 370 raporun tamamında aynı ayrıntıyla kodlanmadıkları için kullanım yüzdelerinin filtresi değildir."
+        },
+        {
+          "id": "method-precode",
+          "text": "Analiz filtreleri arşiv notlarından çıkarılan olumlu ön kodları kullanır. Kod bulunmaması yöntemin uygulanmadığını göstermez; ayrıntılı kodlar için bağımsız doğrulama yapılmadı."
+        }
+      ],
+      "requirements": [
+        {
+          "id": "between",
+          "text": "Grup ataması ve başlangıç farklılıklarını planlayın; tekrarlı EEG pencerelerini bağımsız kişi olarak saymayın.",
+          "sources": []
+        }
+      ],
+      "platforms": [
+        {
+          "name": "Cihazın sağladığı algoritma / yazılım",
+          "status": "Üretici çıktısıyla sınırlı",
+          "text": "Yalnızca fiilen dışa aktarılan indisleri; isim, sürüm, zaman aralığı ve tanımlarıyla inceleyin. Ham EEG’ye dayalı bağımsız analiz önerilmedi.",
+          "sources": [
+            "EK1225"
+          ]
+        }
+      ],
+      "profile_checks": [
+        {
+          "name": "ANT Neuro eego sports",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "B-Alert X10",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "BioSemi ActiveTwo Mk2",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Bitbrain Versatile EEG 32",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Brain Products LiveAmp 32",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "EMOTIV EPOC X",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "EMOTIV Flex 2",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "EMOTIV Insight",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "g.tec g.Nautilus Research 32",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "g.tec Unicorn Hybrid Black",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Magstim EGI GES 400",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "mBrainTrain SMARTING PRO",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Muse 2",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Muse S Gen 2",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Neuroelectrics Enobio 8",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Neuroelectrics Enobio 32",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Neuroscan SynAmps RT",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "NeuroSky MindWave Mobile (eski model)",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "OpenBCI Cyton",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "OpenBCI Cyton + Daisy",
+          "check": "unchecked",
+          "familyReports": 0
+        },
+        {
+          "name": "Wearable Sensing DSI-24",
+          "check": "unchecked",
+          "familyReports": 0
+        }
+      ],
+      "relaxations": [
+        {
+          "key": "presentation",
+          "value": "AUD",
+          "count": 17
+        },
+        {
+          "key": "topic",
+          "value": "W",
+          "count": 2
+        },
+        {
+          "key": "software",
+          "value": "EEGLAB",
+          "count": 1
+        }
+      ],
+      "appliedRuleIds": [
+        "goal:erp",
+        "between",
+        "no-match",
+        "vendor-only",
+        "target-data-conflict",
+        "goal-not-frequency-filter",
+        "method-precode",
+        "data-path:vendor",
+        "policy:profile-order"
+      ],
+      "checks": [
+        {
+          "criterion": "expected report count",
+          "passed": true
+        },
+        {
+          "criterion": "report IDs match a separate coded-record scan",
+          "passed": true
+        },
+        {
+          "criterion": "declared inputs retained",
+          "passed": true
+        },
+        {
+          "criterion": "required experimental reminders",
+          "passed": true
+        },
+        {
+          "criterion": "required notices",
+          "passed": true
+        },
+        {
+          "criterion": "exported matched IDs and source version",
+          "passed": true
+        },
+        {
+          "criterion": "no independent raw-processing platform offered",
+          "passed": true
+        },
+        {
+          "criterion": "zero is exported without imputation",
+          "passed": true
+        },
+        {
+          "criterion": "relaxations are explicit and leave the original state intact",
+          "passed": true
+        },
+        {
+          "criterion": "all nominal family counts remain zero",
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}
