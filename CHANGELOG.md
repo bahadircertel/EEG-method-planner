@@ -1,0 +1,13 @@
+# Release history
+
+## 0.3.0 — 2026-12-22
+
+- Public GitHub Pages deployment of the single-file EEG Method Planner prototype.
+- Six revisitable planning steps, 370-report common mapping, 21 nominal device profiles and a 494-record catalogue.
+- Source-linked detailed method mentions, conditional channel/data checks, distributions and topic-by-presentation matrix.
+- JSON plan, CSV bibliography, browser persistence and print output.
+- 710 engine checks and browser interaction checks at five viewport widths.
+
+The later V02/V03 labels on manuscript packages describe document deliveries; they are not new software versions. The published application's version remains 0.3.0 and its HTML hash is unchanged.
+
+Creator names, order and ORCID identifiers were confirmed by the authors. Reuse licences and DOI registration are being completed. This document records the public prototype version, not a claim that scientific validation or a DOI release has been completed.
