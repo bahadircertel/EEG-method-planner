@@ -1,0 +1,35 @@
+[
+  {
+    "id":"S1",
+    "title":{"en":"Partially specified lighting study","tr":"Kısmen belirlenmiş aydınlatma araştırması"},
+    "question":{"en":"How can an architectural lighting question be developed toward frontal alpha asymmetry when presentation and EEG phase remain undecided?","tr":"Sunum ve EEG evresi henüz belirlenmemişken mimari aydınlatma sorusu frontal alfa asimetrisine yönelik nasıl planlanabilir?"},
+    "answers":{"topic":"L","goal":"faa","pair":"F3/F4","dataAccess":"raw","experience":"python","profile":"EMOTIV Insight","task":"viewing","design":"within"},
+    "expected_count":85,
+    "required_requirements":["within"],
+    "required_notices":["goal-not-frequency-filter"],
+    "acceptance_summary":{"en":"Retain 85 reports; distinguish EPOC X pair-present from Insight/Muse 2 pair-absent; retain the selected Insight in a separate section; offer conditional raw-data analysis paths and within-participant planning requirements.","tr":"85 raporu koru; EPOC X’te hedef çiftin bulunmasını Insight/Muse 2’de bulunmamasından ayır; seçili Insight’ı ayrı bölümde tut; koşullu ham veri analiz yollarını ve denek içi planlama gereksinimlerini göster."},
+    "boundary":{"en":"Raw access is a user-supplied planning assumption. Pair presence does not validate signal quality, licenses, file import, a psychological interpretation or an optimal device choice.","tr":"Ham veri erişimi kullanıcının bildirdiği bir planlama varsayımıdır. Çiftin bulunması; sinyal kalitesini, lisansı, dosya aktarımını, psikolojik yorumu veya en iyi cihaz seçimini doğrulamaz."}
+  },
+  {
+    "id":"S2",
+    "title":{"en":"Walking wayfinding with event-related analysis","tr":"Olayla ilişkili analiz hedeflenen yürüyerek yön bulma"},
+    "question":{"en":"What remains to be specified for EEG during walking and wayfinding when presentation and the event-specific montage are still open?","tr":"Yürürken yön bulma sırasında EEG için sunum ortamı ve olaya özgü montaj henüz açıkken hangi kararlar tamamlanmalıdır?"},
+    "answers":{"topic":"W","task":"wayfinding","posture":"walking","window":"during","goal":"erp","dataAccess":"raw","experience":"python","design":"within"},
+    "expected_count":18,
+    "required_requirements":["walking","wayfinding","within"],
+    "required_notices":["goal-not-frequency-filter"],
+    "acceptance_summary":{"en":"Return 18 report precedents; retain during-walking coding; require contact/artifact and event/location checks; expose ERP timing, clean repetitions and conditional platforms without declaring an unspecified montage suitable.","tr":"18 yöntem örneği döndür; yürürken EEG kodlamasını koru; temas/artefakt ve olay/konum kontrollerini iste; ERP zamanlamasını, temiz tekrarları ve koşullu platformları göster; belirtilmemiş montajı uygun ilan etme."},
+    "boundary":{"en":"The 18 reports are precedents, not 18 ERP-validated protocols. The goal is not a report filter, and no ERP latency, mobile performance or required sample size is measured.","tr":"18 rapor, ERP açısından doğrulanmış 18 protokol değildir; yöntem örnekleridir. Hedef rapor filtresi değildir; ERP gecikmesi, mobil performans veya gerekli örneklem sayısı ölçülmemiştir."}
+  },
+  {
+    "id":"S3",
+    "title":{"en":"Empty intersection and incompatible data access","tr":"Boş kesişim ve uyuşmayan veri erişimi"},
+    "question":{"en":"Does the planner retain a deliberately restrictive query and identify the conflict between ERP reanalysis and proprietary indices alone?","tr":"Planlayıcı, bilerek daraltılmış sorguyu koruyor ve ERP yeniden analizi ile yalnızca üretici indisleri arasındaki uyuşmazlığı belirtiyor mu?"},
+    "answers":{"topic":"W","presentation":"AUD","software":"EEGLAB","goal":"erp","dataAccess":"vendor","experience":"python","design":"between"},
+    "expected_count":0,
+    "required_requirements":["between"],
+    "required_notices":["no-match","vendor-only","target-data-conflict","method-precode"],
+    "acceptance_summary":{"en":"Keep zero matches and the original answers; report the ERP/data conflict; avoid standalone EEGLAB/MNE raw-processing candidates; show explicit one-filter-removal alternatives and export an empty matched-ID list.","tr":"Sıfır eşleşmeyi ve özgün yanıtları koru; ERP/veri uyuşmazlığını belirt; bağımsız EEGLAB/MNE ham veri işleme adayları üretme; tek filtre kaldırma seçeneklerini göster ve eşleşen kimlik listesini boş dışa aktar."},
+    "boundary":{"en":"This is an adverse software scenario, not a proposed feasible experiment. Zero matches reflect this coded archive; they do not demonstrate absence from the literature.","tr":"Bu, uygulanabilir bir deney önerisi değil, olumsuz koşulları sınayan bir yazılım senaryosudur. Sıfır eşleşme bu kodlanmış arşivi tanımlar; literatürde yokluğu göstermez."}
+  }
+]
