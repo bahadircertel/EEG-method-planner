@@ -10,4 +10,4 @@
 
 The later V02/V03 labels on manuscript packages describe document deliveries; they are not new software versions. The published application's version remains 0.3.0 and its HTML hash is unchanged.
 
-Creator names, order and ORCID identifiers were confirmed by the authors. Reuse licences and DOI registration are being completed. This document records the public prototype version, not a claim that scientific validation or a DOI release has been completed.
+Creator names, order and ORCID identifiers were confirmed by the authors. The original code is MIT-licensed; authors' original data/annotations and documentation are CC BY 4.0, with third-party exclusions. DOI registration remains pending. This document records the public prototype version, not a claim that scientific validation or a DOI release has been completed.
