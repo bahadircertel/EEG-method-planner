@@ -2,15 +2,15 @@
 
 **[Open the application / Uygulamayı aç](https://bahadircertel.github.io/EEG-method-planner/)**
 
-Version **0.3.0** is a browser-based research planning prototype for architectural EEG studies. The interface is in Turkish. It links partially specified research preferences to literature examples and explicit technical conditions. It does not process raw EEG signals or estimate emotions from EEG.
+Version **0.4.0** is a browser-based research planning prototype for architectural EEG studies. English is the default interface language; Turkish is available from the language selector. Original archive excerpts and bibliographic text retain their source language. It links partially specified research preferences to literature examples and explicit technical conditions. It does not process raw EEG signals or estimate emotions from EEG.
 
 ## Quick start
 
-Open the application and follow six revisitable steps: **Aim → Experiment → Data access → Device → Analysis → Plan**. Undecided fields can remain open. The final plan can be downloaded as JSON; selected reports can be exported as CSV or printed to PDF. No installation or application account is required. A downloaded `index.html` also works offline; external publication links need internet access.
+Open the application and follow six revisitable steps: **Aim → Experiment → Data access → Device → Analysis → Plan**. Undecided fields can remain open. The final plan can be downloaded as JSON; selected reports can be exported as CSV or printed to PDF. No installation or application account is required. Bibliography search supports uppercase English queries and accent-insensitive names. A downloaded `index.html` also works offline; external publication links need internet access.
 
-## Türkçe kullanım
+## Language and exports
 
-**Amaç → Deney → Veri erişimi → Cihaz → Analiz → Plan** adımlarını izleyin. Yalnız bildiğiniz alanları seçebilirsiniz. Her seçimde ilgili raporlar ve paydaları gösterilir. Son adımda teknik koşullar, platform seçenekleri, açık kalan kararlar ve kaynaklar birlikte sunulur.
+Use the selector at the top to switch between English and Turkish while retaining your answers and current step. English JSON exports identify the interface language and include readable answer labels alongside canonical values; CSV headings follow the chosen language. The original report-data bundle is unchanged.
 
 ## Evidence and interpretation
 
@@ -31,13 +31,13 @@ Frequencies describe the selected reports. They are not probabilities of suitabi
 
 ## Technical status
 
-The released single-file application passed **710 engine checks** and browser interactions at five viewport widths. These are functional checks, not scientific annotation validation, hardware performance testing or a user study. Public deployment was checked on 22 December 2026 and matched the delivered file byte for byte. Details are in `VALIDATION.md`.
+The released single-file application passed **710 engine checks** and browser interactions at five viewport widths. These are functional checks, not scientific annotation validation, hardware performance testing or a user study. Public deployment was checked on 22 December 2026 and matched the delivered file byte for byte. Localization was inspected across 46 interface states, including source-text preservation and language switching. Details are in `VALIDATION.md`.
 
 ## Citation, archive and reuse
 
 Software creators: **Yavuz Bahadır Certel** (ORCID: [0000-0001-6800-4719](https://orcid.org/0000-0001-6800-4719)) and **Hacer Mutlu Danacı** (ORCID: [0000-0002-7325-6168](https://orcid.org/0000-0002-7325-6168)). The [CITATION.cff](CITATION.cff) file records this order. Original program code is licensed under [MIT](LICENSE). The authors' original structured data, annotations and documentation are licensed under [CC BY 4.0](LICENSE-DATA.md). [LICENSING.md](LICENSING.md) defines the component boundaries and third-party exclusions. A DOI-bearing archive is being prepared. **No DOI has been issued yet.** The GitHub Pages address identifies the working application; an archived release will identify the exact version used in the companion technical paper. Third-party publications retain their own rights; article PDFs are not distributed here.
 
-Selections are stored in this browser's localStorage. Use **Yeni plan** to reset them. The tested application workflows do not upload selections to an application server and contain no application analytics. GitHub Pages is the hosting provider and has its own service privacy practices.
+Selections are stored in this browser's localStorage. Use **New plan / Yeni plan** to reset them. The tested application workflows do not upload selections to an application server and contain no application analytics. GitHub Pages is the hosting provider and has its own service privacy practices.
 
 ## Feedback
 
