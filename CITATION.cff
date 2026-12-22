@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software release."
+type: software
+title: "EEG Method Planner"
+version: "0.3.0"
+date-released: "2026-12-22"
+url: "https://bahadircertel.github.io/EEG-method-planner/"
+repository-code: "https://github.com/bahadircertel/EEG-method-planner"
+authors:
+  - given-names: "Yavuz Bahadır"
+    family-names: "Certel"
+    orcid: "https://orcid.org/0000-0001-6800-4719"
+  - given-names: "Hacer Mutlu"
+    family-names: "Danacı"
+    orcid: "https://orcid.org/0000-0002-7325-6168"
