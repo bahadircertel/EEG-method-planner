@@ -1,0 +1,17 @@
+# Veri kaynağı / Data provenance
+
+## Units and layers
+
+The query unit is an empirical report with a stable archive identifier. The common-method dataset contains 370 reports. Multiple reports may arise from one study or dataset; report counts must not be interpreted as independent experiments.
+
+The current common fields originate from the V47 companion-review workbook: topic codes, presentation setting, activity/EEG phase, named system and device family, initial and analysed sample sizes, channel count, sampling rate and outputs. All 370 identifiers were matched when building this release. A single researcher checked these common fields in the review; this does not establish independent dual coding.
+
+Additional archived notes support 230 method definitions and 4,218 evidence records linked to 3,519 notes. These provisional detailed annotations concern devices, software, preprocessing, features, models, statistics, self-report and output roles. Positive mentions contribute to report frequencies; negative, contextual and uncertain mentions remain visible in source details.
+
+The bibliographic catalogue contains 494 records: 370 mapped reports, 82 other analytical sources and 42 supporting sources. The application also includes 21 nominal model/configuration profiles. Catalogue size and device-profile count do not change the 370-report query denominator.
+
+## Calculation rules
+
+Supported explicit filters are combined by intersection. Unanswered fields do not create filters. Goal, model preference and practical preferences are not converted into unobserved report labels. Repeated mentions within one report count once. Multi-label category totals can exceed the number of reports. Missing fields remain missing, not zero and not evidence of non-use.
+
+The source workbook, JSON bundle, code and functional tests are included in the prepared software archive. Article PDFs are excluded. The companion review and technical paper are manuscripts, not published sources with fabricated journal or DOI metadata. Citation details must be updated to their real publication status when available.
