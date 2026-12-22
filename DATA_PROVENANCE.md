@@ -19,3 +19,7 @@ The source workbook, JSON bundle, code and functional tests are included in the 
 ## English interface
 
 Version 0.4.0 adds a local English display catalogue with 394 entries and an optional Turkish view. The original report-data bundle is byte-for-byte unchanged. Translation does not independently validate provisional annotations. Original source excerpts remain separate from the translated interface.
+
+## Version 0.5.0
+
+The 370-report bundle is byte-for-byte unchanged. New documents describe 45 rule families/targets/policies and three developer-defined acceptance scenarios. They do not independently validate provisional source annotations. Positive-code coverage in the full corpus: software 253/370; EEG feature 294/370; output role 169/370; self-report 86/370. These are archive-code coverage values, not original-publication reporting-completeness scores. Source locators in the rule catalogue are article/document-level unless stated otherwise; exact passages were not re-audited in this revision.
