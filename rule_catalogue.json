@@ -1,0 +1,1388 @@
+{
+  "version": "0.5.0",
+  "created": "2026-12-22",
+  "scope": {
+    "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
+    "tr": "Uygulanan kural aileleri, hedef rehberliği ve yazılım kurallarının kataloğudur. Geliştirici tanımıdır; bağımsız uzman doğrulaması değildir."
+  },
+  "rules": [
+    {
+      "id": "goal-open",
+      "title": {
+        "en": "No analytical goal selected",
+        "tr": "Analiz hedefi seçilmedi"
+      },
+      "trigger": {
+        "en": "No analytical goal selected",
+        "tr": "Analiz hedefi seçilmedi"
+      },
+      "effect": {
+        "en": "The measurement goal is open, so no specific EEG output or channel list has been selected. Preference, dimensional affect and emotion classes are different targets.",
+        "tr": "Ölçüm hedefi açık kaldığı için belirli bir EEG çıktısı ve kanal listesi seçilmedi. Beğeni, boyutsal duygulanım ve duygu sınıfı farklı hedeflerdir."
+      },
+      "basis": {
+        "en": "author synthesis",
+        "tr": "Yazar sentezi; genel planlama rehberliği"
+      },
+      "source_ids": [
+        "EK1225",
+        "EXT-RUSSELL"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "no-match",
+      "title": {
+        "en": "The explicit filter intersection is empty",
+        "tr": "Açık filtrelerin kesişimi boş"
+      },
+      "trigger": {
+        "en": "The explicit filter intersection is empty",
+        "tr": "Açık filtrelerin kesişimi boş"
+      },
+      "effect": {
+        "en": "No reports match these filters in this coded archive. This does not establish absence from the literature. The filters are retained and technical conditions remain visible.",
+        "tr": "Bu kodlanmış arşivde filtrelerin birlikte görüldüğü rapor bulunmadı. Bu sonuç literatürde böyle bir araştırma bulunmadığını göstermez. Filtreler kendiliğinden değiştirilmedi; teknik koşullar gösterilmeye devam ediyor."
+      },
+      "basis": {
+        "en": "software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "small-set",
+      "title": {
+        "en": "The selected set contains 1–4 reports",
+        "tr": "Seçili kümede 1–4 rapor var"
+      },
+      "trigger": {
+        "en": "The selected set contains 1–4 reports",
+        "tr": "Seçili kümede 1–4 rapor var"
+      },
+      "effect": {
+        "en": "This selection is based on very few reports. Percentages with small denominators do not establish general usage frequencies.",
+        "tr": "Bu seçim çok az rapora dayanıyor. Küçük paydadaki yüzdeleri genel kullanım sıklığı olarak yorumlamayın."
+      },
+      "basis": {
+        "en": "software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The threshold of five is an author-selected display caution, not a validated adequacy or statistical threshold.",
+        "tr": "Beş eşiği, yazarların seçtiği bir gösterim uyarısıdır; doğrulanmış yeterlilik veya istatistik eşiği değildir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "posture-resolution",
+      "title": {
+        "en": "Sitting/standing/lying + during-task EEG",
+        "tr": "Oturma/ayakta/uzanma + görev sırasında EEG"
+      },
+      "trigger": {
+        "en": "Sitting/standing/lying + during-task EEG",
+        "tr": "Oturma/ayakta/uzanma + görev sırasında EEG"
+      },
+      "effect": {
+        "en": "The distribution uses the broad stationary-recording category; these are not necessarily reports using your exact selected posture.",
+        "tr": "Dağılımda sabit kayıt üst kategorisi kullanıldı; yalnızca seçtiğiniz kesin postürde yapılmış raporlar olarak yorumlanamaz."
+      },
+      "basis": {
+        "en": "archive resolution",
+        "tr": "Ortak arşivin kodlama çözünürlüğü"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "separate-window",
+      "title": {
+        "en": "EEG is analyzed separately from the main activity",
+        "tr": "EEG ana etkinlikten ayrı analiz ediliyor"
+      },
+      "trigger": {
+        "en": "EEG is analyzed separately from the main activity",
+        "tr": "EEG ana etkinlikten ayrı analiz ediliyor"
+      },
+      "effect": {
+        "en": "An EEG phase separate from the main activity was selected. This recording cannot establish signal quality during movement or simultaneous event responses.",
+        "tr": "Ana etkinlikten ayrı EEG penceresi seçildi. Hareket sırasında sinyal kalitesi ve eşzamanlı olay yanıtı bu kayıttan gösterilemez."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "N01"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "window-open",
+      "title": {
+        "en": "Posture specified but EEG phase unknown",
+        "tr": "Postür belirtilmiş, EEG evresi bilinmiyor"
+      },
+      "trigger": {
+        "en": "Posture specified but EEG phase unknown",
+        "tr": "Postür belirtilmiş, EEG evresi bilinmiyor"
+      },
+      "effect": {
+        "en": "A posture was selected, but the EEG recording/analysis phase is open. No activity filter was applied because its relationship to the EEG interval is unknown.",
+        "tr": "Postür seçildi, EEG kayıt/analiz evresi açık kaldı. Postürün hangi EEG aralığına ait olduğu bilinmediğinden sayımlara etkinlik filtresi uygulanmadı."
+      },
+      "basis": {
+        "en": "archive resolution",
+        "tr": "Ortak arşivin kodlama çözünürlüğü"
+      },
+      "source_ids": [
+        "N01"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "walking",
+      "title": {
+        "en": "Walking + during-task EEG",
+        "tr": "Yürüme + görev sırasında EEG"
+      },
+      "trigger": {
+        "en": "Walking + during-task EEG",
+        "tr": "Yürüme + görev sırasında EEG"
+      },
+      "effect": {
+        "en": "Pilot walking recordings for contact stability, movement/muscle artifacts, data loss and event/location alignment. A wireless product name alone is insufficient.",
+        "tr": "Yürüyüşte temas kararlılığı, hareket/kas artefaktı, kayıt kaybı ve olay/konum eşlemesi pilotta ölçülmeli. Kablosuz cihaz adı tek başına yeterli değildir."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "N01"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "hmd",
+      "title": {
+        "en": "HMD presentation selected",
+        "tr": "HMD sunumu seçildi"
+      },
+      "trigger": {
+        "en": "HMD presentation selected",
+        "tr": "HMD sunumu seçildi"
+      },
+      "effect": {
+        "en": "Check HMD contact with electrodes/headgear, cable routing, vision/eye movements and actual locomotion together.",
+        "tr": "HMD ile elektrot ve başlık teması, kablo güzergâhı, görüş/göz hareketleri ve gerçek lokomosyon birlikte kontrol edilmeli."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "N01"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "wayfinding",
+      "title": {
+        "en": "Wayfinding task selected",
+        "tr": "Yön bulma görevi seçildi"
+      },
+      "trigger": {
+        "en": "Wayfinding task selected",
+        "tr": "Yön bulma görevi seçildi"
+      },
+      "effect": {
+        "en": "Record cue, decision and transition times, route duration/errors and actual movement separately.",
+        "tr": "İpucu, karar ve geçiş zamanlarını; rota süresi/hatasını ve gerçek hareketi ayrı kaydedin."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "N01"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "within",
+      "title": {
+        "en": "Within-participant design selected",
+        "tr": "Denek içi desen seçildi"
+      },
+      "trigger": {
+        "en": "Within-participant design selected",
+        "tr": "Denek içi desen seçildi"
+      },
+      "effect": {
+        "en": "Plan condition order, repetition, fatigue and carry-over; retain within-person dependence in the analysis.",
+        "tr": "Koşul sırası, tekrar, yorgunluk ve taşıma etkilerini planlayın; kişi içi bağımlılığı analizde koruyun."
+      },
+      "basis": {
+        "en": "author synthesis",
+        "tr": "Yazar sentezi; genel planlama rehberliği"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "between",
+      "title": {
+        "en": "Between-group design selected",
+        "tr": "Gruplar arası desen seçildi"
+      },
+      "trigger": {
+        "en": "Between-group design selected",
+        "tr": "Gruplar arası desen seçildi"
+      },
+      "effect": {
+        "en": "Plan group assignment and baseline differences. Repeated EEG windows are not independent people.",
+        "tr": "Grup ataması ve başlangıç farklılıklarını planlayın; tekrarlı EEG pencerelerini bağımsız kişi olarak saymayın."
+      },
+      "basis": {
+        "en": "author synthesis",
+        "tr": "Yazar sentezi; genel planlama rehberliği"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "matlab-access",
+      "title": {
+        "en": "Raw data selected and no MATLAB access indicated",
+        "tr": "Ham veri seçilmiş, MATLAB erişimi yok"
+      },
+      "trigger": {
+        "en": "Raw data selected and no MATLAB access indicated",
+        "tr": "Ham veri seçilmiş, MATLAB erişimi yok"
+      },
+      "effect": {
+        "en": "MATLAB is reported as unavailable. The EEGLAB path requires a suitable working environment; preferring Python does not itself establish data compatibility.",
+        "tr": "MATLAB erişimi olmadığı bildirildi. EEGLAB için uygun çalışma ortamı kurulmadan bu yol hazır sayılmaz; Python tercihi de veri uyumunu tek başına kanıtlamaz."
+      },
+      "basis": {
+        "en": "software documentation and author synthesis",
+        "tr": "Yazılım belgesi ve yazar sentezi"
+      },
+      "source_ids": [
+        "EEGLAB-DOC"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "features-only",
+      "title": {
+        "en": "Only channel/band features available",
+        "tr": "Yalnızca kanal/bant özniteliklerine erişiliyor"
+      },
+      "trigger": {
+        "en": "Only channel/band features available",
+        "tr": "Yalnızca kanal/bant özniteliklerine erişiliyor"
+      },
+      "effect": {
+        "en": "A raw-signal-processing path in EEGLAB/MNE has not been established. Channel band features and proprietary psychological indices are different data layers.",
+        "tr": "EEGLAB/MNE için ham sinyal işleme yolu doğrulanmadı. Kanal bazlı bant özelliği ile üretici psikolojik indisi aynı veri katmanı değildir."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EK1225"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "vendor-only",
+      "title": {
+        "en": "Only proprietary indices available",
+        "tr": "Yalnızca üretici indislerine erişiliyor"
+      },
+      "trigger": {
+        "en": "Only proprietary indices available",
+        "tr": "Yalnızca üretici indislerine erişiliyor"
+      },
+      "effect": {
+        "en": "Vendor indices are not automatically validated valence–arousal coordinates or emotion classes.",
+        "tr": "Üretici indisleri, doğrulanmış valans–uyarılma koordinatı veya duygu sınıfı olarak otomatik kabul edilmez."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EXT-RUSSELL",
+        "EK1245"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "data-open",
+      "title": {
+        "en": "Data-access layer unknown",
+        "tr": "Veri erişimi katmanı bilinmiyor"
+      },
+      "trigger": {
+        "en": "Data-access layer unknown",
+        "tr": "Veri erişimi katmanı bilinmiyor"
+      },
+      "effect": {
+        "en": "Access to raw data, band features or vendor scores is still undecided.",
+        "tr": "Ham veri, bant özellikleri ve üretici puanlarından hangisine erişileceği henüz belirlenmedi."
+      },
+      "basis": {
+        "en": "author synthesis",
+        "tr": "Yazar sentezi; genel planlama rehberliği"
+      },
+      "source_ids": [
+        "EK1225"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "target-data-conflict",
+      "title": {
+        "en": "ERP/connectivity target + features/indices only",
+        "tr": "ERP/bağlantısallık hedefi + yalnızca öznitelik/indis"
+      },
+      "trigger": {
+        "en": "ERP/connectivity target + features/indices only",
+        "tr": "ERP/bağlantısallık hedefi + yalnızca öznitelik/indis"
+      },
+      "effect": {
+        "en": "The available data do not establish raw EEG access needed to independently reanalyse the selected target. Reconsider the target or acquisition path.",
+        "tr": "Seçilen hedefin bağımsız yeniden analizi için gereken ham EEG bu veri erişimiyle doğrulanmadı. Hedef veya veri edinim yolu yeniden değerlendirilmeli."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EK1223",
+        "EK1243",
+        "STD-10-20"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "faa-feature-condition",
+      "title": {
+        "en": "FAA target + exported features",
+        "tr": "Frontal alfa asimetrisi + dışa aktarılmış öznitelikler"
+      },
+      "trigger": {
+        "en": "FAA target + exported features",
+        "tr": "Frontal alfa asimetrisi + dışa aktarılmış öznitelikler"
+      },
+      "effect": {
+        "en": "Feature-level asymmetry requires suitable alpha powers from the bilateral target channels and the calculation definition. A general band summary is insufficient.",
+        "tr": "Asimetri ancak iki taraflı hedef kanallara ait uygun alfa güçleri ve hesap tanımı dışa aktarılıyorsa özellik düzeyinde kurulabilir. Genel bant özeti yeterli sayılmaz."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EXT-FAA"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "faa-vendor-conflict",
+      "title": {
+        "en": "FAA target + proprietary indices only",
+        "tr": "Frontal alfa asimetrisi + yalnızca üretici indisleri"
+      },
+      "trigger": {
+        "en": "FAA target + proprietary indices only",
+        "tr": "Frontal alfa asimetrisi + yalnızca üretici indisleri"
+      },
+      "effect": {
+        "en": "A vendor index alone does not support an independent asymmetry calculation from bilateral alpha powers.",
+        "tr": "Yalnızca üretici indisi, iki taraflı alfa gücünden bağımsız asimetri hesabını karşılamaz."
+      },
+      "basis": {
+        "en": "method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EXT-FAA"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "model-family-mismatch",
+      "title": {
+        "en": "Legacy EPOC X model text and a different family filter",
+        "tr": "Eski serbest model alanında EPOC X ve farklı aile filtresi"
+      },
+      "trigger": {
+        "en": "Legacy EPOC X model text and a different family filter",
+        "tr": "Eski serbest model alanında EPOC X ve farklı aile filtresi"
+      },
+      "effect": {
+        "en": "The entered EPOC X model and selected device family differ. The family filter was not silently changed to match the model.",
+        "tr": "Yazılan EPOC X modeli ile seçilen cihaz ailesi uyuşmuyor. Aile filtresi model adına göre sessizce değiştirilmedi."
+      },
+      "basis": {
+        "en": "nominal manufacturer specification",
+        "tr": "Üreticinin nominal teknik belgesi"
+      },
+      "source_ids": [
+        "TEK-epocx"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "epoc-x-montage",
+      "title": {
+        "en": "Legacy model text identifies EPOC X",
+        "tr": "Eski serbest model alanında EPOC X belirtilmiş"
+      },
+      "trigger": {
+        "en": "Legacy model text identifies EPOC X",
+        "tr": "Eski serbest model alanında EPOC X belirtilmiş"
+      },
+      "effect": {
+        "en": "The EPOC X technical document lists F3/F4 and O1/O2, but not C3/C4/Cz. This does not apply to every Emotiv model, and channel presence does not validate the target measure.",
+        "tr": "EPOC X teknik belgesinde F3/F4 ve O1/O2 bulunur; C3/C4/Cz bulunmaz. Bu bilgi bütün Emotiv modellerine genellenmedi; bir kanalı içerme durumu hedef ölçümün doğrulanması değildir."
+      },
+      "basis": {
+        "en": "nominal manufacturer specification",
+        "tr": "Üreticinin nominal teknik belgesi"
+      },
+      "source_ids": [
+        "TEK-epocx"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "cost-open",
+      "title": {
+        "en": "A budget preference is selected",
+        "tr": "Bütçe tercihi seçildi"
+      },
+      "trigger": {
+        "en": "A budget preference is selected",
+        "tr": "Bütçe tercihi seçildi"
+      },
+      "effect": {
+        "en": "This version does not compare current prices, subscriptions or export licenses. Budget preference was not applied to device frequencies.",
+        "tr": "Bu sürüm güncel fiyat, abonelik veya dışa aktarım lisansı karşılaştırması yapmıyor; bütçe tercihi cihaz sıklığına uygulanmadı."
+      },
+      "basis": {
+        "en": "software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "goal-not-frequency-filter",
+      "title": {
+        "en": "Every plan; preferences and filters have different roles",
+        "tr": "Her plan; tercihler ve filtreler farklı roller taşır"
+      },
+      "trigger": {
+        "en": "Every plan; preferences and filters have different roles",
+        "tr": "Her plan; tercihler ve filtreler farklı roller taşır"
+      },
+      "effect": {
+        "en": "Measurement goals, tasks, designs and software preferences inform method requirements. They do not filter usage percentages because these fields are not coded at equal detail across all 370 reports.",
+        "tr": "Ölçüm hedefi, görev, deney deseni ve yazılım tercihi yöntem koşullarını düzenler; 370 raporun tamamında aynı ayrıntıyla kodlanmadıkları için kullanım yüzdelerinin filtresi değildir."
+      },
+      "basis": {
+        "en": "software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan()"
+    },
+    {
+      "id": "method-precode",
+      "title": {
+        "en": "Any detailed method filter is used",
+        "tr": "Ayrıntılı yöntem filtresi kullanılıyor"
+      },
+      "trigger": {
+        "en": "Any detailed method filter is used",
+        "tr": "Ayrıntılı yöntem filtresi kullanılıyor"
+      },
+      "effect": {
+        "en": "Analysis filters use positive provisional codes derived from archived notes. Missing codes do not establish non-use. The detailed codes have not received independent validation.",
+        "tr": "Analiz filtreleri arşiv notlarından çıkarılan olumlu ön kodları kullanır. Kod bulunmaması yöntemin uygulanmadığını göstermez; ayrıntılı kodlar için bağımsız doğrulama yapılmadı."
+      },
+      "basis": {
+        "en": "provisional archive coding",
+        "tr": "Geçici arşiv kodlaması"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/engine.js: plan()"
+    },
+    {
+      "id": "profile-family-conflict",
+      "title": {
+        "en": "Selected nominal profile and family filter disagree",
+        "tr": "Seçili nominal profil ile aile filtresi farklı"
+      },
+      "trigger": {
+        "en": "Selected nominal profile and family filter disagree",
+        "tr": "Seçili nominal profil ile aile filtresi farklı"
+      },
+      "effect": {
+        "en": "The nominal model and literature-family filter differ. Explain in your plan that these selections refer to different units if you retain both.",
+        "tr": "Seçilen nominal model ile literatür ailesi filtresi farklı. Karşılaştırmayı sürdürüyorsanız iki seçimin farklı birimleri temsil ettiğini planınızda açıklayın."
+      },
+      "basis": {
+        "en": "software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/engine.js: plan()"
+    },
+    {
+      "id": "goal:preference",
+      "title": {
+        "en": "Liking and preference",
+        "tr": "Beğeni ve tercih"
+      },
+      "trigger": {
+        "en": "Analytical target = preference",
+        "tr": "Analiz hedefi = preference"
+      },
+      "effect": {
+        "en": "Output: Preference ratings or choice behavior and their association with EEG features. Predicting preference additionally requires labeled data and an independently tested model. Channels: Select the montage for the target EEG feature. A preference question alone does not define a channel list. Analysis: Define the preference measure and comparison first, then justify the band feature, event response or prediction model. Validation: Distinguish condition labels from actual individual preferences. Repeated observations from one person are not independent participants.",
+        "tr": "Çıktı: Tercih puanı veya seçim davranışı; EEG özellikleriyle ilişkisi. Tercih tahmini isteniyorsa ayrıca etiketli ve bağımsız test edilen model. Kanallar: Hedef EEG özelliğine göre montaj seçilmeli; tercih sorusu tek başına belirli bir kanal listesi tanımlamaz. Analiz: Önce tercih ölçütü ve karşılaştırma tanımlanır; ardından gerekçeli bant, olay yanıtı veya tahmin modeli seçilir. Doğrulama: Koşul etiketi ile kişinin gerçek tercihini ayırın; aynı kişinin tekrarlarını bağımsız katılımcı saymayın."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EK1225",
+        "EK1244"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.preference"
+    },
+    {
+      "id": "goal:va",
+      "title": {
+        "en": "Valence–arousal dimensions",
+        "tr": "Hoşluk–uyarılma boyutları"
+      },
+      "trigger": {
+        "en": "Analytical target = va",
+        "tr": "Analiz hedefi = va"
+      },
+      "effect": {
+        "en": "Output: Self-reported valence–arousal coordinates. EEG-based estimation additionally requires an explicit, validated mapping or model. Channels: Choose the EEG feature first. Asymmetry requires a bilateral target pair; other features require their relevant locations. Analysis: Label the dimensions using SAM or a justified scale. EEG power is not directly a Russell coordinate. Validation: Self-report displays and EEG predictions are different outcomes. Evaluate prediction on unseen participants or data.",
+        "tr": "Çıktı: Özbildirilen valans–uyarılma koordinatları; EEG’den kestirim isteniyorsa ayrıca tanımlanmış ve doğrulanmış eşleme/model. Kanallar: Önce EEG özelliği seçilir. Asimetri için iki taraflı hedef çift; başka özellikler için ilgili konumlar kontrol edilir. Analiz: SAM veya gerekçeli ölçek ile boyutları etiketleyin. EEG gücünü doğrudan Russell koordinatı olarak adlandırmayın. Doğrulama: Özbildirim gösterimi ve EEG’den tahmin ayrı sonuçlardır; tahmin modelini görülmemiş kişi/veride değerlendirin."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EXT-RUSSELL",
+        "EXT-SAM",
+        "EXT-FAA",
+        "EK1244"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.va"
+    },
+    {
+      "id": "goal:emotion",
+      "title": {
+        "en": "Emotion classes",
+        "tr": "Duygu sınıfları"
+      },
+      "trigger": {
+        "en": "Analytical target = emotion",
+        "tr": "Analiz hedefi = emotion"
+      },
+      "effect": {
+        "en": "Output: Model predictions for predefined emotion classes, with class-specific evaluation. Channels: Classes do not prescribe one montage. Choose features, signal quality and labeling design together. Analysis: Specify the label source, feature extraction, training/test split and comparison method. Validation: Splitting overlapping windows from the same person between training and test does not establish person-independent performance.",
+        "tr": "Çıktı: Önceden tanımlanmış duygu sınıfları için model kestirimi ve sınıf bazında değerlendirme. Kanallar: Sınıflar tek bir zorunlu montaj tanımlamaz; özellikler, sinyal kalitesi ve etiketleme tasarımı birlikte seçilir. Analiz: Etiket kaynağını, özellik çıkarımını, eğitim/test ayrımını ve karşılaştırma yöntemini tanımlayın. Doğrulama: Aynı kişinin örtüşen pencerelerini eğitim ve teste dağıtarak kişi bağımsız başarı iddia etmeyin."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EK1244",
+        "EK1245"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.emotion"
+    },
+    {
+      "id": "goal:cognition",
+      "title": {
+        "en": "Attention or workload",
+        "tr": "Dikkat veya iş yükü"
+      },
+      "trigger": {
+        "en": "Analytical target = cognition",
+        "tr": "Analiz hedefi = cognition"
+      },
+      "effect": {
+        "en": "Output: A defined EEG power measure or ratio, compared with independent task performance or self-report. Channels: Choose channels and reference for the feature and task. Total device channel count is insufficient on its own. Analysis: Specify the bands, ratio, numerator/denominator, window and baseline. No single universal attention/workload formula is assigned. Validation: A ratio or vendor engagement score alone does not establish attention or learning.",
+        "tr": "Çıktı: Tanımlanmış EEG gücü/oranı ve bağımsız görev performansı ya da özbildirimle karşılaştırma. Kanallar: Kanal ve referans, seçilen özellik ve göreve göre belirlenir. Cihazın toplam kanal sayısı tek başına yeterli değildir. Analiz: Bandı, oranı, pay/paydayı, pencereyi ve başlangıç düzeyini açıklayın; tek bir evrensel dikkat/iş yükü formülü atamayın. Doğrulama: Bir oranı veya üretici katılım puanını bağımsız dikkat/öğrenme kanıtı olarak sunmayın."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EXT-ENGAGEMENT",
+        "EK1225"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.cognition"
+    },
+    {
+      "id": "goal:faa",
+      "title": {
+        "en": "Frontal alpha asymmetry",
+        "tr": "Frontal alfa asimetrisi"
+      },
+      "trigger": {
+        "en": "Analytical target = faa",
+        "tr": "Analiz hedefi = faa"
+      },
+      "effect": {
+        "en": "Output: A defined right–left difference in alpha power or log power; psychological interpretation requires an independent criterion. Channels: A bilateral target frontal pair is required; F3/F4 is a common example. Fp1/Fp2 is a different montage. Analysis: Prespecify the pair, reference, alpha limits, transformation and subtraction direction. Validation: Report the sign together with the formula. Asymmetry alone is not a valence coordinate or emotion class.",
+        "tr": "Çıktı: Tanımlı sağ–sol alfa gücü farkı veya logaritmik fark; psikolojik yorum için bağımsız ölçüt. Kanallar: İki taraflı hedef frontal çift gerekir; F3/F4 yaygın bir örnektir. Fp1/Fp2 aynı montaj olarak adlandırılamaz. Analiz: Çifti, referansı, alfa sınırlarını, dönüşümü ve çıkarma yönünü önceden tanımlayın. Doğrulama: Asimetri işaretini formülle birlikte raporlayın; bunu tek başına valans veya duygu sınıfı saymayın."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EXT-FAA",
+        "STD-10-20"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.faa"
+    },
+    {
+      "id": "goal:erp",
+      "title": {
+        "en": "Stimulus- or event-locked response",
+        "tr": "Uyaran veya olaya zamanlı yanıt"
+      },
+      "trigger": {
+        "en": "Analytical target = erp",
+        "tr": "Analiz hedefi = erp"
+      },
+      "effect": {
+        "en": "Output: ERP amplitude/latency or a time–frequency change around a defined event. Channels: Locations must cover the target response distribution. A universal channel list cannot be specified without the event and time window. Analysis: Raw EEG, reliable event markers, a baseline and enough clean trials per condition are required. Validation: Distinguish stimuli, blinks, decisions and transitions. Measure timing error and retained trials.",
+        "tr": "Çıktı: Tanımlanmış olay çevresinde ERP genliği/gecikmesi veya zaman-frekans değişimi. Kanallar: Hedef yanıtın dağılımını kapsayan konumlar gerekir; olay türü ve zaman penceresi olmadan evrensel kanal listesi verilemez. Analiz: Ham EEG, güvenilir olay işaretleri, başlangıç düzeyi ve koşul başına yeterli temiz tekrar gerekir. Doğrulama: Uyaran, göz kırpma, karar ve geçiş olaylarını ayırın; zamanlama hatasını ve analizde kalan tekrarları ölçün."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EK1223",
+        "EK1243",
+        "STD-10-20"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.erp"
+    },
+    {
+      "id": "goal:connect",
+      "title": {
+        "en": "Connectivity or state patterns",
+        "tr": "Bağlantısallık veya durum örüntüleri"
+      },
+      "trigger": {
+        "en": "Analytical target = connect",
+        "tr": "Analiz hedefi = connect"
+      },
+      "effect": {
+        "en": "Output: Connectivity at a defined signal level, or the duration, occurrence and transitions of states. Channels: A distributed montage must cover the investigated locations. Source analysis also requires electrode locations and a head model. Analysis: Specify the estimator, reference, clean duration and treatment of common sources. Validation: Functional association alone does not establish causal communication or an emotion class.",
+        "tr": "Çıktı: Tanımlı sinyal düzeyinde bağlantısallık veya durumun süresi, sıklığı ve geçişleri. Kanallar: Araştırılan konumları kapsayan dağıtık montaj gerekir. Kaynak analizi ayrıca konum ve baş modeli bilgisi ister. Analiz: Tahminleyiciyi, referansı, temiz süreyi ve ortak kaynakların ele alınışını belirtin. Doğrulama: İşlevsel ilişkiyi nedensel iletişim veya duygu sınıfı olarak yorumlamayın."
+      },
+      "basis": {
+        "en": "Method literature and author synthesis",
+        "tr": "Yöntem literatürü ve yazar sentezi"
+      },
+      "source_ids": [
+        "EK1225",
+        "S10"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: GOALS.connect"
+    },
+    {
+      "id": "policy:filter-intersection",
+      "title": {
+        "en": "Explicit filter intersection",
+        "tr": "Açık filtrelerin kesişimi"
+      },
+      "trigger": {
+        "en": "Supported coded fields are specified",
+        "tr": "Desteklenen kodlu alanlar belirtilmiş"
+      },
+      "effect": {
+        "en": "Intersect topic, presentation, mapped activity, family and positive detailed codes. Unknown inputs add no condition; profile, goal, design, budget and environment preferences do not become report filters.",
+        "tr": "Tema, sunum, eşlenen etkinlik, aile ve olumlu ayrıntılı kodlar kesiştirilir. Bilinmeyen girdi koşul eklemez; model, hedef, desen, bütçe ve çalışma ortamı tercihleri rapor filtresine dönüşmez."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: activity()/filterReports(); src/engine.js: filterReports()"
+    },
+    {
+      "id": "policy:activity-map",
+      "title": {
+        "en": "Activity resolution",
+        "tr": "Etkinliğin çözünürlüğü"
+      },
+      "trigger": {
+        "en": "Posture and EEG phase are combined",
+        "tr": "Postür ve EEG evresi birlikte belirtilmiş"
+      },
+      "effect": {
+        "en": "During-task sitting, standing and lying map to the same stationary code D. Walking maps to H; motor/mixed to M/K. A separate phase maps to S; posture alone does not filter.",
+        "tr": "Görev sırasında oturma, ayakta durma ve uzanma ortak D sabit koduna eşlenir. Yürüme H, motor/karma M/K olur. Ayrı evre S olur; yalnızca postür filtre uygulamaz."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: activity()"
+    },
+    {
+      "id": "policy:frequency",
+      "title": {
+        "en": "Report-based denominator",
+        "tr": "Rapor temelli payda"
+      },
+      "trigger": {
+        "en": "A distribution or matrix is requested",
+        "tr": "Dağılım veya matris isteniyor"
+      },
+      "effect": {
+        "en": "Count each report once per code. Multi-label totals can exceed the report denominator. The matrix counts theme–presentation co-occurrences, not suitability.",
+        "tr": "Her rapor kod başına bir kez sayılır. Çok etiketli toplamlar rapor paydasını aşabilir. Matris, uygunluğu değil tema–sunum birlikte kodlanmasını sayar."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/engine.js: distribution()/matrix()"
+    },
+    {
+      "id": "policy:coverage",
+      "title": {
+        "en": "Positive-code coverage",
+        "tr": "Olumlu kod kapsamı"
+      },
+      "trigger": {
+        "en": "Method distributions are shown",
+        "tr": "Yöntem dağılımları gösteriliyor"
+      },
+      "effect": {
+        "en": "Show reports with at least one positive code versus all selected reports for software, feature, output role and self-report. A missing code is not non-use or non-reporting.",
+        "tr": "Yazılım, öznitelik, çıktı rolü ve öz bildirim için en az bir olumlu kodu olan raporlar bütün seçili raporlara karşı gösterilir. Eksik kod, uygulanmama veya raporlanmama değildir."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/app.js: codingCoverage()"
+    },
+    {
+      "id": "policy:empty-relaxations",
+      "title": {
+        "en": "Explicit filter-removal alternatives",
+        "tr": "Açık filtre kaldırma seçenekleri"
+      },
+      "trigger": {
+        "en": "No reports match",
+        "tr": "Hiçbir rapor eşleşmiyor"
+      },
+      "effect": {
+        "en": "Keep the empty intersection. Display the count after removing one filter at a time; do not change selections automatically.",
+        "tr": "Boş kesişim korunur. Her seferinde tek filtre kaldırıldığında oluşan sayılar gösterilir; seçimler kendiliğinden değiştirilmez."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/engine.js: relaxations(); src/app.js: empty()"
+    },
+    {
+      "id": "policy:montage-check",
+      "title": {
+        "en": "Nominal target-pair check",
+        "tr": "Nominal hedef çift kontrolü"
+      },
+      "trigger": {
+        "en": "FAA target and a named frontal pair are specified",
+        "tr": "Frontal alfa asimetrisi ve hedef çift belirtilmiş"
+      },
+      "effect": {
+        "en": "Both sites in a fixed list produce pair-present; a missing site produces pair-absent; an unstated/configurable montage requires checking. Without this target/pair no positive configuration verdict is assigned.",
+        "tr": "Sabit konum listesinde iki konumun bulunması çift mevcut, eksik konum çift yok sonucunu üretir. Belirtilmemiş/yapılandırılabilir montaj doğrulama ister. Bu hedef/çift belirtilmeden olumlu yapılandırma sonucu atanmaz."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [
+        "EXT-FAA",
+        "STD-10-20"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: deviceProfiles()"
+    },
+    {
+      "id": "policy:profile-order",
+      "title": {
+        "en": "Neutral model ordering",
+        "tr": "Tarafsız model sıralaması"
+      },
+      "trigger": {
+        "en": "Nominal device profiles are displayed",
+        "tr": "Nominal cihaz profilleri gösteriliyor"
+      },
+      "effect": {
+        "en": "Group by pair-present, montage-check, unchecked and pair-absent; sort alphabetically by model name within each group. Family report counts do not determine order. These groups are not overall device-suitability scores.",
+        "tr": "Çift mevcut, montaj doğrulanmalı, henüz kontrol edilmedi ve çift yok durumlarına göre gruplanır; gruplarda model adıyla alfabetik sıralanır. Aile rapor sayıları sırayı değiştirmez. Gruplar genel cihaz uygunluğu puanı değildir."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/engine.js: candidates(); src/app.js: devices()"
+    },
+    {
+      "id": "policy:profile-selection",
+      "title": {
+        "en": "Explicitly selected model",
+        "tr": "Kullanıcının seçtiği model"
+      },
+      "trigger": {
+        "en": "A user selects a nominal profile",
+        "tr": "Kullanıcı nominal bir profil seçmiş"
+      },
+      "effect": {
+        "en": "Show that choice in a separately labeled section; do not turn it into an automatic top recommendation or a model-level report filter.",
+        "tr": "Seçim ayrı ve etiketli bir bölümde gösterilir; otomatik birinci öneriye veya model düzeyinde rapor filtresine dönüştürülmez."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/app.js: devices()"
+    },
+    {
+      "id": "policy:sample",
+      "title": {
+        "en": "Observed sample information",
+        "tr": "Gözlenen örneklem bilgisi"
+      },
+      "trigger": {
+        "en": "Selected reports contain sample values",
+        "tr": "Seçili raporlarda örneklem değerleri var"
+      },
+      "effect": {
+        "en": "Report median, range and available count separately for initial/analyzed samples; preserve missing values and do not calculate a required sample size.",
+        "tr": "Başlangıç/analiz örneklemleri için medyan, aralık ve bilgi bulunan rapor sayısı ayrı verilir; eksikler korunur ve gerekli örneklem sayısı hesaplanmaz."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: sample()"
+    },
+    {
+      "id": "policy:export",
+      "title": {
+        "en": "Traceable export",
+        "tr": "İzlenebilir dışa aktarım"
+      },
+      "trigger": {
+        "en": "A plan is exported",
+        "tr": "Plan dışa aktarılıyor"
+      },
+      "effect": {
+        "en": "Retain canonical answers, matched report IDs, source version, software/catalogue version and applied rule IDs. The UI adds language and display labels; source excerpts stay in their original language.",
+        "tr": "Standart yanıtlar, eşleşen rapor kimlikleri, kaynak sürümü, yazılım/katalog sürümü ve uygulanan kural kimlikleri korunur. Arayüz dil ve okunabilir etiketleri ekler; kaynak alıntıları kaynak dilinde kalır."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "Implementation specification in this release; no external validation is claimed.",
+        "tr": "Bu sürümün uygulama tanımıdır; dış doğrulama iddia edilmez."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/engine.js: exportPlan(); src/app.js: download()"
+    },
+    {
+      "id": "data-path:raw",
+      "title": {
+        "en": "Data path: raw",
+        "tr": "Veri yolu: raw"
+      },
+      "trigger": {
+        "en": "Data-access input = raw",
+        "tr": "Veri erişimi girdisi = raw"
+      },
+      "effect": {
+        "en": "MNE-Python: An open workflow is possible after checking the file reader, events and channel locations. Automatic compatibility with every model has not been established. EEGLAB: Check native/plugin import of the recording format, events and channel information. Assess access to MATLAB or another suitable working environment separately.",
+        "tr": "MNE-Python: Kayıt formatının okuyucusu, olaylar ve kanal konumları kontrol edilirse açık bir iş akışı kurulabilir; her cihaz modeli için otomatik uyumluluk doğrulanmadı. EEGLAB: Kayıt formatının yerel veya eklentiyle aktarımı, olaylar ve kanal bilgisi kontrol edilmeli; MATLAB/çalışma ortamına erişim ayrıca değerlendirilir."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [
+        "EK1243",
+        "MNE-DOC",
+        "EK1223",
+        "EEGLAB-DOC"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: plan() dataAccess branches"
+    },
+    {
+      "id": "data-path:features",
+      "title": {
+        "en": "Data path: features",
+        "tr": "Veri yolu: features"
+      },
+      "trigger": {
+        "en": "Data-access input = features",
+        "tr": "Veri erişimi girdisi = features"
+      },
+      "effect": {
+        "en": "Statistics / modeling from a feature table: Exported band/channel features can be analyzed with their calculation definition and timestamps. This layer does not support raw EEG cleaning or ERP reconstruction.",
+        "tr": "Özellik tablosu ile istatistik / modelleme: Dışa aktarılan bant/kanal özellikleri, hesap tanımı ve zaman damgasıyla analiz edilebilir. Bu katman ham EEG temizleme veya ERP yeniden üretimi sağlamaz."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [
+        "EK1225"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: plan() dataAccess branches"
+    },
+    {
+      "id": "data-path:vendor",
+      "title": {
+        "en": "Data path: vendor",
+        "tr": "Veri yolu: vendor"
+      },
+      "trigger": {
+        "en": "Data-access input = vendor",
+        "tr": "Veri erişimi girdisi = vendor"
+      },
+      "effect": {
+        "en": "Vendor-provided algorithm / software: Inspect the indices actually exported, with their names, versions, intervals and definitions. An independent raw-EEG analysis path has not been established.",
+        "tr": "Cihazın sağladığı algoritma / yazılım: Yalnızca fiilen dışa aktarılan indisleri; isim, sürüm, zaman aralığı ve tanımlarıyla inceleyin. Ham EEG’ye dayalı bağımsız analiz önerilmedi."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [
+        "EK1225"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: plan() dataAccess branches"
+    },
+    {
+      "id": "data-path:unknown",
+      "title": {
+        "en": "Data path: unknown",
+        "tr": "Veri yolu: unknown"
+      },
+      "trigger": {
+        "en": "Data-access input = unknown",
+        "tr": "Veri erişimi girdisi = unknown"
+      },
+      "effect": {
+        "en": "EEGLAB / MNE-Python: First establish the available data layer, format and license. No definite platform decision has been made.",
+        "tr": "EEGLAB / MNE-Python: Önce hangi veri katmanının, hangi formatta ve hangi lisansla alınabildiği belirlenmeli; şu anda kesin platform kararı verilmedi."
+      },
+      "basis": {
+        "en": "Author-defined software policy",
+        "tr": "Yazarların tanımladığı yazılım davranışı"
+      },
+      "source_ids": [
+        "EEGLAB-DOC",
+        "MNE-DOC"
+      ],
+      "locator_status": {
+        "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
+        "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+      },
+      "limit": {
+        "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
+        "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
+      },
+      "implementation": "src/core.js: plan() dataAccess branches"
+    }
+  ]
+}
