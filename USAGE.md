@@ -1,4 +1,4 @@
-# Using EEG Method Planner v0.4.0
+# Using EEG Method Planner v0.5.0
 
 Open https://bahadircertel.github.io/EEG-method-planner/. The default language is English. The top-right selector offers Turkish without clearing your answers.
 
@@ -22,3 +22,7 @@ Original archive excerpts and bibliographic source text retain their original la
 ## Local use and storage
 
 Open the downloaded `index.html` in a current browser for offline operation. External DOI/source links need internet access. Selections are stored in this browser; **New plan** resets them. The tested application workflows do not upload selections to an application server.
+
+## Catalogue and examples
+
+Use the footer buttons to inspect rule grounds or load one of three developer-defined examples. The examples return 85, 18 and zero reports. They illustrate partial choices, movement requirements and an adverse data-access conflict. Their acceptance traces are in `scenario_results.json`; they are not user-study findings. Device cards are grouped by nominal pair check and alphabetized. Family frequencies do not determine their order. The selected model is displayed separately.
