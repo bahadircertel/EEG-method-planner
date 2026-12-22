@@ -1,0 +1,15 @@
+{
+  "name": "eeg-method-planner",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Traceable architectural EEG research planning prototype",
+  "scripts": {
+    "test": "node test_engine.cjs && node test_revision.cjs && node run_scenarios.cjs",
+    "test:browser": "node test_browser.cjs && node test_revision_browser.cjs",
+    "test:language": "node audit_language.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "license": "MIT"
+}
