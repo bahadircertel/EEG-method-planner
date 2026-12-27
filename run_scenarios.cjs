@@ -10,7 +10,7 @@ for(const s of S){
  check('declared inputs retained',()=>{for(const [k,v] of Object.entries(s.answers))assert.equal(p.answers[k],v);});
  check('required experimental reminders',()=>{for(const id of s.required_requirements)assert(p.requirements.some(x=>x.id===id),id);});
  check('required notices',()=>{for(const id of s.required_notices)assert(p.notices.some(x=>x.id===id),id);});
- check('exported matched IDs and source version',()=>{assert.deepEqual(x.matchedReportIds,p.reportIds);assert.equal(x.sourceVersion.workbook_sha256,B.provenance.workbook_sha256);assert.equal(x.ruleCatalogueVersion,'0.5.0');});
+ check('exported matched IDs and source version',()=>{assert.deepEqual(x.matchedReportIds,p.reportIds);assert.equal(x.sourceVersion.workbook_sha256,B.provenance.workbook_sha256);assert.equal(x.ruleCatalogueVersion,'0.6.0');});
  if(s.id==='S1'){
   check('fixed EPOC X target pair present',()=>assert.equal(p.profiles.find(x=>x.name==='EMOTIV EPOC X').check,'pair-present'));
   check('Insight and Muse 2 pair absent',()=>{for(const name of ['EMOTIV Insight','Muse 2'])assert.equal(p.profiles.find(x=>x.name===name).check,'pair-absent');});

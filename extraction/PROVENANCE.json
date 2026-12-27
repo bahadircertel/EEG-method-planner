@@ -1,0 +1,12 @@
+{
+  "scope": "Replays the historical note-to-code transformation; does not repeat original full-text review or change the frozen V47-linked application bundle.",
+  "historical_script_sha256": "9f91fb7e74e969a7bb87c0c7fda9ca02459d4b352284330a4bb0474433cd01b8",
+  "historical_codebook_sha256": "02bcafbf6fdb63450f753df1d630a35c3fba878c677e7eaf3af1b657d463e78d",
+  "changes": "Only task-local input/output root assignments in the historical extraction script.",
+  "input_files": {
+    "S08_ortak_kodlama_370.csv": "fcaa89c1130b86ec67284ecfc3d343bb3db0b782226e6cb11298e949d840d219",
+    "S07_yontem_cikarimlari_443.csv": "a94fed68a18b28133d899cd5a3288918afcff15eb2da9b30dd54a3446f08f786",
+    "S10_model_rolleri_63.csv": "024d83fcf15d05d2e5ed6668dac6db5b3b633bc275a0236e08a0bdef0c02e5d9",
+    "KAYNAK_ROLLERI_VE_ATIF_ESLESTIRME_494_V33.csv": "49936cc5eab8de4288d9b556a3b6d0cd8cf4cfc50b60e9b24de7c0583158d954"
+  }
+}

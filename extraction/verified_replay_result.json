@@ -1,0 +1,12 @@
+{
+  "codebook_equal": true,
+  "evidence_equal": true,
+  "source_notes_equal": true,
+  "raw_replay_sha256": "7c1e9cebf22b911abce8adcb174579c167ef428ef242468b7db35ad25af86fd1",
+  "archived_original_sha256": "7c1e9cebf22b911abce8adcb174579c167ef428ef242468b7db35ad25af86fd1",
+  "counts": {
+    "codebook": 230,
+    "evidence": 4218,
+    "notes": 3519
+  }
+}

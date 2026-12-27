@@ -23,3 +23,11 @@ Version 0.4.0 adds a local English display catalogue with 394 entries and an opt
 ## Version 0.5.0
 
 The 370-report bundle is byte-for-byte unchanged. New documents describe 45 rule families/targets/policies and three developer-defined acceptance scenarios. They do not independently validate provisional source annotations. Positive-code coverage in the full corpus: software 253/370; EEG feature 294/370; output role 169/370; self-report 86/370. These are archive-code coverage values, not original-publication reporting-completeness scores. Source locators in the rule catalogue are article/document-level unless stated otherwise; exact passages were not re-audited in this revision.
+
+## Version 0.6.0
+
+The canonical bundle is unchanged (data version 0.3.0). Its sources object includes the 494 bibliographic catalogue entries plus EEGLAB-DOC and MNE-DOC. The historical not_publicly_deployed flag describes the old archive snapshot; schema 0.4 omits it from exported sourceVersion and separately states the static/offline distribution mode without inferring current host status.
+
+Replaying four archived input CSV files with the historical dictionary/script produced the exact v0.2 JSON SHA-256: 7c1e9cebf22b911abce8adcb174579c167ef428ef242468b7db35ad25af86fd1. Codebook, evidence and note objects match the current bundle. This is transformation reproducibility, not a new human annotation check. See extraction/ and its verified result.
+
+Eleven AI-assisted source-passage checks cover selected critical clauses in twenty catalogue entries. Locations, access mode and limits are inspectable; there was no independent expert or participant evaluation. Other entries and unchecked clauses retain their declared status. Source PDFs are not redistributed.

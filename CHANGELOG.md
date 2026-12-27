@@ -1,5 +1,12 @@
 # Release history
 
+## 0.6.0 — 2026-12-23
+
+- Added source-passage checks, 56 technical cases, nine detected mutants and historical extraction replay.
+- Clarified ERP baseline/data categories and 494 bibliographic + two auxiliary documents.
+- Export schema 0.4 adds complete active policies and separates current distribution from archived data metadata.
+- Preserved canonical report bundle, neutral ordering, partial inputs and scenario counts.
+
 ## 0.5.0 — 2026-12-22
 
 - Neutral device ordering by nominal target-pair state, then model name; family frequencies no longer break ties.

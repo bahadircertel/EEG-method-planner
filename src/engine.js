@@ -1,7 +1,7 @@
 (function(scope){
   'use strict';
   const C=typeof module!=='undefined'&&module.exports?require('./core.js'):scope.EEGPlannerEngine;
-  const VERSION='0.5.0';
+  const VERSION='0.6.0';
   const METHOD_FIELDS={software:'Yazılım / araç anımı',feature:'EEG özellik ailesi',output_role:'Çıktı rolü',self_report:'Öznel ölçüm anımı'};
   const DEFAULTS={...C.DEFAULTS,software:'',feature:'',outputRole:'',selfReport:'',algorithm:'',profile:''};
   function defaults(input={}){const a={...DEFAULTS};for(const k in a)if(typeof input[k]==='string')a[k]=input[k].slice(0,160);return a;}
@@ -34,7 +34,25 @@
     if(a.profile&&a.family&&bundle.profiles.find(p=>p.name===a.profile)?.family!==a.family)base.notices.push({id:'profile-family-conflict',kind:'constraint',text:'Seçilen nominal model ile literatür ailesi filtresi farklı. Karşılaştırmayı sürdürüyorsanız iki seçimin farklı birimleri temsil ettiğini planınızda açıklayın.',sources:[]});
     return {...base,version:VERSION,answers:a,reportIds:rows.map(r=>r.id),profiles:candidates(bundle,a,rows),distributions:{family:distribution(rows,'family'),presentation:distribution(rows,'p'),activity:distribution(rows,'a'),software:distribution(rows,'software'),feature:distribution(rows,'feature'),output:distribution(rows,'output_role'),selfReport:distribution(rows,'self_report')},matrix:matrix(rows),relaxations:relaxations(bundle,a),sample:C.sample(rows,'n0'),analysisSample:C.sample(rows,'n1'),provenance:bundle.provenance};
   }
-  function exportPlan(bundle,input){const p=plan(bundle,input);return {schema:'eeg-method-plan/0.3',createdAt:new Date().toISOString(),answers:p.answers,matchedReportIds:p.reportIds,denominator:p.reportIds.length,ruleCatalogueVersion:VERSION,deviceOrdering:'target-pair status, then model name; family frequencies do not determine order',appliedRuleIds:[...(p.goal?['goal:'+p.answers.goal]:[]),...p.requirements.map(x=>x.id),...p.notices.map(x=>x.id),'data-path:'+(p.answers.dataAccess||'unknown'),'policy:profile-order',...(p.answers.goal==='faa'&&p.answers.pair?['policy:montage-check']:[])],sourceVersion:bundle.provenance,goal:p.goal,platforms:p.platforms,requirements:p.requirements,notices:p.notices,deviceChecks:p.profiles.map(x=>({name:x.name,check:x.check,reason:x.reason,sources:x.sources,observedFamilyReports:x.familyReports})),sample:p.sample,analysisSample:p.analysisSample,interpretation:'Frequencies describe the selected report corpus; no validated suitability probability or sample-size recommendation.'};}
+  function exportPlan(bundle,input){
+    const p=plan(bundle,input);
+    const {not_publicly_deployed:archivedDeploymentFlag,...sourceVersion}=bundle.provenance;
+    const conditional=[...(p.goal?['goal:'+p.answers.goal]:[]),...p.requirements.map(x=>x.id),...p.notices.map(x=>x.id),'data-path:'+(p.answers.dataAccess||'unknown')];
+    const policies=['policy:filter-intersection','policy:frequency','policy:coverage','policy:profile-order','policy:sample','policy:export'];
+    if(p.answers.window==='separate'||(p.answers.window==='during'&&p.answers.posture))policies.push('policy:activity-map');
+    if(p.relaxations.length)policies.push('policy:empty-relaxations');
+    if(p.answers.profile)policies.push('policy:profile-selection');
+    if(p.answers.goal==='faa'&&p.answers.pair)policies.push('policy:montage-check');
+    return {schema:'eeg-method-plan/0.4',applicationVersion:VERSION,createdAt:new Date().toISOString(),answers:p.answers,matchedReportIds:p.reportIds,denominator:p.reportIds.length,ruleCatalogueVersion:VERSION,
+      deviceOrdering:'target-pair status, then model name; family frequencies do not determine order',
+      appliedRuleIds:[...new Set([...conditional,...policies])],
+      ruleTraceScope:'Conditional guidance and active general policies for the evaluated/exported plan; an identifier records execution, not scientific validation.',
+      sourceVersion,
+      provenanceNote:'Source-data version and application version are separate. Historical deployment fields are omitted from sourceVersion; the immutable source-bundle checksum identifies the archive.',
+      distribution:{mode:'static web or offline file',publicEntryPoint:'https://bahadircertel.github.io/EEG-method-planner/',currentHostStatus:'not inferred by the offline engine'},
+      sourceCounts:{mappedReports:bundle.reports.length,bibliographicCatalogue:bundle.provenance.full_catalogue,auxiliaryOnlineDocuments:Object.keys(bundle.sources).length-bundle.provenance.full_catalogue,sourceObjects:Object.keys(bundle.sources).length},
+      goal:p.goal,platforms:p.platforms,requirements:p.requirements,notices:p.notices,deviceChecks:p.profiles.map(x=>({name:x.name,check:x.check,reason:x.reason,sources:x.sources,observedFamilyReports:x.familyReports})),sample:p.sample,analysisSample:p.analysisSample,interpretation:'Frequencies describe the selected report corpus; no validated suitability probability or sample-size recommendation.'};
+  }
   function csv(rows){const quote=x=>'"'+String(x??'').replace(/^[=+@-]/,m=>"'"+m).replaceAll('"','""')+'"';const header=['ID','Yazar/yıl','Başlık','Cihaz ailesi','Cihaz/sistem','Sunum kodu','Etkinlik kodu','Başlangıç n','Analiz n','Kanal','DOI/URL'];return '\uFEFF'+[header,...rows.map(r=>[r.id,r.label,r.title,r.family,r.device,r.p,r.a,r.n0,r.n1,r.channels,r.url])].map(r=>r.map(quote).join(';')).join('\r\n');}
   const api={...C,VERSION,DEFAULTS,METHOD_FIELDS,defaults,filterReports,distribution,matrix,relaxations,candidates,plan,exportPlan,csv};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;

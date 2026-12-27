@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "design": "Developer-defined acceptance scenarios evaluated against the existing coded archive; no human participants, expert agreement, device performance or decision-quality outcome.",
   "checks": 30,
   "failed": 0,
@@ -257,7 +257,14 @@
         "within",
         "goal-not-frequency-filter",
         "data-path:raw",
+        "policy:filter-intersection",
+        "policy:frequency",
+        "policy:coverage",
         "policy:profile-order",
+        "policy:sample",
+        "policy:export",
+        "policy:empty-relaxations",
+        "policy:profile-selection",
         "policy:montage-check"
       ],
       "checks": [
@@ -516,7 +523,14 @@
         "within",
         "goal-not-frequency-filter",
         "data-path:raw",
-        "policy:profile-order"
+        "policy:filter-intersection",
+        "policy:frequency",
+        "policy:coverage",
+        "policy:profile-order",
+        "policy:sample",
+        "policy:export",
+        "policy:activity-map",
+        "policy:empty-relaxations"
       ],
       "checks": [
         {
@@ -748,7 +762,13 @@
         "goal-not-frequency-filter",
         "method-precode",
         "data-path:vendor",
-        "policy:profile-order"
+        "policy:filter-intersection",
+        "policy:frequency",
+        "policy:coverage",
+        "policy:profile-order",
+        "policy:sample",
+        "policy:export",
+        "policy:empty-relaxations"
       ],
       "checks": [
         {

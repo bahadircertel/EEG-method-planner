@@ -1,7 +1,7 @@
 {
   "catalogue": {
-    "version": "0.5.0",
-    "created": "2026-12-22",
+    "version": "0.6.0",
+    "created": "2026-12-23",
     "scope": {
       "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
       "tr": "Uygulanan kural aileleri, hedef rehberliği ve yazılım kurallarının kataloğudur. Geliştirici tanımıdır; bağımsız uzman doğrulaması değildir."
@@ -37,7 +37,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "no-match",
@@ -66,7 +67,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "small-set",
@@ -95,7 +97,8 @@
           "en": "The threshold of five is an author-selected display caution, not a validated adequacy or statistical threshold.",
           "tr": "Beş eşiği, yazarların seçtiği bir gösterim uyarısıdır; doğrulanmış yeterlilik veya istatistik eşiği değildir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "posture-resolution",
@@ -124,7 +127,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "separate-window",
@@ -148,14 +152,17 @@
           "N01"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA04. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA04. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA04"
+        ]
       },
       {
         "id": "window-open",
@@ -186,7 +193,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "walking",
@@ -210,14 +218,17 @@
           "N01"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA04. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA04. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA04"
+        ]
       },
       {
         "id": "hmd",
@@ -241,14 +252,17 @@
           "N01"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA04. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA04. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA04"
+        ]
       },
       {
         "id": "wayfinding",
@@ -272,14 +286,17 @@
           "N01"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA04. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA04. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA04"
+        ]
       },
       {
         "id": "within",
@@ -308,7 +325,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "between",
@@ -337,7 +355,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "matlab-access",
@@ -361,14 +380,17 @@
           "EEGLAB-DOC"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA03. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA03. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA03"
+        ]
       },
       {
         "id": "features-only",
@@ -392,14 +414,17 @@
           "EK1225"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA02. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA02. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA02"
+        ]
       },
       {
         "id": "vendor-only",
@@ -424,14 +449,17 @@
           "EK1245"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA05. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA05. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA05"
+        ]
       },
       {
         "id": "data-open",
@@ -462,7 +490,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "target-data-conflict",
@@ -488,14 +517,18 @@
           "STD-10-20"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA02, SA11. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA02, SA11. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA02",
+          "SA11"
+        ]
       },
       {
         "id": "faa-feature-condition",
@@ -519,14 +552,17 @@
           "EXT-FAA"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA01. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA01. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA01"
+        ]
       },
       {
         "id": "faa-vendor-conflict",
@@ -550,14 +586,17 @@
           "EXT-FAA"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA01. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA01. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA01"
+        ]
       },
       {
         "id": "model-family-mismatch",
@@ -588,7 +627,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "epoc-x-montage",
@@ -612,14 +652,17 @@
           "TEK-epocx"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA08. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA08. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": [
+          "SA08"
+        ]
       },
       {
         "id": "cost-open",
@@ -648,7 +691,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "goal-not-frequency-filter",
@@ -677,7 +721,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: plan()"
+        "implementation": "src/core.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "method-precode",
@@ -706,7 +751,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/engine.js: plan()"
+        "implementation": "src/engine.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "profile-family-conflict",
@@ -735,7 +781,8 @@
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/engine.js: plan()"
+        "implementation": "src/engine.js: plan()",
+        "source_check_ids": []
       },
       {
         "id": "goal:preference",
@@ -760,14 +807,17 @@
           "EK1244"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA06. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA06. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.preference"
+        "implementation": "src/core.js: GOALS.preference",
+        "source_check_ids": [
+          "SA06"
+        ]
       },
       {
         "id": "goal:va",
@@ -794,14 +844,17 @@
           "EK1244"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA06. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA06. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.va"
+        "implementation": "src/core.js: GOALS.va",
+        "source_check_ids": [
+          "SA06"
+        ]
       },
       {
         "id": "goal:emotion",
@@ -826,14 +879,18 @@
           "EK1245"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA06, SA07. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA06, SA07. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.emotion"
+        "implementation": "src/core.js: GOALS.emotion",
+        "source_check_ids": [
+          "SA06",
+          "SA07"
+        ]
       },
       {
         "id": "goal:cognition",
@@ -858,14 +915,17 @@
           "EK1225"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA05. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA05. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.cognition"
+        "implementation": "src/core.js: GOALS.cognition",
+        "source_check_ids": [
+          "SA05"
+        ]
       },
       {
         "id": "goal:faa",
@@ -890,14 +950,17 @@
           "STD-10-20"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA01. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA01. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.faa"
+        "implementation": "src/core.js: GOALS.faa",
+        "source_check_ids": [
+          "SA01"
+        ]
       },
       {
         "id": "goal:erp",
@@ -910,8 +973,8 @@
           "tr": "Analiz hedefi = erp"
         },
         "effect": {
-          "en": "Output: ERP amplitude/latency or a time–frequency change around a defined event. Channels: Locations must cover the target response distribution. A universal channel list cannot be specified without the event and time window. Analysis: Raw EEG, reliable event markers, a baseline and enough clean trials per condition are required. Validation: Distinguish stimuli, blinks, decisions and transitions. Measure timing error and retained trials.",
-          "tr": "Çıktı: Tanımlanmış olay çevresinde ERP genliği/gecikmesi veya zaman-frekans değişimi. Kanallar: Hedef yanıtın dağılımını kapsayan konumlar gerekir; olay türü ve zaman penceresi olmadan evrensel kanal listesi verilemez. Analiz: Ham EEG, güvenilir olay işaretleri, başlangıç düzeyi ve koşul başına yeterli temiz tekrar gerekir. Doğrulama: Uyaran, göz kırpma, karar ve geçiş olaylarını ayırın; zamanlama hatasını ve analizde kalan tekrarları ölçün."
+          "en": "Output: ERP amplitude/latency or a time–frequency change around a defined event. Channels: Locations must cover the target response distribution. A universal channel list cannot be specified without the event and time window. Analysis: Channel time series, reliable event markers and enough clean trials are required; justify the baseline/correction choice and time window. Validation: Distinguish stimuli, blinks, decisions and transitions. Measure timing error and retained trials.",
+          "tr": "Çıktı: Tanımlanmış olay çevresinde ERP genliği/gecikmesi veya zaman-frekans değişimi. Kanallar: Hedef yanıtın dağılımını kapsayan konumlar gerekir; olay türü ve zaman penceresi olmadan evrensel kanal listesi verilemez. Analiz: Kanal zaman serisi, güvenilir olay işaretleri ve yeterli temiz tekrar gerekir; başlangıç düzeyi/düzeltme seçimi ve zaman penceresi gerekçelendirilir. Doğrulama: Uyaran, göz kırpma, karar ve geçiş olaylarını ayırın; zamanlama hatasını ve analizde kalan tekrarları ölçün."
         },
         "basis": {
           "en": "Method literature and author synthesis",
@@ -923,14 +986,17 @@
           "STD-10-20"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA02. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA02. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.erp"
+        "implementation": "src/core.js: GOALS.erp",
+        "source_check_ids": [
+          "SA02"
+        ]
       },
       {
         "id": "goal:connect",
@@ -955,14 +1021,17 @@
           "S10"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA11. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA11. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
           "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
         },
-        "implementation": "src/core.js: GOALS.connect"
+        "implementation": "src/core.js: GOALS.connect",
+        "source_check_ids": [
+          "SA11"
+        ]
       },
       {
         "id": "policy:filter-intersection",
@@ -991,7 +1060,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: activity()/filterReports(); src/engine.js: filterReports()"
+        "implementation": "src/core.js: activity()/filterReports(); src/engine.js: filterReports()",
+        "source_check_ids": []
       },
       {
         "id": "policy:activity-map",
@@ -1020,7 +1090,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: activity()"
+        "implementation": "src/core.js: activity()",
+        "source_check_ids": []
       },
       {
         "id": "policy:frequency",
@@ -1049,7 +1120,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/engine.js: distribution()/matrix()"
+        "implementation": "src/engine.js: distribution()/matrix()",
+        "source_check_ids": []
       },
       {
         "id": "policy:coverage",
@@ -1078,7 +1150,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/app.js: codingCoverage()"
+        "implementation": "src/app.js: codingCoverage()",
+        "source_check_ids": []
       },
       {
         "id": "policy:empty-relaxations",
@@ -1107,7 +1180,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/engine.js: relaxations(); src/app.js: empty()"
+        "implementation": "src/engine.js: relaxations(); src/app.js: empty()",
+        "source_check_ids": []
       },
       {
         "id": "policy:montage-check",
@@ -1132,14 +1206,19 @@
           "STD-10-20"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA08, SA09, SA10. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA08, SA09, SA10. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: deviceProfiles()"
+        "implementation": "src/core.js: deviceProfiles()",
+        "source_check_ids": [
+          "SA08",
+          "SA09",
+          "SA10"
+        ]
       },
       {
         "id": "policy:profile-order",
@@ -1168,7 +1247,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/engine.js: candidates(); src/app.js: devices()"
+        "implementation": "src/engine.js: candidates(); src/app.js: devices()",
+        "source_check_ids": []
       },
       {
         "id": "policy:profile-selection",
@@ -1197,7 +1277,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/app.js: devices()"
+        "implementation": "src/app.js: devices()",
+        "source_check_ids": []
       },
       {
         "id": "policy:sample",
@@ -1226,7 +1307,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: sample()"
+        "implementation": "src/core.js: sample()",
+        "source_check_ids": []
       },
       {
         "id": "policy:export",
@@ -1255,7 +1337,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/engine.js: exportPlan(); src/app.js: download()"
+        "implementation": "src/engine.js: exportPlan(); src/app.js: download()",
+        "source_check_ids": []
       },
       {
         "id": "data-path:raw",
@@ -1282,14 +1365,17 @@
           "EEGLAB-DOC"
         ],
         "locator_status": {
-          "en": "Article/document-level links retained. Exact source page/paragraph was not re-audited for this software revision; inspect the linked document.",
-          "tr": "Makale/belge düzeyindeki bağlantılar korunmuştur. Bu yazılım revizyonunda kesin sayfa/paragraf yeniden denetlenmemiştir; bağlantılı belge incelenmelidir."
+          "en": "Selected critical clauses checked; see SA03. Other clauses retain their stated source/synthesis limits.",
+          "tr": "Seçili kritik ifadeler kontrol edildi; bkz. SA03. Diğer ifadelerde belirtilen kaynak/sentez sınırları sürer."
         },
         "limit": {
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: plan() dataAccess branches"
+        "implementation": "src/core.js: plan() dataAccess branches",
+        "source_check_ids": [
+          "SA03"
+        ]
       },
       {
         "id": "data-path:features",
@@ -1320,7 +1406,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: plan() dataAccess branches"
+        "implementation": "src/core.js: plan() dataAccess branches",
+        "source_check_ids": []
       },
       {
         "id": "data-path:vendor",
@@ -1351,7 +1438,8 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: plan() dataAccess branches"
+        "implementation": "src/core.js: plan() dataAccess branches",
+        "source_check_ids": []
       },
       {
         "id": "data-path:unknown",
@@ -1383,7 +1471,298 @@
           "en": "Documents behavior and information limits; it does not establish scientific suitability or user benefit.",
           "tr": "Davranışı ve bilgi sınırlarını belgeler; bilimsel uygunluk veya kullanıcı yararını kanıtlamaz."
         },
-        "implementation": "src/core.js: plan() dataAccess branches"
+        "implementation": "src/core.js: plan() dataAccess branches",
+        "source_check_ids": []
+      }
+    ],
+    "source_audits": [
+      {
+        "id": "SA01",
+        "rule_ids": [
+          "goal:faa",
+          "faa-feature-condition",
+          "faa-vendor-conflict"
+        ],
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449497/",
+        "locator": {
+          "en": "Smith et al. (2017), subsections on asymmetry-score calculation and reference transformations.",
+          "tr": "Smith ve ark. (2017), asimetri hesabı ve referans dönüşümleri alt bölümleri."
+        },
+        "checked_clause": {
+          "en": "Defined bilateral alpha powers and subtraction direction support a reproducible asymmetry score; reference choice affects interpretation.",
+          "tr": "Tanımlı iki taraflı alfa güçleri ve çıkarma yönü hesabı belirler; referans seçimi yorumu etkiler."
+        },
+        "condition": {
+          "en": "Scalar vendor indices do not supply those inputs. No universal emotion-coordinate mapping is inferred.",
+          "tr": "Üretici indisleri bu girdileri sağlamaz. Evrensel duygu koordinatı eşlemesi çıkarılmaz."
+        },
+        "access": "Indexed full-text subsections read; article metadata verified.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA02",
+        "rule_ids": [
+          "goal:erp",
+          "target-data-conflict",
+          "features-only"
+        ],
+        "url": "https://mne.tools/stable/generated/mne.Epochs.html",
+        "locator": {
+          "en": "MNE Epochs API: raw/events/tmin/tmax/baseline parameters, documentation 1.13.2.",
+          "tr": "MNE Epochs API: raw/events/tmin/tmax/baseline parametreleri; belge 1.13.2."
+        },
+        "checked_clause": {
+          "en": "Event identity/timing and channel time series define epochs. Baseline correction is optional and must be specified, not imposed universally.",
+          "tr": "Olay kimliği/zamanı ve kanal zaman serisi epokları tanımlar. Başlangıç düzeltmesi evrensel zorunluluk değildir; seçim açıklanmalıdır."
+        },
+        "condition": {
+          "en": "Here features means band/channel summary values, not event-locked waveforms. This is not an actual file-import test.",
+          "tr": "Burada öznitelik, olay dalga biçimi değil bant/kanal özetidir. Fiilî dosya aktarımı sınanmamıştır."
+        },
+        "access": "Official API parameter descriptions read.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA03",
+        "rule_ids": [
+          "data-path:raw",
+          "matlab-access"
+        ],
+        "url": "https://eeglab.org/tutorials/04_Import/Importing_Continuous_and_Epoched_Data.html",
+        "locator": {
+          "en": "EEGLAB tutorial: introductory format/plugin guidance and import-data section.",
+          "tr": "EEGLAB öğreticisi: girişteki biçim/eklenti açıklaması ve veri içe aktarma bölümü."
+        },
+        "checked_clause": {
+          "en": "Continuous or epoched recordings require an appropriate importer; some formats need plugins.",
+          "tr": "Sürekli veya epoklanmış kayıt için uygun okuyucu gerekir; bazı biçimler eklenti ister."
+        },
+        "condition": {
+          "en": "Software preference does not establish a particular hardware, licence or import path.",
+          "tr": "Yazılım tercihi, belirli donanım/lisans veya aktarım yolunu doğrulamaz."
+        },
+        "access": "Official tutorial read.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA04",
+        "rule_ids": [
+          "walking",
+          "hmd",
+          "wayfinding",
+          "separate-window"
+        ],
+        "url": "https://doi.org/10.1016/j.jenvp.2024.102308",
+        "locator": {
+          "en": "Gramann (2024), PDF pp. 14–15, §§5.1–5.4 and Fig. 5; event-analysis discussion p. 8.",
+          "tr": "Gramann (2024), PDF s. 14–15, §5.1–5.4 ve Şekil 5; olay analizi tartışması s. 8."
+        },
+        "checked_clause": {
+          "en": "Mobility, synchronization, electrode distribution, contact stability and preprocessing interact with the protocol. Event analysis needs identifiable events.",
+          "tr": "Hareket, eşzamanlama, elektrot dağılımı, temas kararlılığı ve ön işleme protokolle ilişkilidir. Olay analizi tanımlanabilir olay gerektirir."
+        },
+        "condition": {
+          "en": "HMD-fit and route-event reminders are operational author synthesis; no specific mobile protocol or device performance is validated.",
+          "tr": "HMD uyumu ve rota olayı hatırlatmaları işlemsel yazar sentezidir; belirli bir protokol veya cihaz performansı doğrulanmaz."
+        },
+        "access": "User-provided full PDF; complete relevant pages visually inspected.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA05",
+        "rule_ids": [
+          "vendor-only",
+          "goal:cognition"
+        ],
+        "url": "https://doi.org/10.1016/j.jenvp.2024.102308",
+        "locator": {
+          "en": "Gramann (2024), PDF p. 16, §5.5, feature interpretation and proprietary-parameter discussion.",
+          "tr": "Gramann (2024), PDF s. 16, §5.5, öznitelik yorumu ve üretici parametreleri tartışması."
+        },
+        "checked_clause": {
+          "en": "Psychological interpretation needs protocol-specific empirical support; an undisclosed index does not establish a stable psychological indicator.",
+          "tr": "Psikolojik yorum protokole özgü ampirik dayanak gerektirir; kapalı bir indis kararlı psikolojik göstergeyi kanıtlamaz."
+        },
+        "condition": {
+          "en": "This supports caution, not a judgement that every commercial output is invalid.",
+          "tr": "Bu, bütün ticari çıktıların geçersizliği kararı değil, yorum ihtiyatıdır."
+        },
+        "access": "User-provided full PDF; complete relevant page visually inspected.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA06",
+        "rule_ids": [
+          "goal:emotion",
+          "goal:va",
+          "goal:preference"
+        ],
+        "url": "https://doi.org/10.3389/fnins.2024.1373515",
+        "locator": {
+          "en": "Brookshire et al. (2024), PDF p. 2 (introduction) and p. 8, §4.1.",
+          "tr": "Brookshire ve ark. (2024), PDF s. 2 (giriş) ve s. 8, §4.1."
+        },
+        "checked_clause": {
+          "en": "Evaluation of generalization to new people must avoid sharing a participant’s segments between training and test.",
+          "tr": "Yeni kişilere genelleme değerlendirmesinde aynı kişinin parçaları eğitim ve test arasında paylaşılmamalıdır."
+        },
+        "condition": {
+          "en": "The checked clause concerns prediction validation. It does not prescribe labels, a montage or an accuracy threshold.",
+          "tr": "Kontrol edilen ifade kestirim doğrulamasıdır; etiket, montaj veya başarı eşiği belirlemez."
+        },
+        "access": "User-provided full PDF; relevant text and p. 2 visually inspected.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA07",
+        "rule_ids": [
+          "goal:emotion"
+        ],
+        "url": "https://doi.org/10.3389/fpsyg.2023.1289816",
+        "locator": {
+          "en": "Zhang et al. (2024), PDF p. 2, discussion of accuracy and subject-dependent evaluation.",
+          "tr": "Zhang ve ark. (2024), PDF s. 2, başarı ve kişiye bağımlı değerlendirme tartışması."
+        },
+        "checked_clause": {
+          "en": "Class definitions and subject-dependent versus subject-independent evaluation affect the meaning of reported accuracy.",
+          "tr": "Sınıf tanımları ve kişiye bağımlı/bağımsız değerlendirme, bildirilen başarının anlamını değiştirir."
+        },
+        "condition": {
+          "en": "The planner does not train a model or predict achievable accuracy.",
+          "tr": "Planlayıcı model eğitmez veya ulaşılabilir başarıyı kestirmez."
+        },
+        "access": "User-provided full PDF; complete relevant page visually inspected.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA08",
+        "rule_ids": [
+          "epoc-x-montage",
+          "policy:montage-check"
+        ],
+        "url": "https://emotiv.gitbook.io/epoc-x-user-manual/introduction/technical-specifications",
+        "locator": {
+          "en": "EPOC X manual, Technical specifications, channel-name table.",
+          "tr": "EPOC X kılavuzu, Technical specifications, kanal adları tablosu."
+        },
+        "checked_clause": {
+          "en": "The named fixed montage includes F3 and F4.",
+          "tr": "Adlandırılan sabit montaj F3 ve F4 konumlarını içerir."
+        },
+        "condition": {
+          "en": "Only nominal locations checked; references, licences, export formats and signal quality are separate.",
+          "tr": "Yalnızca nominal konumlar kontrol edildi; referans, lisans, biçim ve sinyal kalitesi ayrıdır."
+        },
+        "access": "Official manufacturer indexed specification table read.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA09",
+        "rule_ids": [
+          "policy:montage-check"
+        ],
+        "url": "https://emotiv.gitbook.io/insight-manual/introduction/technical-specifications",
+        "locator": {
+          "en": "Insight manual, Technical Specifications, channel names (both listed generations).",
+          "tr": "Insight kılavuzu, Technical Specifications, kanal adları (listelenen iki nesil)."
+        },
+        "checked_clause": {
+          "en": "AF3/AF4/T7/T8/Pz does not supply the specified F3/F4 pair.",
+          "tr": "AF3/AF4/T7/T8/Pz, belirtilen F3/F4 çiftini sağlamaz."
+        },
+        "condition": {
+          "en": "This is not a judgement about other measurements available from Insight.",
+          "tr": "Bu, Insight ile yapılabilen diğer ölçümler hakkında karar değildir."
+        },
+        "access": "Official manufacturer indexed specification table read.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA10",
+        "rule_ids": [
+          "policy:montage-check"
+        ],
+        "url": "https://choosemuse.com/products/muse-2",
+        "locator": {
+          "en": "Muse 2 product technical specifications, electrode positions.",
+          "tr": "Muse 2 ürün teknik özellikleri, elektrot konumları."
+        },
+        "checked_clause": {
+          "en": "The named AF7/AF8/TP9/TP10 measurement locations do not supply F3/F4.",
+          "tr": "Adlandırılan AF7/AF8/TP9/TP10 ölçüm konumları F3/F4 çiftini sağlamaz."
+        },
+        "condition": {
+          "en": "The check is limited to this model’s fixed positions, not all Muse products.",
+          "tr": "Kontrol bu modelin sabit konumlarıyla sınırlıdır; bütün Muse ürünlerine genellenmez."
+        },
+        "access": "Official manufacturer indexed specification table read.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
+      },
+      {
+        "id": "SA11",
+        "rule_ids": [
+          "goal:connect",
+          "target-data-conflict"
+        ],
+        "url": "https://mne.tools/mne-connectivity/stable/generated/mne_connectivity.spectral_connectivity_epochs.html",
+        "locator": {
+          "en": "MNE-Connectivity spectral_connectivity_epochs: data parameter and interpretation notes, version 0.9.0.",
+          "tr": "MNE-Connectivity spectral_connectivity_epochs: data parametresi ve yorum notları; sürüm 0.9.0."
+        },
+        "checked_clause": {
+          "en": "This estimator accepts epoched time series or suitable complex spectral coefficients. Interpretation depends on assumptions and is not automatically causal.",
+          "tr": "Bu tahminleyici epoklanmış zaman serisi veya uygun karmaşık spektral katsayı kabul eder. Yorum varsayımlara bağlıdır; otomatik nedensellik çıkarılmaz."
+        },
+        "condition": {
+          "en": "The prototype’s feature option means summary values. Phase-preserving coefficients require a separately specified path; the warning is not a blanket impossibility claim.",
+          "tr": "Prototipin öznitelik seçeneği özet değer demektir. Fazı koruyan katsayılar ayrı yol gerektirir; uyarı genel bir imkânsızlık iddiası değildir."
+        },
+        "access": "Official API descriptions and notes read.",
+        "checked_date": "2026-12-23",
+        "review_status": {
+          "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+          "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+        }
       }
     ]
   },

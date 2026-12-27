@@ -26,3 +26,7 @@ Open the downloaded `index.html` in a current browser for offline operation. Ext
 ## Catalogue and examples
 
 Use the footer buttons to inspect rule grounds or load one of three developer-defined examples. The examples return 85, 18 and zero reports. They illustrate partial choices, movement requirements and an adverse data-access conflict. Their acceptance traces are in `scenario_results.json`; they are not user-study findings. Device cards are grouped by nominal pair check and alphabetized. Family frequencies do not determine their order. The selected model is displayed separately.
+
+## Source-passage checks and export v0.4
+
+Open a rule to see its source-check records, where available. The checked clause and conditions delimit what was read. English/Turkish switching preserves the plan and open source check. The export lists active general policy IDs in addition to guidance IDs; sourceCounts distinguishes 494 bibliographic records and two auxiliary documents. applicationVersion and sourceVersion.version intentionally identify different layers.

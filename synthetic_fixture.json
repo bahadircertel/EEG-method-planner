@@ -1,0 +1,325 @@
+{
+  "records": [
+    {
+      "id": "T1",
+      "topics": [
+        "L",
+        "G"
+      ],
+      "p": "MON",
+      "a": "D",
+      "family": "Emotiv",
+      "n0": 12,
+      "n1": 10,
+      "methods": {
+        "software": [
+          "EEGLAB"
+        ],
+        "feature": [
+          "FAA"
+        ],
+        "output_role": [
+          "valence"
+        ],
+        "self_report": [
+          "SAM"
+        ],
+        "model": []
+      }
+    },
+    {
+      "id": "T2",
+      "topics": [
+        "L"
+      ],
+      "p": "HMD",
+      "a": "H",
+      "family": "Muse",
+      "n0": null,
+      "n1": null,
+      "methods": {
+        "software": [
+          "MNE-Python"
+        ],
+        "feature": [
+          "PSD"
+        ],
+        "output_role": [],
+        "self_report": [],
+        "model": []
+      }
+    },
+    {
+      "id": "T3",
+      "topics": [
+        "W"
+      ],
+      "p": "REAL",
+      "a": "H",
+      "family": "OpenBCI",
+      "n0": 20,
+      "n1": 18,
+      "methods": {
+        "software": [
+          "EEGLAB"
+        ],
+        "feature": [
+          "ERP"
+        ],
+        "output_role": [
+          "ERP"
+        ],
+        "self_report": [],
+        "model": []
+      }
+    },
+    {
+      "id": "T4",
+      "topics": [
+        "W",
+        "G"
+      ],
+      "p": "AUD",
+      "a": "D",
+      "family": "Emotiv",
+      "n0": 8,
+      "n1": 6,
+      "methods": {
+        "software": [],
+        "feature": [],
+        "output_role": [],
+        "self_report": [],
+        "model": []
+      }
+    },
+    {
+      "id": "T5",
+      "topics": [
+        "N"
+      ],
+      "p": "REAL",
+      "a": "S",
+      "family": "Muse",
+      "n0": 10,
+      "n1": 8,
+      "methods": {
+        "software": [
+          "EEGLAB"
+        ],
+        "feature": [
+          "PSD"
+        ],
+        "output_role": [],
+        "self_report": [
+          "SAM"
+        ],
+        "model": []
+      }
+    },
+    {
+      "id": "T6",
+      "topics": [
+        "L",
+        "W"
+      ],
+      "p": "MIX",
+      "a": "K",
+      "family": "OpenBCI",
+      "n0": 16,
+      "n1": 12,
+      "methods": {
+        "software": [],
+        "feature": [
+          "FAA",
+          "PSD"
+        ],
+        "output_role": [
+          "emotion"
+        ],
+        "self_report": [
+          "SAM"
+        ],
+        "model": []
+      }
+    }
+  ],
+  "expectedMemberships": [
+    {
+      "name": "unanswered",
+      "answers": {},
+      "expectedIds": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "name": "light",
+      "answers": {
+        "topic": "L"
+      },
+      "expectedIds": [
+        "T1",
+        "T2",
+        "T6"
+      ]
+    },
+    {
+      "name": "light-screen",
+      "answers": {
+        "topic": "L",
+        "presentation": "MON"
+      },
+      "expectedIds": [
+        "T1"
+      ]
+    },
+    {
+      "name": "wayfinding-real",
+      "answers": {
+        "topic": "W",
+        "presentation": "REAL"
+      },
+      "expectedIds": [
+        "T3"
+      ]
+    },
+    {
+      "name": "wayfinding-walking",
+      "answers": {
+        "topic": "W",
+        "posture": "walking",
+        "window": "during"
+      },
+      "expectedIds": [
+        "T3"
+      ]
+    },
+    {
+      "name": "light-walking",
+      "answers": {
+        "topic": "L",
+        "posture": "walking",
+        "window": "during"
+      },
+      "expectedIds": [
+        "T2"
+      ]
+    },
+    {
+      "name": "separate-natural",
+      "answers": {
+        "topic": "N",
+        "posture": "walking",
+        "window": "separate"
+      },
+      "expectedIds": [
+        "T5"
+      ]
+    },
+    {
+      "name": "geometry-stationary",
+      "answers": {
+        "topic": "G",
+        "posture": "sitting",
+        "window": "during"
+      },
+      "expectedIds": [
+        "T1",
+        "T4"
+      ]
+    },
+    {
+      "name": "method-eeglab",
+      "answers": {
+        "software": "EEGLAB"
+      },
+      "expectedIds": [
+        "T1",
+        "T3",
+        "T5"
+      ]
+    },
+    {
+      "name": "method-sam",
+      "answers": {
+        "selfReport": "SAM"
+      },
+      "expectedIds": [
+        "T1",
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "name": "light-faa-code",
+      "answers": {
+        "topic": "L",
+        "feature": "FAA"
+      },
+      "expectedIds": [
+        "T1",
+        "T6"
+      ]
+    },
+    {
+      "name": "vendor-does-not-filter",
+      "answers": {
+        "dataAccess": "vendor"
+      },
+      "expectedIds": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "name": "empty-light-audio",
+      "answers": {
+        "topic": "L",
+        "presentation": "AUD"
+      },
+      "expectedIds": []
+    },
+    {
+      "name": "posture-alone",
+      "answers": {
+        "posture": "walking"
+      },
+      "expectedIds": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "name": "family-and-method",
+      "answers": {
+        "family": "Muse",
+        "software": "EEGLAB"
+      },
+      "expectedIds": [
+        "T5"
+      ]
+    },
+    {
+      "name": "mixed-phase",
+      "answers": {
+        "posture": "mixed",
+        "window": "during"
+      },
+      "expectedIds": [
+        "T6"
+      ]
+    }
+  ]
+}

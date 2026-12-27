@@ -1,0 +1,315 @@
+{
+  "checks": [
+    {
+      "id": "SA01",
+      "rule_ids": [
+        "goal:faa",
+        "faa-feature-condition",
+        "faa-vendor-conflict"
+      ],
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449497/",
+      "locator": {
+        "en": "Smith et al. (2017), subsections on asymmetry-score calculation and reference transformations.",
+        "tr": "Smith ve ark. (2017), asimetri hesabı ve referans dönüşümleri alt bölümleri."
+      },
+      "checked_clause": {
+        "en": "Defined bilateral alpha powers and subtraction direction support a reproducible asymmetry score; reference choice affects interpretation.",
+        "tr": "Tanımlı iki taraflı alfa güçleri ve çıkarma yönü hesabı belirler; referans seçimi yorumu etkiler."
+      },
+      "condition": {
+        "en": "Scalar vendor indices do not supply those inputs. No universal emotion-coordinate mapping is inferred.",
+        "tr": "Üretici indisleri bu girdileri sağlamaz. Evrensel duygu koordinatı eşlemesi çıkarılmaz."
+      },
+      "access": "Indexed full-text subsections read; article metadata verified.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA02",
+      "rule_ids": [
+        "goal:erp",
+        "target-data-conflict",
+        "features-only"
+      ],
+      "url": "https://mne.tools/stable/generated/mne.Epochs.html",
+      "locator": {
+        "en": "MNE Epochs API: raw/events/tmin/tmax/baseline parameters, documentation 1.13.2.",
+        "tr": "MNE Epochs API: raw/events/tmin/tmax/baseline parametreleri; belge 1.13.2."
+      },
+      "checked_clause": {
+        "en": "Event identity/timing and channel time series define epochs. Baseline correction is optional and must be specified, not imposed universally.",
+        "tr": "Olay kimliği/zamanı ve kanal zaman serisi epokları tanımlar. Başlangıç düzeltmesi evrensel zorunluluk değildir; seçim açıklanmalıdır."
+      },
+      "condition": {
+        "en": "Here features means band/channel summary values, not event-locked waveforms. This is not an actual file-import test.",
+        "tr": "Burada öznitelik, olay dalga biçimi değil bant/kanal özetidir. Fiilî dosya aktarımı sınanmamıştır."
+      },
+      "access": "Official API parameter descriptions read.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA03",
+      "rule_ids": [
+        "data-path:raw",
+        "matlab-access"
+      ],
+      "url": "https://eeglab.org/tutorials/04_Import/Importing_Continuous_and_Epoched_Data.html",
+      "locator": {
+        "en": "EEGLAB tutorial: introductory format/plugin guidance and import-data section.",
+        "tr": "EEGLAB öğreticisi: girişteki biçim/eklenti açıklaması ve veri içe aktarma bölümü."
+      },
+      "checked_clause": {
+        "en": "Continuous or epoched recordings require an appropriate importer; some formats need plugins.",
+        "tr": "Sürekli veya epoklanmış kayıt için uygun okuyucu gerekir; bazı biçimler eklenti ister."
+      },
+      "condition": {
+        "en": "Software preference does not establish a particular hardware, licence or import path.",
+        "tr": "Yazılım tercihi, belirli donanım/lisans veya aktarım yolunu doğrulamaz."
+      },
+      "access": "Official tutorial read.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA04",
+      "rule_ids": [
+        "walking",
+        "hmd",
+        "wayfinding",
+        "separate-window"
+      ],
+      "url": "https://doi.org/10.1016/j.jenvp.2024.102308",
+      "locator": {
+        "en": "Gramann (2024), PDF pp. 14–15, §§5.1–5.4 and Fig. 5; event-analysis discussion p. 8.",
+        "tr": "Gramann (2024), PDF s. 14–15, §5.1–5.4 ve Şekil 5; olay analizi tartışması s. 8."
+      },
+      "checked_clause": {
+        "en": "Mobility, synchronization, electrode distribution, contact stability and preprocessing interact with the protocol. Event analysis needs identifiable events.",
+        "tr": "Hareket, eşzamanlama, elektrot dağılımı, temas kararlılığı ve ön işleme protokolle ilişkilidir. Olay analizi tanımlanabilir olay gerektirir."
+      },
+      "condition": {
+        "en": "HMD-fit and route-event reminders are operational author synthesis; no specific mobile protocol or device performance is validated.",
+        "tr": "HMD uyumu ve rota olayı hatırlatmaları işlemsel yazar sentezidir; belirli bir protokol veya cihaz performansı doğrulanmaz."
+      },
+      "access": "User-provided full PDF; complete relevant pages visually inspected.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA05",
+      "rule_ids": [
+        "vendor-only",
+        "goal:cognition"
+      ],
+      "url": "https://doi.org/10.1016/j.jenvp.2024.102308",
+      "locator": {
+        "en": "Gramann (2024), PDF p. 16, §5.5, feature interpretation and proprietary-parameter discussion.",
+        "tr": "Gramann (2024), PDF s. 16, §5.5, öznitelik yorumu ve üretici parametreleri tartışması."
+      },
+      "checked_clause": {
+        "en": "Psychological interpretation needs protocol-specific empirical support; an undisclosed index does not establish a stable psychological indicator.",
+        "tr": "Psikolojik yorum protokole özgü ampirik dayanak gerektirir; kapalı bir indis kararlı psikolojik göstergeyi kanıtlamaz."
+      },
+      "condition": {
+        "en": "This supports caution, not a judgement that every commercial output is invalid.",
+        "tr": "Bu, bütün ticari çıktıların geçersizliği kararı değil, yorum ihtiyatıdır."
+      },
+      "access": "User-provided full PDF; complete relevant page visually inspected.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA06",
+      "rule_ids": [
+        "goal:emotion",
+        "goal:va",
+        "goal:preference"
+      ],
+      "url": "https://doi.org/10.3389/fnins.2024.1373515",
+      "locator": {
+        "en": "Brookshire et al. (2024), PDF p. 2 (introduction) and p. 8, §4.1.",
+        "tr": "Brookshire ve ark. (2024), PDF s. 2 (giriş) ve s. 8, §4.1."
+      },
+      "checked_clause": {
+        "en": "Evaluation of generalization to new people must avoid sharing a participant’s segments between training and test.",
+        "tr": "Yeni kişilere genelleme değerlendirmesinde aynı kişinin parçaları eğitim ve test arasında paylaşılmamalıdır."
+      },
+      "condition": {
+        "en": "The checked clause concerns prediction validation. It does not prescribe labels, a montage or an accuracy threshold.",
+        "tr": "Kontrol edilen ifade kestirim doğrulamasıdır; etiket, montaj veya başarı eşiği belirlemez."
+      },
+      "access": "User-provided full PDF; relevant text and p. 2 visually inspected.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA07",
+      "rule_ids": [
+        "goal:emotion"
+      ],
+      "url": "https://doi.org/10.3389/fpsyg.2023.1289816",
+      "locator": {
+        "en": "Zhang et al. (2024), PDF p. 2, discussion of accuracy and subject-dependent evaluation.",
+        "tr": "Zhang ve ark. (2024), PDF s. 2, başarı ve kişiye bağımlı değerlendirme tartışması."
+      },
+      "checked_clause": {
+        "en": "Class definitions and subject-dependent versus subject-independent evaluation affect the meaning of reported accuracy.",
+        "tr": "Sınıf tanımları ve kişiye bağımlı/bağımsız değerlendirme, bildirilen başarının anlamını değiştirir."
+      },
+      "condition": {
+        "en": "The planner does not train a model or predict achievable accuracy.",
+        "tr": "Planlayıcı model eğitmez veya ulaşılabilir başarıyı kestirmez."
+      },
+      "access": "User-provided full PDF; complete relevant page visually inspected.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA08",
+      "rule_ids": [
+        "epoc-x-montage",
+        "policy:montage-check"
+      ],
+      "url": "https://emotiv.gitbook.io/epoc-x-user-manual/introduction/technical-specifications",
+      "locator": {
+        "en": "EPOC X manual, Technical specifications, channel-name table.",
+        "tr": "EPOC X kılavuzu, Technical specifications, kanal adları tablosu."
+      },
+      "checked_clause": {
+        "en": "The named fixed montage includes F3 and F4.",
+        "tr": "Adlandırılan sabit montaj F3 ve F4 konumlarını içerir."
+      },
+      "condition": {
+        "en": "Only nominal locations checked; references, licences, export formats and signal quality are separate.",
+        "tr": "Yalnızca nominal konumlar kontrol edildi; referans, lisans, biçim ve sinyal kalitesi ayrıdır."
+      },
+      "access": "Official manufacturer indexed specification table read.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA09",
+      "rule_ids": [
+        "policy:montage-check"
+      ],
+      "url": "https://emotiv.gitbook.io/insight-manual/introduction/technical-specifications",
+      "locator": {
+        "en": "Insight manual, Technical Specifications, channel names (both listed generations).",
+        "tr": "Insight kılavuzu, Technical Specifications, kanal adları (listelenen iki nesil)."
+      },
+      "checked_clause": {
+        "en": "AF3/AF4/T7/T8/Pz does not supply the specified F3/F4 pair.",
+        "tr": "AF3/AF4/T7/T8/Pz, belirtilen F3/F4 çiftini sağlamaz."
+      },
+      "condition": {
+        "en": "This is not a judgement about other measurements available from Insight.",
+        "tr": "Bu, Insight ile yapılabilen diğer ölçümler hakkında karar değildir."
+      },
+      "access": "Official manufacturer indexed specification table read.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA10",
+      "rule_ids": [
+        "policy:montage-check"
+      ],
+      "url": "https://choosemuse.com/products/muse-2",
+      "locator": {
+        "en": "Muse 2 product technical specifications, electrode positions.",
+        "tr": "Muse 2 ürün teknik özellikleri, elektrot konumları."
+      },
+      "checked_clause": {
+        "en": "The named AF7/AF8/TP9/TP10 measurement locations do not supply F3/F4.",
+        "tr": "Adlandırılan AF7/AF8/TP9/TP10 ölçüm konumları F3/F4 çiftini sağlamaz."
+      },
+      "condition": {
+        "en": "The check is limited to this model’s fixed positions, not all Muse products.",
+        "tr": "Kontrol bu modelin sabit konumlarıyla sınırlıdır; bütün Muse ürünlerine genellenmez."
+      },
+      "access": "Official manufacturer indexed specification table read.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    },
+    {
+      "id": "SA11",
+      "rule_ids": [
+        "goal:connect",
+        "target-data-conflict"
+      ],
+      "url": "https://mne.tools/mne-connectivity/stable/generated/mne_connectivity.spectral_connectivity_epochs.html",
+      "locator": {
+        "en": "MNE-Connectivity spectral_connectivity_epochs: data parameter and interpretation notes, version 0.9.0.",
+        "tr": "MNE-Connectivity spectral_connectivity_epochs: data parametresi ve yorum notları; sürüm 0.9.0."
+      },
+      "checked_clause": {
+        "en": "This estimator accepts epoched time series or suitable complex spectral coefficients. Interpretation depends on assumptions and is not automatically causal.",
+        "tr": "Bu tahminleyici epoklanmış zaman serisi veya uygun karmaşık spektral katsayı kabul eder. Yorum varsayımlara bağlıdır; otomatik nedensellik çıkarılmaz."
+      },
+      "condition": {
+        "en": "The prototype’s feature option means summary values. Phase-preserving coefficients require a separately specified path; the warning is not a blanket impossibility claim.",
+        "tr": "Prototipin öznitelik seçeneği özet değer demektir. Fazı koruyan katsayılar ayrı yol gerektirir; uyarı genel bir imkânsızlık iddiası değildir."
+      },
+      "access": "Official API descriptions and notes read.",
+      "checked_date": "2026-12-23",
+      "review_status": {
+        "en": "AI-assisted passage check in this revision; no independent expert or hardware validation.",
+        "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
+      }
+    }
+  ],
+  "covered_rule_ids": [
+    "data-path:raw",
+    "epoc-x-montage",
+    "faa-feature-condition",
+    "faa-vendor-conflict",
+    "features-only",
+    "goal:cognition",
+    "goal:connect",
+    "goal:emotion",
+    "goal:erp",
+    "goal:faa",
+    "goal:preference",
+    "goal:va",
+    "hmd",
+    "matlab-access",
+    "policy:montage-check",
+    "separate-window",
+    "target-data-conflict",
+    "vendor-only",
+    "walking",
+    "wayfinding"
+  ],
+  "scope": "Selected critical clauses, AI-assisted source checking; not a full independent validation of all 45 entries."
+}
