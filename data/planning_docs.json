@@ -1160,12 +1160,12 @@
           "tr": "Açık filtre kaldırma seçenekleri"
         },
         "trigger": {
-          "en": "No reports match",
-          "tr": "Hiçbir rapor eşleşmiyor"
+          "en": "Query-field inputs are selected; removal alternatives are computed and displayed if the intersection is empty",
+          "tr": "Sorgu alanları seçilmiş; kaldırma seçenekleri hesaplanır ve kesişim boşsa gösterilir"
         },
         "effect": {
-          "en": "Keep the empty intersection. Display the count after removing one filter at a time; do not change selections automatically.",
-          "tr": "Boş kesişim korunur. Her seferinde tek filtre kaldırıldığında oluşan sayılar gösterilir; seçimler kendiliğinden değiştirilmez."
+          "en": "Compute counts after removing one filter at a time. Display alternatives for an empty intersection without applying them automatically. Nonempty plans can retain this calculation in their execution trace.",
+          "tr": "Her defasında bir filtre kaldırıldığındaki sayılar hesaplanır. Boş kesişimde seçenekler kendiliğinden uygulanmadan gösterilir. Boş olmayan planın işlem izi de bu hesaplamayı koruyabilir."
         },
         "basis": {
           "en": "Author-defined software policy",
