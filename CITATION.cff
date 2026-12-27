@@ -3,7 +3,7 @@ message: "If you use this software, please cite the software release."
 type: software
 title: "EEG Method Planner"
 version: "0.6.0"
-date-released: "2026-12-23"
+date-released: "2026-12-27"
 url: "https://bahadircertel.github.io/EEG-method-planner/"
 repository-code: "https://github.com/bahadircertel/EEG-method-planner"
 authors:
