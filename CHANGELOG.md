@@ -1,6 +1,6 @@
 # Release history
 
-## 0.6.0 — 2026-12-23
+## 0.6.0 — 2026-12-27
 
 - Added source-passage checks, 56 technical cases, nine detected mutants and historical extraction replay.
 - Clarified ERP baseline/data categories and 494 bibliographic + two auxiliary documents.
