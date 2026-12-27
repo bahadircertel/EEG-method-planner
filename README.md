@@ -1,6 +1,6 @@
 # EEG Method Planner
 
-Version **0.6.0**, 23 December 2026.
+Version **0.6.0**, 27 December 2026.
 
 Application: https://bahadircertel.github.io/EEG-method-planner/
 
