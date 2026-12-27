@@ -1,6 +1,6 @@
 (function (scope) {
   'use strict';
-  const VERSION = '0.6.0';
+  const VERSION = '0.7.0';
   const TOPICS = {G:'Geometri, biçim ve mekânsal ölçek',L:'Işık, renk, pencere ve açıklık',N:'Doğa, biyofili, peyzaj ve malzeme',U:'Kent, kamusal ve kültürel çevre',W:'Yön bulma ve mekânsal bellek',S:'Isıl, akustik, kokusal ve çokduyulu koşullar',P:'İş, öğrenme, performans ve tasarım üretimi',A:'Duygulanım, estetik ve tercih'};
   const PRESENTATIONS = {REAL:'Fiziksel ortam / nesne',HMD:'Başa takılan VR / AR / MR',MON:'Monitör / projeksiyon / ekran',MIX:'Birden fazla sunum / karşılaştırma',CAVE:'Çok yüzeyli projeksiyon',AUD:'İşitsel sunum',DES:'Tasarım üretimi / araç kullanımı',VU:'Sanal içerik; aygıt kesinleşmedi',UNK:'Sunum aygıtı kesinleşmedi'};
   const ACTIVITIES = {D:'Sabit EEG kaydı',H:'Yürüme / koşma sırasında EEG',M:'Diğer bedensel / motor görev',K:'Hareketli ve sabit evreler',S:'Ana etkinlikten ayrı EEG evresi',U:'Kayıt / analiz etkinliği kesinleşmedi'};
@@ -50,6 +50,7 @@
     if(a.presentation==='HMD')requirements.push({id:'hmd','text':'HMD ile elektrot ve başlık teması, kablo güzergâhı, görüş/göz hareketleri ve gerçek lokomosyon birlikte kontrol edilmeli.',sources:['N01']});
     if(a.task==='wayfinding')requirements.push({id:'wayfinding','text':'İpucu, karar ve geçiş zamanlarını; rota süresi/hatasını ve gerçek hareketi ayrı kaydedin.',sources:['N01']});
     if(a.design==='within')requirements.push({id:'within','text':'Koşul sırası, tekrar, yorgunluk ve taşıma etkilerini planlayın; kişi içi bağımlılığı analizde koruyun.',sources:[]});
+    if(a.design==='mixed')requirements.push({id:'mixed',text:"Karma desende kişi içi koşulları ve gruplar arası etkenleri ayrı tanımlayın. Koşul sırasını, grup atamasını ve başlangıç farklılıklarını planlayın; tekrarlı ölçümlerde kişi içi bağımlılığı ve etkileşimleri analizde koruyun.",sources:[]});
     if(a.design==='between')requirements.push({id:'between','text':'Grup ataması ve başlangıç farklılıklarını planlayın; tekrarlı EEG pencerelerini bağımsız kişi olarak saymayın.',sources:[]});
     if(a.dataAccess==='raw') {
       platforms.push({name:'MNE-Python',status:a.experience==='python'?'Tercihle uyumlu aday':'Ham veriyle koşullu aday',text:'Kayıt formatının okuyucusu, olaylar ve kanal konumları kontrol edilirse açık bir iş akışı kurulabilir; her cihaz modeli için otomatik uyumluluk doğrulanmadı.',sources:['EK1243','MNE-DOC']});

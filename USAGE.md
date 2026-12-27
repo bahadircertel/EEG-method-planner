@@ -30,3 +30,5 @@ Use the footer buttons to inspect rule grounds or load one of three developer-de
 ## Source-passage checks and export v0.4
 
 Open a rule to see its source-check records, where available. The checked clause and conditions delimit what was read. English/Turkish switching preserves the plan and open source check. The export lists active general policy IDs in addition to guidance IDs; sourceCounts distinguishes 494 bibliographic records and two auxiliary documents. applicationVersion and sourceVersion.version intentionally identify different layers.
+
+Four examples and the provisional-code comparison are available from the footer. Loading an example/query replaces current choices. The JSON export includes selectedDeviceCheck independently of family-filtered deviceChecks.

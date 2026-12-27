@@ -1,0 +1,15 @@
+{
+  "version": "0.7.0",
+  "identical_rebuild": true,
+  "html_sha256": "ada18653fe7683d3dbc339cebe07e704b110e9c4fc984ffed75aae0a7f93ec85",
+  "portable_engine_acceptance_checks": 840,
+  "groups": {
+    "test_engine.cjs": 710,
+    "test_revision.cjs": 10,
+    "run_scenarios.cjs": 40,
+    "test_strengthening.cjs": 56,
+    "test_v07.cjs": 24
+  },
+  "detected_mutants": 9,
+  "passed": true
+}

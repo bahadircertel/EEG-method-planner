@@ -1,0 +1,17 @@
+{
+  "errors": [],
+  "untranslated": [],
+  "checks": [
+    "English default / 370 reports",
+    "English target and conditional paths",
+    "English JSON with canonical answers",
+    "English CSV headers",
+    "Turkish toggle retains canonical answers and step",
+    "English preference and plan restored",
+    "original archive excerpt preserved verbatim",
+    "uppercase English bibliography search"
+  ],
+  "views": 46,
+  "htmlSha256": "ada18653fe7683d3dbc339cebe07e704b110e9c4fc984ffed75aae0a7f93ec85",
+  "passed": true
+}

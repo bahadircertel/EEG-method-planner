@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "created": "2026-12-23",
   "scope": {
     "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
@@ -355,6 +355,36 @@
         "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
       },
       "implementation": "src/core.js: plan()",
+      "source_check_ids": []
+    },
+    {
+      "id": "mixed",
+      "title": {
+        "en": "Mixed experimental design",
+        "tr": "Karma deney deseni"
+      },
+      "trigger": {
+        "en": "design = mixed",
+        "tr": "design = mixed"
+      },
+      "effect": {
+        "en": "Keep within-participant and between-group factors distinct; prompt order, allocation, baseline differences, repeated-measure dependence and interactions.",
+        "tr": "Karma desende kişi içi koşulları ve gruplar arası etkenleri ayrı tanımlayın. Koşul sırasını, grup atamasını ve başlangıç farklılıklarını planlayın; tekrarlı ölçümlerde kişi içi bağımlılığı ve etkileşimleri analizde koruyun."
+      },
+      "basis": {
+        "en": "author synthesis",
+        "tr": "Yazar sentezi; genel planlama rehberliği"
+      },
+      "source_ids": [],
+      "locator_status": {
+        "en": "No external passage is asserted. The ground is the stated software policy or authors’ general planning synthesis.",
+        "tr": "Dış kaynaktan belirli bir pasaj ileri sürülmemektedir. Dayanak, belirtilen yazılım kuralı veya yazarların genel planlama sentezidir."
+      },
+      "limit": {
+        "en": "The implemented behavior is technically testable. Source-linked guidance and nominal specifications have not received a new independent scientific or hardware validation.",
+        "tr": "Uygulanan davranış teknik olarak sınanabilir. Kaynak bağlantılı rehberlik ve nominal özellikler yeni bir bağımsız bilimsel veya donanımsal doğrulamadan geçirilmemiştir."
+      },
+      "implementation": "src/core.js: plan(), mixed-design branch",
       "source_check_ids": []
     },
     {
@@ -1260,8 +1290,8 @@
         "tr": "Kullanıcı nominal bir profil seçmiş"
       },
       "effect": {
-        "en": "Show that choice in a separately labeled section; do not turn it into an automatic top recommendation or a model-level report filter.",
-        "tr": "Seçim ayrı ve etiketli bir bölümde gösterilir; otomatik birinci öneriye veya model düzeyinde rapor filtresine dönüştürülmez."
+        "en": "Keep the explicitly chosen nominal model separate from ranked groups. Export its own channel check independently of the family filter.",
+        "tr": "Seçilen nominal modeli sıralama gruplarından ayrı tut. Kanal kontrolünü aile filtresinden bağımsız dışa aktar."
       },
       "basis": {
         "en": "Author-defined software policy",
@@ -1320,8 +1350,8 @@
         "tr": "Plan dışa aktarılıyor"
       },
       "effect": {
-        "en": "Retain canonical answers, matched report IDs, source version, software/catalogue version and applied rule IDs. The UI adds language and display labels; source excerpts stay in their original language.",
-        "tr": "Standart yanıtlar, eşleşen rapor kimlikleri, kaynak sürümü, yazılım/katalog sürümü ve uygulanan kural kimlikleri korunur. Arayüz dil ve okunabilir etiketleri ekler; kaynak alıntıları kaynak dilinde kalır."
+        "en": "Retain canonical answers, matched report IDs, source version, software/catalogue version and applied rule IDs. The UI adds language and display labels; source excerpts stay in their original language. The selectedDeviceCheck field preserves the chosen model check, even outside the filtered family.",
+        "tr": "Standart yanıtlar, eşleşen rapor kimlikleri, kaynak sürümü, yazılım/katalog sürümü ve uygulanan kural kimlikleri korunur. Arayüz dil ve okunabilir etiketleri ekler; kaynak alıntıları kaynak dilinde kalır. selectedDeviceCheck alanı, seçilen modelin kontrolünü aile filtresi dışında da korur."
       },
       "basis": {
         "en": "Author-defined software policy",
@@ -1763,5 +1793,6 @@
         "tr": "Bu revizyonda yapay zekâ destekli pasaj kontrolü; bağımsız uzman veya donanım doğrulaması değildir."
       }
     }
-  ]
+  ],
+  "revised": "2026-12-27"
 }

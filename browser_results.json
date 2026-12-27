@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "offline initial load 370",
+    "presentation and activity distributions are visible during experiment selection",
+    "posture without recording window does not filter",
+    "device montage comparison",
+    "stepwise plan with conditional platforms",
+    "JSON plan download",
+    "CSV source download",
+    "local state restored",
+    "provenance dialog and close",
+    "negative mention source kept and keyboard close",
+    "zero-match explanation without silent relaxation",
+    "matrix cell opens its report intersection",
+    "moving wayfinding scenario 18",
+    "reset clears current browser selections",
+    "no script errors or external requests in tested paths"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "viewports": [
+    {
+      "width": 1440,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 1024,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 768,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 390,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 320,
+      "horizontalPageOverflow": false
+    }
+  ],
+  "browserVersion": "159.0.8154.113",
+  "passed": true,
+  "scope": "Technical browser interactions only; no expert or user-utility study."
+}

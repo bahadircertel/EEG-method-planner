@@ -1,0 +1,19 @@
+{
+  "version": "0.7.0",
+  "checks": [
+    "v0.7.0 and 46-rule catalogue embedded offline",
+    "neutral alphabetical device order explained in English",
+    "explicitly chosen incompatible model separated from ordered groups",
+    "ordering rule opens with explicit policy basis",
+    "complete catalogue JSON download",
+    "S1 guide loads actual 85-report plan",
+    "open catalogue changes language without losing answers",
+    "positive-code coverage visible in both languages",
+    "S2 guide loads walking-wayfinding plan",
+    "S3 guide retains empty coded-archive intersection and explains scope",
+    "catalogue dialog fits narrow viewport",
+    "no script errors in new workflows"
+  ],
+  "errors": [],
+  "passed": true
+}

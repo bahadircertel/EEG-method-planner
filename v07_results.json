@@ -1,0 +1,132 @@
+{
+  "version": "0.7.0",
+  "checks": 24,
+  "failed": 0,
+  "groups": {
+    "regression": 12,
+    "sensitivity": 12
+  },
+  "cases": [
+    {
+      "group": "sensitivity",
+      "name": "Q1 membership from separate predicate",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q1 disjoint partition",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q1 filters do not change original fields",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q2 membership from separate predicate",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q2 disjoint partition",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q2 filters do not change original fields",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q3 membership from separate predicate",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q3 disjoint partition",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q3 filters do not change original fields",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q4 membership from separate predicate",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q4 disjoint partition",
+      "passed": true
+    },
+    {
+      "group": "sensitivity",
+      "name": "Q4 filters do not change original fields",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "selected check exported beyond family filter",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "selected model has consistent UI and export check",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "matching family selection remains independent object",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "selected check retained at zero matches",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "no chosen model exports null",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "selected check sources are resolvable",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "mixed design has both dependency dimensions",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "mixed design exports rule identifier",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "within and between branches retained",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "unknown design adds no design requirement",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "export schema and immutable source version",
+      "passed": true
+    },
+    {
+      "group": "regression",
+      "name": "positive scenario has met pair and no target-data conflict",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

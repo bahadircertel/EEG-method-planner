@@ -1,19 +1,17 @@
-# Technical evaluation of v0.6.0
+# Technical evaluation of v0.7.0
 
-| Group | Check cases | Scope |
-|---|---:|---|
-| Inherited engine regressions | 710 | 540 topic/presentation/activity memberships, 100 positive-method memberships, 32 source-ID existence checks, 38 other behaviors. |
-| Earlier revision checks | 10 | Neutral order, synthetic frequency changes, catalogue IDs, coverage and metadata. |
-| Three developer-defined scenarios | 30 | Ten criteria each, retaining 85/18/0 report counts and their stated conditions. |
-| New synthetic-fixture checks | 22 | Six authored records, literal expected sets, denominators, matrix and missing samples. |
-| New target/data cases | 28 | Seven target families × four data layers. |
-| New export-trace checks | 6 | Active policies, immutable provenance, source counts and version separation. |
-| Total engine/acceptance cases | 806 | All passed; assertions are not independent experiments. |
+| Group | Cases |
+|---|---:|
+| Inherited engine regressions | 710 |
+| Earlier revision checks | 10 |
+| Four developer-defined scenarios | 40 |
+| Synthetic-fixture / target / export checks | 56 |
+| Selected-model and mixed-design regressions | 12 |
+| Four-query sensitivity checks | 12 |
+| Total engine/acceptance cases | 840 |
 
-Nine manually specified in-memory mutants were tested separately; all nine were detected by expected-result assertion failures. Runtime/load errors were not counted as detections. These faults are a bounded demonstration, not an exhaustive mutation score.
+All passed. The nine deliberately specified in-memory fault detections are reported separately. 41 Chrome workflows passed (15 + 12 + 6 + 8); eight language checks inspected 46 states. Five viewport widths were checked. This is not a comprehensive accessibility, browser or user-utility evaluation.
 
-Thirty-three workflows passed in Chrome 159.0.8154.113 (15 inherited, 12 earlier revision, six new audit/export checks). Five viewport widths, offline paths and the 390px catalogue were inspected. Eight language checks passed across 46 states. This is not a comprehensive accessibility or cross-browser audit.
+The four sensitivity partitions are disjoint: requested positive label, no positive code in the domain, and only other positive codes. They quantify coded retrieval under fixed queries, not method non-use or recall. The positive scenario verifies met implemented nominal conditions, not a scientifically validated experimental protocol.
 
-Historical extraction replay produced exactly the archived data-file checksum; codebook, notes and evidence equal the frozen bundle. Many inherited membership expectations use the same coded archive and can share its errors. Synthetic fixtures test separately specified software behavior, not original scientific labels.
-
-Eleven AI-assisted source checks cover selected clauses in twenty catalogue entries, with locations and conditions in source_audits.json. This is not independent expert validation or a complete audit of every clause. Nominal profiles and user-indicated access do not establish actual hardware/data-file performance. User benefit, explanation comprehension and decision quality remain unmeasured.
+The developers authored the code and tests. Many expectations reuse the same archive and can share coding errors. Synthetic fixtures test specified software behavior. Historical extraction replay reproduces the old file checksum but does not validate original scientific annotations. Source checks are AI-assisted and selected in scope. Independent expert review and user evaluation remain future work.

@@ -1,0 +1,18 @@
+{
+  "version": "0.7.0",
+  "checks": 10,
+  "failed": 0,
+  "cases": [
+    "unique catalogue IDs and resolved source IDs",
+    "all four pair-status groups ordered, names alphabetical within groups",
+    "synthetic family frequencies do not alter unchecked model order",
+    "synthetic family frequencies do not alter target-pair group order",
+    "explicit model selection does not promote engine rank or filter reports",
+    "all applied scenario rule IDs exist in catalogue",
+    "author synthesis is explicit for unsourced design reminders",
+    "small-set cutoff is disclosed as author-selected display heuristic",
+    "positive-code coverage is retained without imputation",
+    "export records catalogue version and neutral ordering policy"
+  ],
+  "scope": "Developer-authored revision regressions, including synthetic data fixtures; no source-content or user validation."
+}

@@ -1,12 +1,12 @@
 {
   "name": "eeg-method-planner",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "private": true,
   "description": "Traceable architectural EEG research planning prototype",
   "scripts": {
-    "test": "node test_engine.cjs && node test_revision.cjs && node run_scenarios.cjs && node test_strengthening.cjs",
-    "test:browser": "node test_browser.cjs && node test_revision_browser.cjs && node test_audit_browser.cjs",
-    "test:language": "node audit_language.cjs"
+    "build": "python rebuild.py",
+    "test": "node test_engine.cjs && node test_revision.cjs && node run_scenarios.cjs && node test_strengthening.cjs && node test_v07.cjs",
+    "test:browser": "node test_browser.cjs && node test_revision_browser.cjs && node test_audit_browser.cjs && node test_v07_browser.cjs && node audit_language.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"

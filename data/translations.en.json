@@ -404,5 +404,9 @@
   "Bu kodlanmış arşivde filtrelerin birlikte görüldüğü rapor bulunmadı. Bu sonuç literatürde böyle bir araştırma bulunmadığını göstermez. Filtreler kendiliğinden değiştirilmedi; teknik koşullar gösterilmeye devam ediyor.": "No reports match these filters in this coded archive. This does not establish absence from the literature. The filters are retained and technical conditions remain visible.",
   "Kanal zaman serisi, güvenilir olay işaretleri ve yeterli temiz tekrar gerekir; başlangıç düzeyi/düzeltme seçimi ve zaman penceresi gerekçelendirilir.": "Channel time series, reliable event markers and enough clean trials are required; justify the baseline/correction choice and time window.",
   "Bu araçta ham veri, sürekli veya epoklanmış kanal zaman serisini; öznitelik seçeneği bant/kanal özet değerlerini ifade eder. Fazı koruyan spektral katsayılar için ayrı bir aktarım ve analiz yolu doğrulanmalıdır.": "Here raw data includes continuous or epoched channel time series; features means band/channel summary values. Phase-preserving spectral coefficients require a separately verified import and analysis path.",
-  "Araştırma prototipi · v0.6.0": "Research prototype · v0.6.0"
+  "Araştırma prototipi · v0.6.0": "Research prototype · v0.6.0",
+  "Karma desende kişi içi koşulları ve gruplar arası etkenleri ayrı tanımlayın. Koşul sırasını, grup atamasını ve başlangıç farklılıklarını planlayın; tekrarlı ölçümlerde kişi içi bağımlılığı ve etkileşimleri analizde koruyun.": "In a mixed design, distinguish within-participant conditions from between-group factors. Plan condition order, group allocation and baseline differences; preserve repeated-measure dependence and interactions in the analysis.",
+  "Dört planlama örneği": "Four planning examples",
+  "Ön kod filtrelerinin etkisi": "Effect of provisional-code filters",
+  "Araştırma prototipi · v0.7.0": "Research prototype · v0.7.0"
 }

@@ -22,7 +22,7 @@ function empty(p){return `<div class="empty"><p><strong>Bu koşulların tümün�
 function profileCard(p){const status={'pair-present':['Hedef çift mevcut',''],'pair-absent':['Hedef çift yok','red'],'montage-check':['Montaj doğrulanmalı','orange'],unchecked:['Pilot / belge kontrolü','orange']}[p.check]||['Kontrol gerekli','orange'];return `<article class="card"><div class="device-name"><h3>${esc(p.name)}</h3><span class="pill ${status[1]}">${status[0]}</span></div><p>${esc(p.reason)}</p><p class="technical"><strong>Kayıt:</strong> ${esc(p.recording)}</p><p class="technical"><strong>Veri / lisans:</strong> ${esc(p.export)}</p><p class="technical"><strong>Koşullar:</strong> ${esc(p.limits)}</p><p class="tiny muted">Bu seçili kümede cihaz ailesi: ${p.familyReports}/${currentPlan.reportIds.length} rapor. Bu sayı modelin kullanım sayısı değildir.</p>${refs(p.sources)}<button type="button" class="quiet" data-pick-profile="${esc(p.name)}">Bu modeli planıma ekle</button></article>`;}
 function devices(p,limit=3){
  const selected=answers.profile?B.profiles.find(x=>x.name===answers.profile):null;
- const found=selected?(p.profiles.find(x=>x.name===selected.name)||E.candidates(B,{...answers,family:''},E.filterReports(B,answers)).find(x=>x.name===selected.name)):null;
+ const found=p.selectedProfile;
  const profiles=p.profiles.filter(x=>!found||x.name!==found.name);
  const titles={'pair-present':'Hedef çift mevcut','montage-check':'Montaj doğrulanmalı',unchecked:'Pilot / belge kontrolü','pair-absent':'Hedef çift yok'};
  const grouped=items=>{const keys=[...new Set(items.map(x=>x.check))];return keys.map(k=>`<section class="device-group" data-device-group="${esc(k)}"><h3>${esc(titles[k])}</h3><div class="device-list">${items.filter(x=>x.check===k).map(profileCard).join('')}</div></section>`).join('');};
@@ -62,7 +62,7 @@ function download(kind){
  const rows=E.filterReports(B,answers).map(r=>({...r,family:I.language==='en'?I.en(r.family):r.family}));
  let text=kind==='plan'?JSON.stringify(plan,null,2):E.csv(rows);
  if(kind==='csv'&&I.language==='en')text=text.replace(/^[^\r\n]+/,'\uFEFF'+['ID','Author/year','Title','Device family','Device/system','Presentation code','Activity code','Initial n','Analyzed n','Channels','DOI/URL'].map(x=>'"'+x+'"').join(';'));
- const blob=new Blob([text],{type:kind==='plan'?'application/json;charset=utf-8':'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=kind==='plan'?'EEG_method_plan_v060.json':'EEG_matched_reports.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+ const blob=new Blob([text],{type:kind==='plan'?'application/json;charset=utf-8':'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=kind==='plan'?'EEG_method_plan_v070.json':'EEG_matched_reports.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
 }
 
 document.addEventListener('change',ev=>{const k=ev.target.dataset.field;if(!k)return;answers[k]=ev.target.value;render();});

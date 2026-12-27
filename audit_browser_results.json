@@ -1,0 +1,14 @@
+{
+  "version": "0.7.0",
+  "checks": [
+    "Critical passage locator and AI-assisted review status visible",
+    "Open source check switches language without losing its location",
+    "ERP baseline decision is conditional in displayed English guidance",
+    "Browser export separates bibliographic/auxiliary sources and archive/deployment metadata",
+    "Browser export includes active general policy identifiers",
+    "Source-passage explanation fits a narrow catalogue dialog"
+  ],
+  "errors": [],
+  "passed": true,
+  "scope": "Six developer-run browser workflows; no user/expert evaluation."
+}

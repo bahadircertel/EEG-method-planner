@@ -1,0 +1,336 @@
+{
+  "version": "0.7.0",
+  "checks": 56,
+  "failed": 0,
+  "groups": {
+    "synthetic-fixture": 22,
+    "target-behavior": 28,
+    "export-trace": 6
+  },
+  "cases": [
+    {
+      "group": "synthetic-fixture",
+      "name": "unanswered",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "light",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "light-screen",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "wayfinding-real",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "wayfinding-walking",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "light-walking",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "separate-natural",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "geometry-stationary",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "method-eeglab",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "method-sam",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "light-faa-code",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "vendor-does-not-filter",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "empty-light-audio",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "posture-alone",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "family-and-method",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "mixed-phase",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "software numerator/denominator",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "multilabel feature coverage",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "sample missing values excluded",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "explicit matrix counts",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "empty result has no imputation",
+      "passed": true
+    },
+    {
+      "group": "synthetic-fixture",
+      "name": "unknown inputs retained",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "preference/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "preference/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "preference/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "preference/unknown",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "va/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "va/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "va/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "va/unknown",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "emotion/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "emotion/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "emotion/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "emotion/unknown",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "cognition/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "cognition/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "cognition/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "cognition/unknown",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "faa/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "faa/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "faa/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "faa/unknown",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "erp/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "erp/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "erp/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "erp/unknown",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "connect/raw",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "connect/features",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "connect/vendor",
+      "passed": true
+    },
+    {
+      "group": "target-behavior",
+      "name": "connect/unknown",
+      "passed": true
+    },
+    {
+      "group": "export-trace",
+      "name": "all active baseline policies recorded",
+      "passed": true
+    },
+    {
+      "group": "export-trace",
+      "name": "conditional policies and unique IDs",
+      "passed": true
+    },
+    {
+      "group": "export-trace",
+      "name": "inactive conditional policies absent",
+      "passed": true
+    },
+    {
+      "group": "export-trace",
+      "name": "archived deployment flag omitted without bundle mutation",
+      "passed": true
+    },
+    {
+      "group": "export-trace",
+      "name": "catalogue and auxiliary documents distinguished",
+      "passed": true
+    },
+    {
+      "group": "export-trace",
+      "name": "application/data/schema versions separated",
+      "passed": true
+    }
+  ],
+  "mutations": {
+    "introduced": 9,
+    "detected": 9,
+    "cases": [
+      {
+        "name": "presentation ignored",
+        "detected": true
+      },
+      {
+        "name": "denominator changed to known",
+        "detected": true
+      },
+      {
+        "name": "walking mapped to stationary",
+        "detected": true
+      },
+      {
+        "name": "pair requires only one site",
+        "detected": true
+      },
+      {
+        "name": "ERP conflict removed",
+        "detected": true
+      },
+      {
+        "name": "frequency trace omitted",
+        "detected": true
+      },
+      {
+        "name": "stale deployment field restored",
+        "detected": true
+      },
+      {
+        "name": "empty intersection replaced",
+        "detected": true
+      },
+      {
+        "name": "missing sample imputed as zero",
+        "detected": true
+      }
+    ]
+  },
+  "scope": "Developer-authored technical fixtures and mutation checks. Expected synthetic memberships are literal specifications separate from the real coded archive. They do not establish scientific source coding accuracy or user utility.",
+  "passed": true
+}
