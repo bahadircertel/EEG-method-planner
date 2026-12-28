@@ -408,5 +408,7 @@
   "Karma desende kişi içi koşulları ve gruplar arası etkenleri ayrı tanımlayın. Koşul sırasını, grup atamasını ve başlangıç farklılıklarını planlayın; tekrarlı ölçümlerde kişi içi bağımlılığı ve etkileşimleri analizde koruyun.": "In a mixed design, distinguish within-participant conditions from between-group factors. Plan condition order, group allocation and baseline differences; preserve repeated-measure dependence and interactions in the analysis.",
   "Dört planlama örneği": "Four planning examples",
   "Ön kod filtrelerinin etkisi": "Effect of provisional-code filters",
-  "Araştırma prototipi · v0.7.0": "Research prototype · v0.7.0"
+  "Araştırma prototipi · v0.7.0": "Research prototype · v0.7.0",
+  "Araştırma prototipi · v0.8.0": "Research prototype · v0.8.0",
+  "Kaynak izleri ve veri rehberi": "Evidence traces and data guide"
 }

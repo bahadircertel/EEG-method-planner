@@ -31,3 +31,7 @@ The canonical bundle is unchanged (data version 0.3.0). Its sources object inclu
 Replaying four archived input CSV files with the historical dictionary/script produced the exact v0.2 JSON SHA-256: 7c1e9cebf22b911abce8adcb174579c167ef428ef242468b7db35ad25af86fd1. Codebook, evidence and note objects match the current bundle. This is transformation reproducibility, not a new human annotation check. See extraction/ and its verified result.
 
 Eleven AI-assisted source-passage checks cover selected critical clauses in twenty catalogue entries. Locations, access mode and limits are inspectable; there was no independent expert or participant evaluation. Other entries and unchecked clauses retain their declared status. Source PDFs are not redistributed.
+
+## Version 0.8.0 and active data 0.3.1
+
+The frozen archive is retained byte-for-byte. coding_corrections.json specifies four report-label changes, and apply_corrections.py deterministically produces active_bundle.json. evidence_traces.json gives primary PDF locations, note IDs, observation, action and limits. Common fields remain unchanged. snapshot_provenance.json distinguishes two byte-level V47 source copies and records agreement of 370 labels plus 3,700 tested values; no identity is asserted for untested content. common_codebook.json defines 31 shared codes/data/value states.

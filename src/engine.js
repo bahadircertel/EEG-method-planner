@@ -1,7 +1,8 @@
 (function(scope){
   'use strict';
   const C=typeof module!=='undefined'&&module.exports?require('./core.js'):scope.EEGPlannerEngine;
-  const VERSION='0.7.0';
+  const VERSION='0.8.0';
+  const DISTRIBUTION=scope.EEGPlannerDistribution||{edition:'public',publicEntryPoint:'https://bahadircertel.github.io/EEG-method-planner/'};
   const METHOD_FIELDS={software:'Yazılım / araç anımı',feature:'EEG özellik ailesi',output_role:'Çıktı rolü',self_report:'Öznel ölçüm anımı'};
   const DEFAULTS={...C.DEFAULTS,software:'',feature:'',outputRole:'',selfReport:'',algorithm:'',profile:''};
   function defaults(input={}){const a={...DEFAULTS};for(const k in a)if(typeof input[k]==='string')a[k]=input[k].slice(0,160);return a;}
@@ -51,7 +52,7 @@
       ruleTraceScope:'Conditional guidance and active general policies for the evaluated/exported plan; an identifier records execution, not scientific validation.',
       sourceVersion,
       provenanceNote:'Source-data version and application version are separate. Historical deployment fields are omitted from sourceVersion; the immutable source-bundle checksum identifies the archive.',
-      distribution:{mode:'static web or offline file',publicEntryPoint:'https://bahadircertel.github.io/EEG-method-planner/',currentHostStatus:'not inferred by the offline engine'},
+      distribution:{mode:'static web or offline file',edition:DISTRIBUTION.edition,publicEntryPoint:DISTRIBUTION.publicEntryPoint,currentHostStatus:'not inferred by the offline engine'},
       sourceCounts:{mappedReports:bundle.reports.length,bibliographicCatalogue:bundle.provenance.full_catalogue,auxiliaryOnlineDocuments:Object.keys(bundle.sources).length-bundle.provenance.full_catalogue,sourceObjects:Object.keys(bundle.sources).length},
       goal:p.goal,platforms:p.platforms,requirements:p.requirements,notices:p.notices,selectedDeviceCheck:p.selectedProfile?{name:p.selectedProfile.name,family:p.selectedProfile.family,check:p.selectedProfile.check,reason:p.selectedProfile.reason,sources:p.selectedProfile.sources,observedFamilyReports:p.selectedProfile.familyReports}:null,deviceChecks:p.profiles.map(x=>({name:x.name,check:x.check,reason:x.reason,sources:x.sources,observedFamilyReports:x.familyReports})),sample:p.sample,analysisSample:p.analysisSample,interpretation:'Frequencies describe the selected report corpus; no validated suitability probability or sample-size recommendation.'};
   }

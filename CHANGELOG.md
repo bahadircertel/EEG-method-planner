@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 — 2026-12-27
+
+Four primary-PDF/note traces and explicit active annotation corrections; source snapshots and common-code definitions; anonymous offline review edition. The base archive is preserved. Q1 FAA retrieval changes from 5 to 4; self-report coverage from 86 to 85. No new participants or independent expert assessment.
+
 ## 0.7.0 — 2026-12-27
 
 Preserved selected-model checks across family filters and in JSON schema 0.5. Added mixed-design guidance as an explicitly author-defined rule. Added a positive fourth scenario and four provisional-code sensitivity comparisons with loadable queries. The combined light/color/window/openness category is named explicitly. All 840 engine/acceptance cases and 41 browser workflows passed. The immutable source-data bundle remains unchanged.

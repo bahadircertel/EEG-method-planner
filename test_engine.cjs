@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path'),assert=require('assert');
-const W=__dirname,P={app:__dirname},A=P.app,E=require(path.join(A,'src/engine.js')),B=JSON.parse(fs.readFileSync(path.join(A,'data/bundle.json'),'utf8'));
+const W=__dirname,P={app:__dirname},A=P.app,E=require(path.join(A,'src/engine.js')),B=JSON.parse(fs.readFileSync(path.join(A,'data/active_bundle.json'),'utf8'));
 let checks=0;const cases=[];
 function test(name,fn){fn();checks++;cases.push(name);}
 test('V47 complete unique corpus',()=>{assert.equal(B.reports.length,370);assert.equal(new Set(B.reports.map(r=>r.id)).size,370);assert.equal(B.profiles.length,21);assert.equal(Object.keys(B.sources).filter(k=>B.reports.some(r=>r.id===k)).length,370);});
@@ -32,7 +32,7 @@ test('ERP and vendor indices conflict',()=>{const p=E.plan(B,{goal:'erp',dataAcc
 test('Raw EEG platforms remain conditional candidates',()=>{const p=E.plan(B,{goal:'erp',dataAccess:'raw'});assert.deepEqual(p.platforms.map(x=>x.name),['MNE-Python','EEGLAB']);});
 test('Selected profile does not manufacture a report-level model filter',()=>assert.equal(E.filterReports(B,{profile:'EMOTIV Insight'}).length,370));
 test('Profile family conflict explained',()=>assert(E.plan(B,{profile:'EMOTIV Insight',family:'Muse'}).notices.some(x=>x.id==='profile-family-conflict')));
-test('Dataset versions distinguish common and derivative coding',()=>{assert.equal(B.provenance.source_release,'V47');assert(B.provenance.coding_scope.includes('provisional'));assert.equal(B.evidence.length,4218);assert.equal(B.source_notes.length,3519);});
+test('Dataset versions distinguish common and derivative coding',()=>{assert.equal(B.provenance.source_release,'V47');assert(B.provenance.coding_scope.includes('provisional'));assert.equal(B.evidence.length,4219);assert.equal(B.source_notes.length,3519);});
 const sourceIds=new Set(B.source_notes.map(n=>n.note_id)),recordIds=new Set(B.reports.map(r=>r.id));
 test('All derivative evidence points to an existing report/note',()=>{for(const e of B.evidence){assert(recordIds.has(e.id));assert(sourceIds.has(e.note_id));}});
 test('Negative mention retained but excluded from positive FAA labels',()=>{const r=B.reports.find(x=>x.id==='R01139');assert(B.evidence.some(e=>e.id===r.id&&/asimetri/i.test(e.label)));assert(!r.methods.feature.some(x=>/asimetr/i.test(x)));});

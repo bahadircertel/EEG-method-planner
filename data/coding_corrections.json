@@ -1,0 +1,84 @@
+{
+  "version": "0.3.1",
+  "base_archive_version": "0.3.0",
+  "base_archive_sha256": "6e9884d6a0f56075ada11758f9093ea5f0eb5bb984084e5d570a590c7cec2373",
+  "scope": "Four report-label corrections only. Common fields and report membership unchanged. Historical notes and qualification states remain available in the frozen archive.",
+  "changes": [
+    {
+      "id": "ET01",
+      "report_id": "R01509",
+      "domain": "feature",
+      "label": "Frontal alfa asimetrisi",
+      "code": "FEA003",
+      "action": "remove-positive",
+      "note_id": "05d82f0d429b",
+      "source_locator": {
+        "en": "PDF pp. 4",
+        "tr": "PDF s. 4"
+      },
+      "reason": {
+        "en": "A negated mention was incorrectly admitted to the positive list. Qualification is retained; no global method non-use inference is introduced.",
+        "tr": "Olumsuz anım yanlışlıkla olumlu listeye girmişti. Niteleme korunur; bütün yayın için yeni bir uygulanmama sınıflaması türetilmez."
+      },
+      "pdf_sha256": "53e7bcb642a03bcd481602c40ddf23c798fa3bce213b05235e4cf4a8b3919ac8",
+      "checked_date": "2026-12-27"
+    },
+    {
+      "id": "ET02",
+      "report_id": "R01008",
+      "domain": "self_report",
+      "label": "SAM",
+      "code": "SEL001",
+      "action": "remove-positive",
+      "note_id": "ddf6032e1f27",
+      "source_locator": {
+        "en": "PDF pp. 2, 3",
+        "tr": "PDF s. 2, 3"
+      },
+      "reason": {
+        "en": "The local qualifier failed to reach the first item of a coordinated negation. The retained EEGLAB label does not make the report an ERP-validated protocol.",
+        "tr": "Yerel olumsuzluk denetimi sıralı ifadenin ilk öğesine ulaşmamıştı. Korunan EEGLAB etiketi raporu ERP bakımından doğrulanmış protokol yapmaz."
+      },
+      "pdf_sha256": "bf9473041a7e4f0309918000432992c928c9012eba50919dcdd64549f55e1df3",
+      "checked_date": "2026-12-27"
+    },
+    {
+      "id": "ET03",
+      "report_id": "R02398",
+      "domain": "feature",
+      "label": "Üretici indisi / metrik",
+      "code": "FEA010",
+      "action": "remove-positive",
+      "note_id": "f32722d56e48",
+      "source_locator": {
+        "en": "PDF pp. 3, 6",
+        "tr": "PDF s. 3, 6"
+      },
+      "reason": {
+        "en": "An author’s interpretation of band measures was conflated with a vendor index. SAM remains positive and is not an EEG prediction of affect.",
+        "tr": "Bant ölçülerinin yazarlarca yorumlanması üretici indisiyle karışmıştı. SAM olumlu olarak korunur; EEG ile duygulanım kestirimi sayılmaz."
+      },
+      "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde",
+      "checked_date": "2026-12-27"
+    },
+    {
+      "id": "ET04",
+      "report_id": "ARCH09126",
+      "domain": "feature",
+      "label": "Bant oranı / farkı",
+      "code": "FEA002",
+      "action": "add-positive",
+      "note_id": "0d81694e6a9c",
+      "source_locator": {
+        "en": "PDF pp. 3, 4",
+        "tr": "PDF s. 3, 4"
+      },
+      "reason": {
+        "en": "The abbreviated ratio was missed by the dictionary. The positive family label does not specify a reproducible exact formula or validate its psychological meaning.",
+        "tr": "Kısaltılmış oran sözlük eşleşmesinde kaçmıştı. Olumlu aile etiketi yeniden üretilebilir kesin formül belirtmez veya psikolojik anlamı doğrulamaz."
+      },
+      "pdf_sha256": "32ffc830aa8b75464da304bab8bbcda27d85f36e3d94a41c0ea886b82acae1bd",
+      "checked_date": "2026-12-27"
+    }
+  ]
+}

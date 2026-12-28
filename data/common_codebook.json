@@ -1,0 +1,381 @@
+{
+  "version": "0.8.0",
+  "entries": [
+    {
+      "domain": "theme",
+      "code": "G",
+      "label": {
+        "en": "Geometry, form and spatial scale",
+        "tr": "Geometri, biçim ve mekânsal ölçek"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "L",
+      "label": {
+        "en": "Light, color, window and openness",
+        "tr": "Işık, renk, pencere ve açıklık"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "N",
+      "label": {
+        "en": "Nature, biophilia, landscape and material",
+        "tr": "Doğa, biyofili, peyzaj ve malzeme"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "U",
+      "label": {
+        "en": "Urban, public and cultural environment",
+        "tr": "Kent, kamusal ve kültürel çevre"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "W",
+      "label": {
+        "en": "Wayfinding and spatial memory",
+        "tr": "Yön bulma ve mekânsal bellek"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "S",
+      "label": {
+        "en": "Thermal, acoustic, olfactory and multisensory conditions",
+        "tr": "Isıl, akustik, kokusal ve çokduyulu koşullar"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "P",
+      "label": {
+        "en": "Work, learning, performance and design production",
+        "tr": "İş, öğrenme, performans ve tasarım üretimi"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "theme",
+      "code": "A",
+      "label": {
+        "en": "Affect, aesthetics and preference",
+        "tr": "Duygulanım, estetik ve tercih"
+      },
+      "interpretation": {
+        "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+        "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "REAL",
+      "label": {
+        "en": "Physical environment / object",
+        "tr": "Fiziksel ortam / nesne"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "HMD",
+      "label": {
+        "en": "Head-mounted VR / AR / MR",
+        "tr": "Başa takılan VR / AR / MR"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "MON",
+      "label": {
+        "en": "Monitor / projection / screen",
+        "tr": "Monitör / projeksiyon / ekran"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "MIX",
+      "label": {
+        "en": "Multiple presentations / comparison",
+        "tr": "Birden fazla sunum / karşılaştırma"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "CAVE",
+      "label": {
+        "en": "Multi-surface projection",
+        "tr": "Çok yüzeyli projeksiyon"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "AUD",
+      "label": {
+        "en": "Auditory presentation",
+        "tr": "İşitsel sunum"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "DES",
+      "label": {
+        "en": "Design production / tool use",
+        "tr": "Tasarım üretimi / araç kullanımı"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "VU",
+      "label": {
+        "en": "Virtual content; device unresolved",
+        "tr": "Sanal içerik; aygıt kesinleşmedi"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "presentation",
+      "code": "UNK",
+      "label": {
+        "en": "Presentation device unresolved",
+        "tr": "Sunum aygıtı kesinleşmedi"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "activity",
+      "code": "D",
+      "label": {
+        "en": "Stationary EEG recording",
+        "tr": "Sabit EEG kaydı"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "activity",
+      "code": "H",
+      "label": {
+        "en": "EEG during walking / running",
+        "tr": "Yürüme / koşma sırasında EEG"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "activity",
+      "code": "M",
+      "label": {
+        "en": "Other bodily / motor task",
+        "tr": "Diğer bedensel / motor görev"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "activity",
+      "code": "K",
+      "label": {
+        "en": "Moving and stationary phases",
+        "tr": "Hareketli ve sabit evreler"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "activity",
+      "code": "S",
+      "label": {
+        "en": "EEG phase separate from main activity",
+        "tr": "Ana etkinlikten ayrı EEG evresi"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "activity",
+      "code": "U",
+      "label": {
+        "en": "Recording / analysis activity unresolved",
+        "tr": "Kayıt / analiz etkinliği kesinleşmedi"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "data access",
+      "code": "raw",
+      "label": {
+        "en": "Channel time series; may include epochs",
+        "tr": "Kanal zaman serisi; epoklanmış veri de olabilir"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "data access",
+      "code": "features",
+      "label": {
+        "en": "Band / channel summaries, not time series",
+        "tr": "Bant / kanal özetleri; zaman serisi değildir"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "data access",
+      "code": "vendor",
+      "label": {
+        "en": "Proprietary indices only",
+        "tr": "Yalnızca üretici indisleri"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "data access",
+      "code": "unknown",
+      "label": {
+        "en": "Data-access layer not specified",
+        "tr": "Veri erişim katmanı belirtilmemiş"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "value state",
+      "code": "null / blank",
+      "label": {
+        "en": "Numeric value not coded; excluded from numeric summaries",
+        "tr": "Sayısal değer kodlanmamış; sayısal özetlere alınmaz"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "value state",
+      "code": "0",
+      "label": {
+        "en": "A real reported zero; not a replacement for missing values",
+        "tr": "Gerçek bildirilen sıfır; eksik değer yerine konmaz"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "value state",
+      "code": "no positive code",
+      "label": {
+        "en": "No positive method label in the active archive; not evidence of non-use",
+        "tr": "Etkin arşivde olumlu yöntem etiketi yok; uygulanmama kanıtı değildir"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    },
+    {
+      "domain": "value state",
+      "code": "qualified mention",
+      "label": {
+        "en": "Negative, uncertain or otherwise qualified archived mention",
+        "tr": "Olumsuz, belirsiz veya başka biçimde nitelenmiş arşiv anımı"
+      },
+      "interpretation": {
+        "en": "Explicit code value; see field-specific mapping and limits.",
+        "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+      }
+    }
+  ],
+  "activity_mapping": {
+    "en": "Posture contributes an activity filter only with an EEG phase. Sitting/standing/lying during EEG map to D; walking/running to H; separate EEG maps to S. Exact posture prevalence is not available.",
+    "tr": "Postür yalnız EEG evresiyle birlikte etkinlik filtresine dönüşür. EEG sırasında oturma/ayakta/yatma D; yürüme/koşma H; ayrı EEG evresi S olur. Kesin postür yaygınlığı çıkarılamaz."
+  }
+}

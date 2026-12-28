@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "purpose": "Bounded effect of four explicit provisional-code filters on coded-archive retrieval. No recoding, recall/precision estimate or inference of method non-use.",
   "selection": "Four illustrative queries, one per provisional domain. No claim that they represent all queries or were preregistered.",
   "queries": [
@@ -18,10 +18,10 @@
       "domain": "feature",
       "positiveLabel": "Frontal alfa asimetrisi",
       "baselineCount": 85,
-      "filteredCount": 5,
-      "retainedFraction": 0.058823529411764705,
+      "filteredCount": 4,
+      "retainedFraction": 0.047058823529411764,
       "withoutPositiveCodeCount": 9,
-      "otherPositiveOnlyCount": 71,
+      "otherPositiveOnlyCount": 72,
       "baselineReportIds": [
         "ARCH11755",
         "R00055",
@@ -110,7 +110,6 @@
         "ARCH11742"
       ],
       "filteredReportIds": [
-        "R01509",
         "ARCH04620",
         "R01464",
         "ARCH00971",
@@ -143,6 +142,7 @@
         "S11",
         "R01777",
         "R01758",
+        "R01509",
         "ARCH11718",
         "R01194",
         "R01677",

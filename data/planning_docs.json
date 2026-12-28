@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "created": "2026-12-23",
     "scope": {
       "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
@@ -1952,7 +1952,7 @@
     }
   ],
   "sensitivity": {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "purpose": "Bounded effect of four explicit provisional-code filters on coded-archive retrieval. No recoding, recall/precision estimate or inference of method non-use.",
     "selection": "Four illustrative queries, one per provisional domain. No claim that they represent all queries or were preregistered.",
     "queries": [
@@ -1971,10 +1971,10 @@
         "domain": "feature",
         "positiveLabel": "Frontal alfa asimetrisi",
         "baselineCount": 85,
-        "filteredCount": 5,
-        "retainedFraction": 0.058823529411764705,
+        "filteredCount": 4,
+        "retainedFraction": 0.047058823529411764,
         "withoutPositiveCodeCount": 9,
-        "otherPositiveOnlyCount": 71,
+        "otherPositiveOnlyCount": 72,
         "baselineReportIds": [
           "ARCH11755",
           "R00055",
@@ -2063,7 +2063,6 @@
           "ARCH11742"
         ],
         "filteredReportIds": [
-          "R01509",
           "ARCH04620",
           "R01464",
           "ARCH00971",
@@ -2096,6 +2095,7 @@
           "S11",
           "R01777",
           "R01758",
+          "R01509",
           "ARCH11718",
           "R01194",
           "R01677",
@@ -3073,5 +3073,631 @@
         ]
       }
     ]
+  },
+  "guide": {
+    "traces": {
+      "version": "0.8.0",
+      "scope": "Four purposively selected traces spanning feature/software/self-report labels and a formula ambiguity. Four report-label edits; no independent validation or error-rate estimate.",
+      "traces": [
+        {
+          "id": "ET01",
+          "report_id": "R01509",
+          "pages": [
+            4
+          ],
+          "focus": {
+            "en": "Relative alpha power is not a frontal asymmetry calculation",
+            "tr": "Bağıl alfa gücü, frontal asimetri hesabı değildir"
+          },
+          "observation": {
+            "en": "The checked EEG-method section describes frontal recording sites and relative alpha power with a power-ratio equation. It does not support a right-minus-left FAA calculation. The archive note explicitly states that FAA was not calculated.",
+            "tr": "Kontrol edilen yöntem bölümü frontal kayıt konumlarını ve güç oranı denklemiyle bağıl alfa gücünü anlatıyor. Sağ–sol FAA hesabını desteklemiyor. Arşiv notunda FAA hesaplanmadığı açıkça yazıyor."
+          },
+          "note_id": "05d82f0d429b",
+          "domain": "feature",
+          "label": "Frontal alfa asimetrisi",
+          "code": "FEA003",
+          "action": "remove-positive",
+          "reason": {
+            "en": "A negated mention was incorrectly admitted to the positive list. Qualification is retained; no global method non-use inference is introduced.",
+            "tr": "Olumsuz anım yanlışlıkla olumlu listeye girmişti. Niteleme korunur; bütün yayın için yeni bir uygulanmama sınıflaması türetilmez."
+          },
+          "query": {
+            "topic": "L",
+            "feature": "Frontal alfa asimetrisi"
+          },
+          "report_label": "Xie, 2021",
+          "title": "How can flowers and their colors promote individuals’ physiological and psychological states during the COVID-19 lockdown?",
+          "citation": "Xie, J., Liu, B., & Elsadek, M. (2021). How can flowers and their colors promote individuals’ physiological and psychological states during the COVID-19 lockdown?. International Journal of Environmental Research and Public Health, 18(19), 10258. https://doi.org/10.3390/ijerph181910258",
+          "url": "https://doi.org/10.3390/ijerph181910258",
+          "pdf_sha256": "53e7bcb642a03bcd481602c40ddf23c798fa3bce213b05235e4cf4a8b3919ac8",
+          "pdf_page_count": 15,
+          "checked_date": "2026-12-27",
+          "check_method": "AI-assisted targeted primary-PDF inspection and archive-note comparison; no independent second coder",
+          "source_locator": {
+            "en": "PDF pp. 4",
+            "tr": "PDF s. 4"
+          },
+          "positive_before": true,
+          "positive_after": false,
+          "archived_evidence_ids": [
+            "96304107591d4e"
+          ]
+        },
+        {
+          "id": "ET02",
+          "report_id": "R01008",
+          "pages": [
+            2,
+            3
+          ],
+          "focus": {
+            "en": "EEGLAB is supported; the coordinated SAM negation must be retained",
+            "tr": "EEGLAB destekleniyor; SAM için sıralı olumsuz ifade korunmalı"
+          },
+          "observation": {
+            "en": "The checked acquisition and processing sections describe walking in an HMD environment, a Pz wavelet path, and a distinct EEGLAB 10.2/ICA path. The archived self-report note states that SAM, FAA and emotion labels were not used. EEGLAB remains a positive software mention; SAM is removed from positive self-report codes.",
+            "tr": "Kayıt ve işleme bölümleri HMD ortamında yürüyüşü, Pz dalgacık yolunu ve ayrı EEGLAB 10.2/ICA yolunu anlatıyor. Öznel ölçüm notunda SAM, FAA ve duygu etiketinin kullanılmadığı yazıyor. EEGLAB olumlu yazılım anımı olarak korunur; SAM olumlu öznel ölçüm kodlarından çıkarılır."
+          },
+          "note_id": "ddf6032e1f27",
+          "domain": "self_report",
+          "label": "SAM",
+          "code": "SEL001",
+          "action": "remove-positive",
+          "reason": {
+            "en": "The local qualifier failed to reach the first item of a coordinated negation. The retained EEGLAB label does not make the report an ERP-validated protocol.",
+            "tr": "Yerel olumsuzluk denetimi sıralı ifadenin ilk öğesine ulaşmamıştı. Korunan EEGLAB etiketi raporu ERP bakımından doğrulanmış protokol yapmaz."
+          },
+          "query": {
+            "topic": "W",
+            "posture": "walking",
+            "window": "during",
+            "software": "EEGLAB"
+          },
+          "report_label": "Snider, 2013",
+          "title": "Human cortical θ during free exploration encodes space and predicts subsequent memory",
+          "citation": "Snider, J., Plank, M., Lynch, G., Halgren, E., & Poizner, H. (2013). Human cortical θ during free exploration encodes space and predicts subsequent memory. The Journal of Neuroscience, 33(38), 15056–15068. https://doi.org/10.1523/jneurosci.0268-13.2013",
+          "url": "https://doi.org/10.1523/jneurosci.0268-13.2013",
+          "pdf_sha256": "bf9473041a7e4f0309918000432992c928c9012eba50919dcdd64549f55e1df3",
+          "pdf_page_count": 13,
+          "checked_date": "2026-12-27",
+          "check_method": "AI-assisted targeted primary-PDF inspection and archive-note comparison; no independent second coder",
+          "source_locator": {
+            "en": "PDF pp. 2, 3",
+            "tr": "PDF s. 2, 3"
+          },
+          "positive_before": true,
+          "positive_after": false,
+          "archived_evidence_ids": [
+            "17ca472060532e"
+          ]
+        },
+        {
+          "id": "ET03",
+          "report_id": "R02398",
+          "pages": [
+            3,
+            6
+          ],
+          "focus": {
+            "en": "SAM is explicit; author-defined spectral indices are not vendor indices",
+            "tr": "SAM açıkça raporlanıyor; yazarların spektral indisleri üretici indisi değildir"
+          },
+          "observation": {
+            "en": "The methods name SAM valence/arousal ratings, collected for scenes after EEG acquisition, and describe Brain Analyzer processing, frontal alpha/theta powers and temporal beta asymmetry. This supports SAM and the stated spectral calculations. It does not support a proprietary device-generated psychological index.",
+            "tr": "Yöntem SAM valans/uyarılma puanlarını, EEG kaydından sonra sahnelere verilen değerlendirmeleri, Brain Analyzer işlemesini, frontal alfa/theta güçlerini ve temporal beta asimetrisini açıklıyor. SAM ve belirtilen spektral hesaplar desteklenir. Cihazın kapalı psikolojik algoritması desteklenmez."
+          },
+          "note_id": "f32722d56e48",
+          "domain": "feature",
+          "label": "Üretici indisi / metrik",
+          "code": "FEA010",
+          "action": "remove-positive",
+          "reason": {
+            "en": "An author’s interpretation of band measures was conflated with a vendor index. SAM remains positive and is not an EEG prediction of affect.",
+            "tr": "Bant ölçülerinin yazarlarca yorumlanması üretici indisiyle karışmıştı. SAM olumlu olarak korunur; EEG ile duygulanım kestirimi sayılmaz."
+          },
+          "query": {
+            "topic": "N",
+            "selfReport": "SAM"
+          },
+          "report_label": "Olszewska-Guizzo&Sia, 2022",
+          "title": "Features of urban green spaces associated with positive emotions, mindfulness and relaxation",
+          "citation": "Olszewska-Guizzo, A., Sia, A., Fogel, A., & Ho, R. (2022). Features of urban green spaces associated with positive emotions, mindfulness and relaxation. Scientific Reports, 12(1), Article 20695. https://doi.org/10.1038/s41598-022-24637-0",
+          "url": "https://doi.org/10.1038/s41598-022-24637-0",
+          "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde",
+          "pdf_page_count": 13,
+          "checked_date": "2026-12-27",
+          "check_method": "AI-assisted targeted primary-PDF inspection and archive-note comparison; no independent second coder",
+          "source_locator": {
+            "en": "PDF pp. 3, 6",
+            "tr": "PDF s. 3, 6"
+          },
+          "positive_before": true,
+          "positive_after": false,
+          "archived_evidence_ids": [
+            "843e0e7c7f9e99"
+          ]
+        },
+        {
+          "id": "ET04",
+          "report_id": "ARCH09126",
+          "pages": [
+            3,
+            4
+          ],
+          "focus": {
+            "en": "A reported alpha/beta ratio retains its ambiguous denominator",
+            "tr": "Raporlanan alfa/beta oranının belirsiz paydası korunmalı"
+          },
+          "observation": {
+            "en": "The EEG section explicitly calls the measure an alpha/beta ratio (ABR), but repeats low-beta in its denominator description. The ratio family can be coded; the precise denominator cannot be repaired by assumption.",
+            "tr": "EEG bölümü ölçütü açıkça alfa/beta oranı (ABR) olarak adlandırıyor; payda açıklamasında low-beta iki kez yazılmış. Oran ailesi kodlanabilir; kesin payda varsayımla düzeltilemez."
+          },
+          "note_id": "0d81694e6a9c",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "code": "FEA002",
+          "action": "add-positive",
+          "reason": {
+            "en": "The abbreviated ratio was missed by the dictionary. The positive family label does not specify a reproducible exact formula or validate its psychological meaning.",
+            "tr": "Kısaltılmış oran sözlük eşleşmesinde kaçmıştı. Olumlu aile etiketi yeniden üretilebilir kesin formül belirtmez veya psikolojik anlamı doğrulamaz."
+          },
+          "query": {
+            "feature": "Bant oranı / farkı"
+          },
+          "report_label": "Jo, 2021",
+          "title": "Soundscape restoration model based on psycho-physiological response with audio-visual interaction in natural environment",
+          "citation": "Jo, H. I., & Jeon, J. Y. (2021). Soundscape restoration model based on psycho-physiological response with audio-visual interaction in natural environment. Proceedings of INTER-NOISE 2021. https://doi.org/10.3397/in-2021-2290",
+          "url": "https://doi.org/10.3397/in-2021-2290",
+          "pdf_sha256": "32ffc830aa8b75464da304bab8bbcda27d85f36e3d94a41c0ea886b82acae1bd",
+          "pdf_page_count": 9,
+          "checked_date": "2026-12-27",
+          "check_method": "AI-assisted targeted primary-PDF inspection and archive-note comparison; no independent second coder",
+          "source_locator": {
+            "en": "PDF pp. 3, 4",
+            "tr": "PDF s. 3, 4"
+          },
+          "positive_before": false,
+          "positive_after": true,
+          "archived_evidence_ids": []
+        }
+      ]
+    },
+    "codes": {
+      "version": "0.8.0",
+      "entries": [
+        {
+          "domain": "theme",
+          "code": "G",
+          "label": {
+            "en": "Geometry, form and spatial scale",
+            "tr": "Geometri, biçim ve mekânsal ölçek"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "L",
+          "label": {
+            "en": "Light, color, window and openness",
+            "tr": "Işık, renk, pencere ve açıklık"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "N",
+          "label": {
+            "en": "Nature, biophilia, landscape and material",
+            "tr": "Doğa, biyofili, peyzaj ve malzeme"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "U",
+          "label": {
+            "en": "Urban, public and cultural environment",
+            "tr": "Kent, kamusal ve kültürel çevre"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "W",
+          "label": {
+            "en": "Wayfinding and spatial memory",
+            "tr": "Yön bulma ve mekânsal bellek"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "S",
+          "label": {
+            "en": "Thermal, acoustic, olfactory and multisensory conditions",
+            "tr": "Isıl, akustik, kokusal ve çokduyulu koşullar"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "P",
+          "label": {
+            "en": "Work, learning, performance and design production",
+            "tr": "İş, öğrenme, performans ve tasarım üretimi"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "theme",
+          "code": "A",
+          "label": {
+            "en": "Affect, aesthetics and preference",
+            "tr": "Duygulanım, estetik ve tercih"
+          },
+          "interpretation": {
+            "en": "Report-level descriptive code; multiple themes/methods may coexist.",
+            "tr": "Rapor düzeyinde betimleyici kod; birden fazla tema/yöntem bulunabilir."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "REAL",
+          "label": {
+            "en": "Physical environment / object",
+            "tr": "Fiziksel ortam / nesne"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "HMD",
+          "label": {
+            "en": "Head-mounted VR / AR / MR",
+            "tr": "Başa takılan VR / AR / MR"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "MON",
+          "label": {
+            "en": "Monitor / projection / screen",
+            "tr": "Monitör / projeksiyon / ekran"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "MIX",
+          "label": {
+            "en": "Multiple presentations / comparison",
+            "tr": "Birden fazla sunum / karşılaştırma"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "CAVE",
+          "label": {
+            "en": "Multi-surface projection",
+            "tr": "Çok yüzeyli projeksiyon"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "AUD",
+          "label": {
+            "en": "Auditory presentation",
+            "tr": "İşitsel sunum"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "DES",
+          "label": {
+            "en": "Design production / tool use",
+            "tr": "Tasarım üretimi / araç kullanımı"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "VU",
+          "label": {
+            "en": "Virtual content; device unresolved",
+            "tr": "Sanal içerik; aygıt kesinleşmedi"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "presentation",
+          "code": "UNK",
+          "label": {
+            "en": "Presentation device unresolved",
+            "tr": "Sunum aygıtı kesinleşmedi"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "activity",
+          "code": "D",
+          "label": {
+            "en": "Stationary EEG recording",
+            "tr": "Sabit EEG kaydı"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "activity",
+          "code": "H",
+          "label": {
+            "en": "EEG during walking / running",
+            "tr": "Yürüme / koşma sırasında EEG"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "activity",
+          "code": "M",
+          "label": {
+            "en": "Other bodily / motor task",
+            "tr": "Diğer bedensel / motor görev"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "activity",
+          "code": "K",
+          "label": {
+            "en": "Moving and stationary phases",
+            "tr": "Hareketli ve sabit evreler"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "activity",
+          "code": "S",
+          "label": {
+            "en": "EEG phase separate from main activity",
+            "tr": "Ana etkinlikten ayrı EEG evresi"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "activity",
+          "code": "U",
+          "label": {
+            "en": "Recording / analysis activity unresolved",
+            "tr": "Kayıt / analiz etkinliği kesinleşmedi"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "data access",
+          "code": "raw",
+          "label": {
+            "en": "Channel time series; may include epochs",
+            "tr": "Kanal zaman serisi; epoklanmış veri de olabilir"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "data access",
+          "code": "features",
+          "label": {
+            "en": "Band / channel summaries, not time series",
+            "tr": "Bant / kanal özetleri; zaman serisi değildir"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "data access",
+          "code": "vendor",
+          "label": {
+            "en": "Proprietary indices only",
+            "tr": "Yalnızca üretici indisleri"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "data access",
+          "code": "unknown",
+          "label": {
+            "en": "Data-access layer not specified",
+            "tr": "Veri erişim katmanı belirtilmemiş"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "value state",
+          "code": "null / blank",
+          "label": {
+            "en": "Numeric value not coded; excluded from numeric summaries",
+            "tr": "Sayısal değer kodlanmamış; sayısal özetlere alınmaz"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "value state",
+          "code": "0",
+          "label": {
+            "en": "A real reported zero; not a replacement for missing values",
+            "tr": "Gerçek bildirilen sıfır; eksik değer yerine konmaz"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "value state",
+          "code": "no positive code",
+          "label": {
+            "en": "No positive method label in the active archive; not evidence of non-use",
+            "tr": "Etkin arşivde olumlu yöntem etiketi yok; uygulanmama kanıtı değildir"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        },
+        {
+          "domain": "value state",
+          "code": "qualified mention",
+          "label": {
+            "en": "Negative, uncertain or otherwise qualified archived mention",
+            "tr": "Olumsuz, belirsiz veya başka biçimde nitelenmiş arşiv anımı"
+          },
+          "interpretation": {
+            "en": "Explicit code value; see field-specific mapping and limits.",
+            "tr": "Açık kod değeri; alana özgü eşleme ve sınırlarla okunmalı."
+          }
+        }
+      ],
+      "activity_mapping": {
+        "en": "Posture contributes an activity filter only with an EEG phase. Sitting/standing/lying during EEG map to D; walking/running to H; separate EEG maps to S. Exact posture prevalence is not available.",
+        "tr": "Postür yalnız EEG evresiyle birlikte etkinlik filtresine dönüşür. EEG sırasında oturma/ayakta/yatma D; yürüme/koşma H; ayrı EEG evresi S olur. Kesin postür yaygınlığı çıkarılamaz."
+      }
+    },
+    "snapshots": {
+      "version": "0.8.0",
+      "scope": {
+        "en": "Byte-level snapshots are distinct. The tested common fields match; no claim is made that every part of the two source files is identical.",
+        "tr": "Dosya anlık kopyaları farklıdır. Kontrol edilen ortak alanlar eşleşir; iki kaynak dosyanın bütün bölümlerinin aynı olduğu iddia edilmez."
+      },
+      "records": [
+        {
+          "kind": "review manuscript",
+          "name": "MAKALE_V47_TR_Dogal_Anlatim.docx",
+          "archive_recorded_sha256": "d55be79d9ebbd357096e1b539ca9dc56a825713fd6d81465c1f5d22766fa6211",
+          "supplement_input_sha256": "3469b6474ec6f883981552a9378c52a4575f2b11961a397fce7ad1578f1959da"
+        },
+        {
+          "kind": "review workbook",
+          "name": "02_EK_TABLOLAR_V47.xlsx",
+          "archive_recorded_sha256": "692335fed81a071a8a042a4771c62c1c0ea35cc380eb7715dea834426c5e86b1",
+          "supplement_input_sha256": "855466610581b5865c1fc9674986802849c17afa6a7efdd0cccc54f5037cfd94"
+        },
+        {
+          "kind": "frozen data",
+          "name": "bundle.json",
+          "archive_recorded_sha256": "6e9884d6a0f56075ada11758f9093ea5f0eb5bb984084e5d570a590c7cec2373",
+          "supplement_input_sha256": "6e9884d6a0f56075ada11758f9093ea5f0eb5bb984084e5d570a590c7cec2373"
+        }
+      ],
+      "comparison": {
+        "reports": 370,
+        "labels_compared": 370,
+        "fields_per_report": 10,
+        "cells_compared": 3700,
+        "differences": 0,
+        "fields": [
+          "family",
+          "device",
+          "n0",
+          "n1",
+          "channels",
+          "hz",
+          "output",
+          "model_summary",
+          "model_target",
+          "sam_example"
+        ],
+        "checked_date": "2026-12-27",
+        "method": "Direct value comparison after mapping null/empty source cells; no primary-text recoding implied."
+      },
+      "active_layer": {
+        "version": "0.3.1",
+        "base": "0.3.0",
+        "report_label_edits": 4,
+        "common_fields_changed": false,
+        "correction_file": "coding_corrections.json"
+      }
+    }
   }
 }

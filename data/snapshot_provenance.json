@@ -1,0 +1,55 @@
+{
+  "version": "0.8.0",
+  "scope": {
+    "en": "Byte-level snapshots are distinct. The tested common fields match; no claim is made that every part of the two source files is identical.",
+    "tr": "Dosya anlık kopyaları farklıdır. Kontrol edilen ortak alanlar eşleşir; iki kaynak dosyanın bütün bölümlerinin aynı olduğu iddia edilmez."
+  },
+  "records": [
+    {
+      "kind": "review manuscript",
+      "name": "MAKALE_V47_TR_Dogal_Anlatim.docx",
+      "archive_recorded_sha256": "d55be79d9ebbd357096e1b539ca9dc56a825713fd6d81465c1f5d22766fa6211",
+      "supplement_input_sha256": "3469b6474ec6f883981552a9378c52a4575f2b11961a397fce7ad1578f1959da"
+    },
+    {
+      "kind": "review workbook",
+      "name": "02_EK_TABLOLAR_V47.xlsx",
+      "archive_recorded_sha256": "692335fed81a071a8a042a4771c62c1c0ea35cc380eb7715dea834426c5e86b1",
+      "supplement_input_sha256": "855466610581b5865c1fc9674986802849c17afa6a7efdd0cccc54f5037cfd94"
+    },
+    {
+      "kind": "frozen data",
+      "name": "bundle.json",
+      "archive_recorded_sha256": "6e9884d6a0f56075ada11758f9093ea5f0eb5bb984084e5d570a590c7cec2373",
+      "supplement_input_sha256": "6e9884d6a0f56075ada11758f9093ea5f0eb5bb984084e5d570a590c7cec2373"
+    }
+  ],
+  "comparison": {
+    "reports": 370,
+    "labels_compared": 370,
+    "fields_per_report": 10,
+    "cells_compared": 3700,
+    "differences": 0,
+    "fields": [
+      "family",
+      "device",
+      "n0",
+      "n1",
+      "channels",
+      "hz",
+      "output",
+      "model_summary",
+      "model_target",
+      "sam_example"
+    ],
+    "checked_date": "2026-12-27",
+    "method": "Direct value comparison after mapping null/empty source cells; no primary-text recoding implied."
+  },
+  "active_layer": {
+    "version": "0.3.1",
+    "base": "0.3.0",
+    "report_label_edits": 4,
+    "common_fields_changed": false,
+    "correction_file": "coding_corrections.json"
+  }
+}

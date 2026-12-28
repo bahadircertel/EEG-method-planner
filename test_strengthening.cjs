@@ -1,6 +1,6 @@
 const fs=require('fs'),path=require('path'),assert=require('assert'),vm=require('vm');
 const W=__dirname,P={app:__dirname},A=P.app;
-const E=require(path.join(A,'src/engine.js')),B=JSON.parse(fs.readFileSync(path.join(A,'data/bundle.json'),'utf8'));
+const E=require(path.join(A,'src/engine.js')),B=JSON.parse(fs.readFileSync(path.join(A,'data/active_bundle.json'),'utf8'));
 const m=(software=[],feature=[],output_role=[],self_report=[])=>({software,feature,output_role,self_report,model:[]});
 // Synthetic specifications and literal expected IDs are author-defined here, not read from the real archive.
 const rows=[
@@ -50,7 +50,7 @@ check('export-trace','conditional policies and unique IDs',()=>{const x=E.export
 check('export-trace','inactive conditional policies absent',()=>{const x=E.exportPlan(B,{});for(const id of ['policy:activity-map','policy:empty-relaxations','policy:profile-selection','policy:montage-check'])assert(!x.appliedRuleIds.includes(id));});
 check('export-trace','archived deployment flag omitted without bundle mutation',()=>{const before=JSON.stringify(B.provenance),x=E.exportPlan(B,{});assert(!('not_publicly_deployed' in x.sourceVersion));assert.equal(JSON.stringify(B.provenance),before);assert.equal(B.provenance.not_publicly_deployed,true);});
 check('export-trace','catalogue and auxiliary documents distinguished',()=>assert.deepEqual(E.exportPlan(B,{}).sourceCounts,{mappedReports:370,bibliographicCatalogue:494,auxiliaryOnlineDocuments:2,sourceObjects:496}));
-check('export-trace','application/data/schema versions separated',()=>{const x=E.exportPlan(B,{});assert.equal(x.applicationVersion,'0.7.0');assert.equal(x.sourceVersion.version,'0.3.0');assert.equal(x.schema,'eeg-method-plan/0.5');});
+check('export-trace','application/data/schema versions separated',()=>{const x=E.exportPlan(B,{});assert.equal(x.applicationVersion,'0.8.0');assert.equal(x.sourceVersion.version,'0.3.1');assert.equal(x.schema,'eeg-method-plan/0.5');});
 const core=fs.readFileSync(path.join(A,'src/core.js'),'utf8'),engine=fs.readFileSync(path.join(A,'src/engine.js'),'utf8');
 function load(cs=core,es=engine){const c={module:{exports:{}},exports:{}};vm.runInNewContext(cs,c);const e={module:{exports:{}},exports:{},require:n=>{assert.equal(n,'./core.js');return c.module.exports;}};vm.runInNewContext(es,e);return e.module.exports;}
 function change(text,old,next){assert(text.includes(old),old);return text.replace(old,next);}

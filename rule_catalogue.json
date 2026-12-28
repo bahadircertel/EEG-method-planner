@@ -1,5 +1,5 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "created": "2026-12-23",
   "scope": {
     "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",

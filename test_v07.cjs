@@ -1,6 +1,6 @@
 const fs=require('fs'),path=require('path'),assert=require('assert');
 const W=__dirname,A=__dirname;
-const E=require(path.join(A,'src/engine.js')),B=JSON.parse(fs.readFileSync(path.join(A,'data/bundle.json'),'utf8'));
+const E=require(path.join(A,'src/engine.js')),B=JSON.parse(fs.readFileSync(path.join(A,'data/active_bundle.json'),'utf8'));
 const definitions=[
  {id:'Q1',name:{en:'Combined light/color/window/openness category with an FAA mention',tr:'Işık/renk/pencere/açıklık kategorisinde FAA anımı'},base:{topic:'L'},filter:{feature:'Frontal alfa asimetrisi'},domain:'feature'},
  {id:'Q2',name:{en:'Walking wayfinding with an EEGLAB mention',tr:'Yürüyerek yön bulmada EEGLAB anımı'},base:{topic:'W',posture:'walking',window:'during'},filter:{software:'EEGLAB'},domain:'software'},
@@ -30,7 +30,7 @@ check('regression','mixed design has both dependency dimensions',()=>{const p=E.
 check('regression','mixed design exports rule identifier',()=>assert(E.exportPlan(B,{design:'mixed'}).appliedRuleIds.includes('mixed')));
 check('regression','within and between branches retained',()=>{assert.deepEqual(E.plan(B,{design:'within'}).requirements.map(x=>x.id),['within']);assert.deepEqual(E.plan(B,{design:'between'}).requirements.map(x=>x.id),['between']);});
 check('regression','unknown design adds no design requirement',()=>assert.deepEqual(E.plan(B,{}).requirements,[]));
-check('regression','export schema and immutable source version',()=>{const x=E.exportPlan(B,conflict);assert.equal(x.schema,'eeg-method-plan/0.5');assert.equal(x.applicationVersion,'0.7.0');assert.equal(x.sourceVersion.version,'0.3.0');});
+check('regression','export schema and immutable source version',()=>{const x=E.exportPlan(B,conflict);assert.equal(x.schema,'eeg-method-plan/0.5');assert.equal(x.applicationVersion,'0.8.0');assert.equal(x.sourceVersion.version,'0.3.1');});
 check('regression','positive scenario has met pair and no target-data conflict',()=>{const s=JSON.parse(fs.readFileSync(path.join(W,'scenarios.json'),'utf8')).find(x=>x.id==='S4'),p=E.plan(B,s.answers),x=E.exportPlan(B,s.answers);assert.equal(p.reportIds.length,17);assert.equal(x.selectedDeviceCheck.check,'pair-present');assert(!p.notices.some(x=>/conflict|mismatch/.test(x.id)));});
 const sensitivityResult={version:E.VERSION,purpose:'Bounded effect of four explicit provisional-code filters on coded-archive retrieval. No recoding, recall/precision estimate or inference of method non-use.',selection:'Four illustrative queries, one per provisional domain. No claim that they represent all queries or were preregistered.',queries:sensitivity};
 const out={version:E.VERSION,checks:cases.length,failed:0,groups:Object.fromEntries(['regression','sensitivity'].map(g=>[g,cases.filter(x=>x.group===g).length])),cases,passed:true};

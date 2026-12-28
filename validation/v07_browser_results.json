@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "checks": [
     "selected out-of-family model check is visible and exported",
     "mixed design has bilingual-inspectable author-synthesis guidance",
     "positive S4 loads 17 precedents and selected present pair",
     "four sensitivity pairs and missing-code interpretation displayed",
     "base sensitivity query loads without an implicit analysis filter",
-    "filtered sensitivity query loads the explicit provisional label",
+    "filtered sensitivity query loads the corrected explicit provisional label",
     "actual S4 JSON download includes selected model and mixed rule",
     "language and narrow sensitivity dialog preserve the active plan"
   ],

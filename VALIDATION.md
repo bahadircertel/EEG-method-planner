@@ -1,4 +1,4 @@
-# Technical evaluation of v0.7.0
+# Technical evaluation of v0.8.0
 
 | Group | Cases |
 |---|---:|
@@ -15,3 +15,5 @@ All passed. The nine deliberately specified in-memory fault detections are repor
 The four sensitivity partitions are disjoint: requested positive label, no positive code in the domain, and only other positive codes. They quantify coded retrieval under fixed queries, not method non-use or recall. The positive scenario verifies met implemented nominal conditions, not a scientifically validated experimental protocol.
 
 The developers authored the code and tests. Many expectations reuse the same archive and can share coding errors. Synthetic fixtures test specified software behavior. Historical extraction replay reproduces the old file checksum but does not validate original scientific annotations. Source checks are AI-assisted and selected in scope. Independent expert review and user evaluation remain future work.
+
+V08 reruns the retained 840 acceptance checks against active v0.3.1. Sixteen additional browser checks examine corrected labels, guides, source-note navigation, offline behavior and public/anonymous export equivalence; these are reported separately. Targeted PDF checks produced four corrections, not an independent reliability statistic.
