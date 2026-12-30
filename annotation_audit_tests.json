@@ -1,26 +1,9 @@
 {
-  "version": "0.9.0",
-  "checks": 129,
+  "version": "0.10.0",
+  "checks": 112,
   "failed": 0,
   "passed": true,
   "cases": [
-    "literal qualifier: SAM / SAM kullanılmamış.",
-    "literal qualifier: SAM / SAM bildirilmedi.",
-    "literal qualifier: SAM / SAM yalnız gelecek çalışmalar için önerilmiş.",
-    "literal qualifier: SAM / Girişte anılan PANAS, SAM ve BDI uygulanmış ölçekler olarak kodlanmamıştır.",
-    "literal qualifier: NASA-TLX / SAM, NASA-TLX veya öznel puan bildirilmemiş.",
-    "literal qualifier: SAM / Anketin kuramsal dayanağı SAM uygulandığı anlamına gelmez.",
-    "literal qualifier: ICA / ICA YAPILMAMIŞ.",
-    "literal qualifier: ICA / ICA kullanılmamış.",
-    "literal qualifier: EEGLAB / EEGLAB/CARTOOL kaynakçada geçmesi kullanılmış olduklarını kanıtlamıyor.",
-    "literal qualifier: R / RStudio / R–R ile EEG saat eşleme/gecikmesi NR.",
-    "literal positive control: SAM / Gerçek SAM valans/uyarılma uygulanmış; bağımsız EEG tahmini değildir.",
-    "literal positive control: PANAS / PANAS pozitif ve negatif duygu alt ölçekleri.",
-    "literal positive control: MNE-Python / MNE 1–80/50 notch/kötükanal, ICA YAPILMAMIŞ.",
-    "literal positive control: STAI / STAI durum/sürekli kaygı; SAM yok.",
-    "literal positive control: EEGLAB / EEGLAB ile işleme yapılmış; kesin sürümü NR.",
-    "literal positive control: SAM / SAM9 basamak kullanılmış.",
-    "literal positive control: R / RStudio / R 4.3.1 LMM; EEG yazılımı NR.",
     "band-list negative control: Alfa 8–13/beta 13–30 mutlak gücü dB olarak raporlanmış.",
     "band-list negative control: Theta/alfa/beta/gamma ortalama enerjisi.",
     "band-list negative control: PSD delta 1–4/theta 4–8/alfa 8–13/beta 13–30.",
@@ -134,7 +117,7 @@
     "active byte reproducibility",
     "audit register byte reproducibility"
   ],
-  "active_sha256": "63594199c542ee1f995d736c6e0bfa1bd42f5947b1f48c4f7116b04111158aec",
-  "audit_sha256": "9c08348e772cc338d41f5e7b4962b5e5c4fe7df7ccc52d4d83b1ec936a4ebafb",
+  "active_sha256": "577dfc315f28eb290063f9c7b475adfdddf6661b4ab85111c10ecd77f2795cb1",
+  "audit_sha256": "1d8c4f350dc8887911f5aa3e7666e7b21b272a3f5ca7c463d5b0bcc3311433b6",
   "scope": "Developer extraction-layer regression and archive consistency checks; not independent scientific accuracy estimation."
 }

@@ -1,0 +1,20 @@
+{
+  "application_version": "0.10.0",
+  "active_data_version": "0.3.3",
+  "engine_acceptance": 841,
+  "annotation_layer": 124,
+  "annotation_dictionary_archive": 112,
+  "fresh_production_contracts": 12,
+  "browser": 69,
+  "browser_groups": {
+    "workflow": 41,
+    "edition_guide": 16,
+    "audit_interface": 12
+  },
+  "language": 8,
+  "language_states": 46,
+  "removed_unused_helper_tests": 17,
+  "metadata_updates": 74,
+  "schema_checked_evidence": 4291,
+  "passed": true
+}

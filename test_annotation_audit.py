@@ -8,10 +8,6 @@ B=load(A/'data/active_bundle.json');V8=load(A/'data/active_v031.json');F=load(A/
 def check(name,ok):
  assert ok,name
  cases.append(name)
-negative=[('SAM','SAM kullanılmamış.'),('SAM','SAM bildirilmedi.'),('SAM','SAM yalnız gelecek çalışmalar için önerilmiş.'),('SAM','Girişte anılan PANAS, SAM ve BDI uygulanmış ölçekler olarak kodlanmamıştır.'),('NASA-TLX','SAM, NASA-TLX veya öznel puan bildirilmemiş.'),('SAM','Anketin kuramsal dayanağı SAM uygulandığı anlamına gelmez.'),('ICA','ICA YAPILMAMIŞ.'),('ICA','ICA kullanılmamış.'),('EEGLAB','EEGLAB/CARTOOL kaynakçada geçmesi kullanılmış olduklarını kanıtlamıyor.'),('R / RStudio','R–R ile EEG saat eşleme/gecikmesi NR.')]
-positive=[('SAM','Gerçek SAM valans/uyarılma uygulanmış; bağımsız EEG tahmini değildir.'),('PANAS','PANAS pozitif ve negatif duygu alt ölçekleri.'),('MNE-Python','MNE 1–80/50 notch/kötükanal, ICA YAPILMAMIŞ.'),('STAI','STAI durum/sürekli kaygı; SAM yok.'),('EEGLAB','EEGLAB ile işleme yapılmış; kesin sürümü NR.'),('SAM','SAM9 basamak kullanılmış.'),('R / RStudio','R 4.3.1 LMM; EEG yazılımı NR.')]
-for label,t in negative:check('literal qualifier: '+label+' / '+t,M.classify_text(label,t)=='qualified')
-for label,t in positive:check('literal positive control: '+label+' / '+t,M.classify_text(label,t)=='named')
 for t in ['Alfa 8–13/beta 13–30 mutlak gücü dB olarak raporlanmış.','Theta/alfa/beta/gamma ortalama enerjisi.','PSD delta 1–4/theta 4–8/alfa 8–13/beta 13–30.','Cronbach alfa/McDonald omega/ICC ve faktör analizi.','AlfaPSD ve PRS/nabız/tansiyon; eşli t testi.']:
  check('band-list negative control: '+t,not M.ratio_support(t))
 for t in ['Alfa/beta oranı RAB.','β/α stres ve θ/β katılım vekilleri.','(theta+alfa)/beta göz yorgunluğu vekili.','FAA=log(F4 alfa)−log(F3 alfa).','Bağıl alfa/delta.','Göreli theta=PSD(4–8)/PSD(1–30).','Alfa 8–13/beta 13–28 oranları; ret parametreleri açık değil.','Alfa 8–13 Hz baz −700…−200 ms göre dB.']:
@@ -38,5 +34,5 @@ with tempfile.TemporaryDirectory(prefix='eeg-v09-repro-') as td:
  r=subprocess.run([sys.executable,str(A/'annotation_audit.py')],capture_output=True,text=True);check('v032 generation runs',r.returncode==0)
  check('active byte reproducibility',hashlib.sha256((A/'data/active_bundle.json').read_bytes()).hexdigest()==expected)
  check('audit register byte reproducibility',hashlib.sha256((A/'data/annotation_audit.json').read_bytes()).hexdigest()==expected_audit)
-out={'version':'0.9.0','checks':len(cases),'failed':0,'passed':True,'cases':cases,'active_sha256':expected,'audit_sha256':expected_audit,'scope':'Developer extraction-layer regression and archive consistency checks; not independent scientific accuracy estimation.'}
+out={'version':'0.10.0','checks':len(cases),'failed':0,'passed':True,'cases':cases,'active_sha256':expected,'audit_sha256':expected_audit,'scope':'Developer extraction-layer regression and archive consistency checks; not independent scientific accuracy estimation.'}
 (A/'annotation_audit_tests.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print(json.dumps({k:v for k,v in out.items() if k!='cases'},indent=2))

@@ -1,7 +1,5 @@
 # Changelog
 
-## 0.9.0 — 2026-12-29
+## 0.10.0 — 2026-12-30
 
-Corpus-wide screening of prior evidence, contextual audit of sensitive labels and explicit versioned adjudications. Background, non-use, non-reporting, future intent, reference-only mentions and lexical collisions no longer automatically count as applied methods. Genuine aliases, nine-point SAM, custom scales and supported band normalizations are retained. Scale-origin categories are separated from EEG features/classifiers. All changes have source-note witnesses; a primary-source sample correction is explicitly logged. Added 13-field snapshot reconciliation, audit guide, 129 regression checks and public/anonymous audit checks. Active annotations are v0.3.2; the frozen v0.3.0 archive is unchanged.
-
-The earlier v0.3.1 correction inputs and four source traces remain retained as historical records. These checks do not constitute independent scientific validation.
+Unified final evidence state/type metadata in active v0.3.3: two PRS types corrected and all 72 added witnesses typed. No report methods, membership or scientific states changed. Added twelve end-to-end contracts over fresh production execution and removed seventeen tests of an unused helper. Both UI languages expose the 4,291-record schema check and 74 metadata updates. Evaluation is reported consistently as 841 engine, 124 annotation-layer, 69 browser and eight language checks. The earlier curation and immutable archive are preserved.

@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "checks": [
     "selected out-of-family model check is visible and exported",
     "mixed design has bilingual-inspectable author-synthesis guidance",

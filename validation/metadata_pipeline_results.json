@@ -1,0 +1,23 @@
+{
+  "version": "0.10.0",
+  "active_data_version": "0.3.3",
+  "checks": 12,
+  "cases": [
+    "production negatives: ten known non-applied/background/reference/lexical cases",
+    "production positives: seven retained applied scales/software aliases",
+    "all 4,291 produced records have a permitted qualification type",
+    "positive state and supported qualification are equivalent",
+    "both PRS witnesses remain qualified with the correct final type",
+    "all 72 added witnesses use the same positive-state schema",
+    "all audit rows mirror produced final evidence state and type",
+    "74 metadata changes are explicit: 72 additions and two PRS types",
+    "all 370 report objects, including method lists, are unchanged from 0.3.2",
+    "all evidence IDs and scientific decision states are unchanged",
+    "fresh active bundle and audit exactly reproduce delivered bytes",
+    "immutable archive bytes and all original notes survive production"
+  ],
+  "passed": true,
+  "failed": 0,
+  "producer": "annotation_audit.py main entry point in a fresh temporary source tree",
+  "scope": "Developer production-path, schema and consistency regressions; not independent scientific validation."
+}

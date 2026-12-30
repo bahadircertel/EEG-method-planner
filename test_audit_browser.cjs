@@ -12,4 +12,4 @@ try{
  await p.setViewportSize({width:390,height:844});await p.evaluate(()=>EEG_METHOD_DOCS.show('catalogue','goal:erp'));if(await p.locator('#source-dialog').evaluate(e=>e.scrollWidth>e.clientWidth+1))throw Error('Dialog overflow');await p.locator('[data-rule-id="goal:erp"] [data-source-check="SA02"]').screenshot({path:path.join(W,'preview_source_check_mobile.png')});checks.push('Source-passage explanation fits a narrow catalogue dialog');
  await c.close();if(errors.length)throw Error(errors.join('\n'));
 }finally{await browser.close();}
-const result={version:'0.9.0',checks,errors,passed:true,scope:'Six developer-run browser workflows; no user/expert evaluation.'};fs.writeFileSync(path.join(W,'audit_browser_results.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));})();
+const result={version:'0.10.0',checks,errors,passed:true,scope:'Six developer-run browser workflows; no user/expert evaluation.'};fs.writeFileSync(path.join(W,'audit_browser_results.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result,null,2));})();

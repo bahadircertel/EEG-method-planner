@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "checks": [
     "public all 178 changes and thirteen-field reconciliation are inspectable",
     "public audit change opens its retained source context",

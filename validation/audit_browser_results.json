@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "checks": [
     "Critical passage locator and AI-assisted review status visible",
     "Open source check switches language without losing its location",

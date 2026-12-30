@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "created": "2026-12-23",
   "scope": {
     "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
@@ -1775,8 +1775,8 @@
       ],
       "url": "https://mne.tools/mne-connectivity/stable/generated/mne_connectivity.spectral_connectivity_epochs.html",
       "locator": {
-        "en": "MNE-Connectivity spectral_connectivity_epochs: data parameter and interpretation notes, version 0.9.0.",
-        "tr": "MNE-Connectivity spectral_connectivity_epochs: data parametresi ve yorum notları; sürüm 0.9.0."
+        "en": "MNE-Connectivity spectral_connectivity_epochs: data parameter and interpretation notes, version 0.10.0.",
+        "tr": "MNE-Connectivity spectral_connectivity_epochs: data parametresi ve yorum notları; sürüm 0.10.0."
       },
       "checked_clause": {
         "en": "This estimator accepts epoched time series or suitable complex spectral coefficients. Interpretation depends on assumptions and is not automatically causal.",

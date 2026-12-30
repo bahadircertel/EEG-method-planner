@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "qualification_types": [
+    "supported_named_mention",
+    "ambiguous_operation",
+    "retain-existing-qualified",
+    "different-data-layer",
+    "background-only",
+    "no-applied-outcome",
+    "external-dataset",
+    "not_applied",
+    "different-construct",
+    "not_reported",
+    "lexical-collision",
+    "term-not-operationalized",
+    "future-use",
+    "reference-only",
+    "not-operationalizable",
+    "task-specific-negation",
+    "different-scale-expansion"
+  ],
+  "invariants": [
+    "Every evidence and audit row has an explicit qualification_type.",
+    "supported_named_mention is equivalent to the named state.",
+    "Evidence and audit records agree on final state and qualification type."
+  ],
+  "unresolved_legacy_type": "retain-existing-qualified preserves an earlier qualified state without inferring non-use or non-reporting."
+}

@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "created": "2026-12-23",
     "scope": {
       "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
@@ -1776,8 +1776,8 @@
         ],
         "url": "https://mne.tools/mne-connectivity/stable/generated/mne_connectivity.spectral_connectivity_epochs.html",
         "locator": {
-          "en": "MNE-Connectivity spectral_connectivity_epochs: data parameter and interpretation notes, version 0.9.0.",
-          "tr": "MNE-Connectivity spectral_connectivity_epochs: data parametresi ve yorum notları; sürüm 0.9.0."
+          "en": "MNE-Connectivity spectral_connectivity_epochs: data parameter and interpretation notes, version 0.10.0.",
+          "tr": "MNE-Connectivity spectral_connectivity_epochs: data parametresi ve yorum notları; sürüm 0.10.0."
         },
         "checked_clause": {
           "en": "This estimator accepts epoched time series or suitable complex spectral coefficients. Interpretation depends on assumptions and is not automatically causal.",
@@ -1952,7 +1952,7 @@
     }
   ],
   "sensitivity": {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "purpose": "Bounded effect of four explicit provisional-code filters on coded-archive retrieval. No recoding, recall/precision estimate or inference of method non-use.",
     "selection": "Four illustrative queries, one per provisional domain. No claim that they represent all queries or were preregistered.",
     "queries": [
@@ -3076,7 +3076,7 @@
   },
   "guide": {
     "traces": {
-      "version": "0.9.0",
+      "version": "0.10.0",
       "scope": "Four purposively selected traces spanning feature/software/self-report labels and a formula ambiguity. Four report-label edits; no independent validation or error-rate estimate.",
       "traces": [
         {
@@ -3264,7 +3264,7 @@
       ]
     },
     "codes": {
-      "version": "0.9.0",
+      "version": "0.10.0",
       "entries": [
         {
           "domain": "theme",
@@ -3695,9 +3695,9 @@
         "method": "Direct value comparison; explicit presentation/activity maps and unordered theme sets; frozen source reconciliation distinguished from documented active updates."
       },
       "active_layer": {
-        "version": "0.3.2",
+        "version": "0.3.3",
         "base": "0.3.0",
-        "previous_active": "0.3.1",
+        "previous_active": "0.3.2",
         "report_label_edits": 178,
         "common_fields_changed": true,
         "common_field_updates": [
@@ -3712,13 +3712,15 @@
             "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde"
           }
         ],
-        "correction_file": "annotation_audit.json"
+        "correction_file": "annotation_audit.json",
+        "metadata_updates": 74,
+        "metadata_scope": "Uniform final state/type schema; scientific report labels and decision states unchanged from v0.3.2."
       }
     },
     "audit": {
       "summary": {
-        "version": "0.9.0",
-        "active_data_version": "0.3.2",
+        "version": "0.10.0",
+        "active_data_version": "0.3.3",
         "reports": 370,
         "historical_evidence_screened": 4219,
         "active_evidence": 4291,
@@ -3757,7 +3759,9 @@
           "output_role": 199,
           "self_report": 70
         },
-        "scope": "Corpus-wide rule screening of historical evidence plus AI-assisted adjudication of flagged notes and sensitive method families; no independent accuracy estimate or new participant data."
+        "scope": "Corpus-wide rule screening of historical evidence plus AI-assisted adjudication of flagged notes and sensitive method families; no independent accuracy estimate or new participant data.",
+        "metadata_updates": 74,
+        "schema_checked_evidence": 4291
       },
       "report_label_changes": [
         {
@@ -6333,7 +6337,461 @@
           "reason": "Five of 79 recruits did not complete all sessions; the reported included sample is 74.",
           "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde"
         }
-      ]
+      ],
+      "metadata_refinement": {
+        "schema_version": "1.0",
+        "parent_version": "0.3.2",
+        "current_version": "0.3.3",
+        "checked_evidence": 4291,
+        "updated_evidence": 74,
+        "changes": [
+          {
+            "evidence_id": "5eda26af0e6674",
+            "report_id": "ARCH09127",
+            "previous_type": "supported_named_mention",
+            "current_type": "different-scale-expansion"
+          },
+          {
+            "evidence_id": "bead951dcf4f70",
+            "report_id": "ARCH09127",
+            "previous_type": "supported_named_mention",
+            "current_type": "different-scale-expansion"
+          },
+          {
+            "evidence_id": "V09-b453882fd678e3",
+            "report_id": "ARCH01422",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-bac23826557258",
+            "report_id": "ARCH02765",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-d49ffb8ffb9520",
+            "report_id": "ARCH03290",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-ec2126b25fe57b",
+            "report_id": "ARCH09127",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-6dd963db125638",
+            "report_id": "ARCH11742",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-12707a1d0252d8",
+            "report_id": "R01859",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-35a54ac584e069",
+            "report_id": "R01859",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-062b12b4579981",
+            "report_id": "R01347",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-d198a99c7a1b24",
+            "report_id": "R01347",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-196aefcf58736c",
+            "report_id": "R01469",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-f64f44b6c33baf",
+            "report_id": "R01777",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-6f9fdf852b1fbe",
+            "report_id": "R01698",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-1b8f639679e9e2",
+            "report_id": "R01698",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-51f518fad4960c",
+            "report_id": "R01811",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-0508ba21100c00",
+            "report_id": "R01400",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-6945914a37aab5",
+            "report_id": "R01171",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-a00846717d8efa",
+            "report_id": "R01149",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-9e6526bb3452c5",
+            "report_id": "R01821",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-a7b4db40ffda92",
+            "report_id": "R01008",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-a648b6ae984128",
+            "report_id": "R02398",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-b0e4f90245c003",
+            "report_id": "R02398",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-b228f3363a1150",
+            "report_id": "R01148",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-2261c6747cf77a",
+            "report_id": "ARCH01148",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-bc505c8b868276",
+            "report_id": "ARCH01192",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-abc5d3fbeae0c8",
+            "report_id": "ARCH02036",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-fc76320ff16c44",
+            "report_id": "ARCH02206",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-fd1206c1f17244",
+            "report_id": "ARCH02211",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-05359a66c65b60",
+            "report_id": "ARCH02312",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-e4fb0c79a903aa",
+            "report_id": "ARCH03290",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-a1aad6d05a918d",
+            "report_id": "ARCH03586",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-8185e4f8832c15",
+            "report_id": "ARCH03786",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-4669e4e72e1364",
+            "report_id": "ARCH04919",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-f60879585a860b",
+            "report_id": "ARCH09177",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-fda7d22995256b",
+            "report_id": "ARCH09340",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-10f4f74189a20e",
+            "report_id": "ARCH09357",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-6878002ff60474",
+            "report_id": "ARCH09380",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-ed17f7a61df38a",
+            "report_id": "ARCH09408",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-e42c66f386738a",
+            "report_id": "ARCH09417",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-d34b6eb26f0313",
+            "report_id": "ARCH09421",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-cca4c7bff66a4e",
+            "report_id": "ARCH09446",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-b6ad1e8200ecc5",
+            "report_id": "ARCH10629",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-abfe924d70ffed",
+            "report_id": "ARCH11633",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-40da6fec896e33",
+            "report_id": "ARCH11737",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-ae78bc0ca9f556",
+            "report_id": "HAM002",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-095d450dab49ec",
+            "report_id": "N17",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-cbe6199ee9a9eb",
+            "report_id": "WEB-04",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-a3a5949ced809a",
+            "report_id": "R01624",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-6adb59f2024197",
+            "report_id": "R01141",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-e0b3830dedbff6",
+            "report_id": "R01329",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-c5713e15719f45",
+            "report_id": "R01188",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-1f226e81219147",
+            "report_id": "R01190",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-d0251f67c33aeb",
+            "report_id": "R01509",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-7aab6147c93354",
+            "report_id": "R01752",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-995acdd6055bb6",
+            "report_id": "R01147",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-aa595f4406b6b2",
+            "report_id": "R01541",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-07013a006330af",
+            "report_id": "R00234",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-f1565979e51d77",
+            "report_id": "R01522",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-3c9fb69afec56e",
+            "report_id": "R01758",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-d69be643e06f11",
+            "report_id": "R00213",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-c9ba61a17844ac",
+            "report_id": "R01048",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-18e42ecffb0465",
+            "report_id": "R01638",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-9d96f47ff8f8ff",
+            "report_id": "R01597",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-93244a9a16b702",
+            "report_id": "R00020",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-d45b217b01f404",
+            "report_id": "R01360",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-20e0c39654e306",
+            "report_id": "R01171",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-64f908630f9cb0",
+            "report_id": "R01045",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-756f311eadb185",
+            "report_id": "R01964",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-dcdbeb2cb58483",
+            "report_id": "R00218",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-916e1731c967c8",
+            "report_id": "R00223",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-4b502fc578b882",
+            "report_id": "R01556",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-213ee11b077164",
+            "report_id": "R02559",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          },
+          {
+            "evidence_id": "V09-80d2b3736f962c",
+            "report_id": "ARCH09127",
+            "previous_type": null,
+            "current_type": "supported_named_mention"
+          }
+        ],
+        "scope": "State/type metadata reconciliation only; report membership, methods and evidence states unchanged."
+      }
     }
   }
 }

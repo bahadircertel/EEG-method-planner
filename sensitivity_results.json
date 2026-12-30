@@ -1,5 +1,5 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "purpose": "Bounded effect of four explicit provisional-code filters on coded-archive retrieval. No recoding, recall/precision estimate or inference of method non-use.",
   "selection": "Four illustrative queries, one per provisional domain. No claim that they represent all queries or were preregistered.",
   "queries": [

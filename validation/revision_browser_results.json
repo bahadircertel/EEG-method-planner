@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "checks": [
-    "v0.9.0 and 46-rule catalogue embedded offline",
+    "v0.10.0 and 46-rule catalogue embedded offline",
     "neutral alphabetical device order explained in English",
     "explicitly chosen incompatible model separated from ordered groups",
     "ordering rule opens with explicit policy basis",

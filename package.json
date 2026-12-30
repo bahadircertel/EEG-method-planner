@@ -1,13 +1,13 @@
 {
   "name": "eeg-method-planner",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "private": true,
   "description": "Traceable architectural EEG research planning prototype",
   "scripts": {
     "build": "python annotation_audit.py && python rebuild.py",
     "test": "node test_engine.cjs && node test_revision.cjs && node run_scenarios.cjs && node test_strengthening.cjs && node test_v07.cjs",
     "test:browser": "node test_browser.cjs && node test_revision_browser.cjs && node test_audit_browser.cjs && node test_v07_browser.cjs && node audit_language.cjs && node test_v08_browser.cjs && node test_v09_browser.cjs",
-    "test:audit": "python test_annotation_audit.py"
+    "test:audit": "python test_annotation_audit.py && python test_metadata_pipeline.py"
   },
   "devDependencies": {
     "playwright": "1.62.1"

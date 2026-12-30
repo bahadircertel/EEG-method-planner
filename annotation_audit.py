@@ -29,18 +29,23 @@ def ratio_support(text):
  if pairs and re.search(r'valence|valans|arousal|indeks|indisi|vekil',t) and not chain:return True
  return False
 
-def classify_text(label,text):
- """Regression-testable local qualification, with preserved valid adjacent procedures."""
- esc=re.escape(label)
- if re.search(esc+r'\s*(?:kullanılma(?:mış|dı)|uygulanma(?:mış|dı)|yapılma(?:mış|dı)|hesaplana(?:maz|madı)|raporlanmıyor|bildirilme(?:miş|di))',text,re.I):return 'qualified'
- if re.search(r'(?:girişte|kaynakçada|gelecek çalışma)',text,re.I) and re.search(esc,text,re.I) and re.search(r'kodlanma|sayılma|kanıtlamıyor|öneril|öneri',text,re.I):return 'qualified'
- if label in ['SAM','NASA-TLX','PANAS','POMS','STAI','VAS']:
-  for m in re.finditer(esc,text,re.I):
-   tail=re.split(r'[;.]',text[m.end():],maxsplit=1)[0]
-   if re.search(r'kullanılmam|uygulanmam|bildirilmem|raporlanm|puanı yok',tail,re.I):return 'qualified'
- if label=='SAM' and re.search(r'(?:SAM[^.;]{0,110}(?:kullanılma|bildirilme|raporlanm|puanı yok|kodlanmad|anlamına gelmez|öneril)|(?:SAM|NASA-TLX)[^.;]{0,110}bildirilmem)',text,re.I):return 'qualified'
- if label=='R / RStudio' and re.search(r'R[–−-]R',text) and not re.search(r'RStudio|\bR\s*\d|R/lme|R/lavaan',text,re.I):return 'qualified'
- return 'named'
+def normalize_metadata(bundle, audit):
+ """One final schema pass, after all curated state changes and added witnesses."""
+ allowed=set(load(A/'data/evidence_schema.json')['qualification_types'])
+ records={e['evidence_id']:e for e in bundle['evidence']}
+ for row in audit:
+  e=records[row['evidence_id']];rule=row['rule'];state=e['state']
+  if state=='Notta adlandırılmış':kind='supported_named_mention'
+  elif rule=='band-list-is-not-ratio':kind='ambiguous_operation'
+  elif rule=='qualified-or-negative':kind='not_applied' if re.search(r'kullanılmam|kullanılmad|uygulanmam|uygulanmad|yapılmam|hesaplanamaz',row['note'],re.I) else 'not_reported'
+  else:kind=rule
+  assert kind in allowed,(e['evidence_id'],kind)
+  e['qualification_type']=kind
+  row.update(after=state,qualification_type=kind)
+  assert (kind=='supported_named_mention')==(state=='Notta adlandırılmış')
+ ref=load(A/'data/v032_metadata_reference.json')
+ changes=[{'evidence_id':e['evidence_id'],'report_id':e['id'],'previous_type':ref['qualification_types'].get(e['evidence_id']),'current_type':e['qualification_type']} for e in bundle['evidence'] if ref['qualification_types'].get(e['evidence_id'])!=e['qualification_type']]
+ return {'schema_version':'1.0','parent_version':'0.3.2','current_version':'0.3.3','checked_evidence':len(records),'updated_evidence':len(changes),'changes':changes,'scope':'State/type metadata reconciliation only; report membership, methods and evidence states unchanged.'}
 
 def run():
  previous=A/'data/active_v031.json'
@@ -70,7 +75,7 @@ def run():
    state='Olumsuz / belirsiz anım';rule='task-specific-negation';reason='No CNN comparison in the math phase; other notes independently support the model in another task.'
   if state!=old:
    e['previous_active_state']=old;e['state']=state;e['review_note']=reason;e['review_rule']=rule
-  e['audit_version']='0.3.2'
+  e['audit_version']='0.3.3'
   qtype='supported_named_mention' if state=='Notta adlandırılmış' else ('ambiguous_operation' if rule=='band-list-is-not-ratio' else rule)
   if rule=='qualified-or-negative':
    qtype='not_applied' if re.search(r'kullanılmam|kullanılmad|uygulanmam|uygulanmad|yapılmam|hesaplanamaz',n['text'],re.I) else 'not_reported'
@@ -81,7 +86,7 @@ def run():
   c=next(c for c in B['codebook'] if c['code']==code);m=re.search(matched,note['text'],re.I)
   if not m:return
   eid='V09-'+hashlib.sha256((rid+code+note['note_id']).encode()).hexdigest()[:14]
-  item={'evidence_id':eid,'id':rid,'domain':c['domain'],'label':c['label'],'code':code,'note_id':note['note_id'],'field':note['field'],'start':m.start(),'end':m.end(),'matched_text':m.group(),'context':note['text'],'state':'Notta adlandırılmış','basis':'V09 explicit source-note adjudication; primary-text scope recorded separately','identity_level':'source-note','label_basis':reason,'audit_version':'0.3.2','review_rule':'supported-alias-or-role','review_note':reason}
+  item={'evidence_id':eid,'id':rid,'domain':c['domain'],'label':c['label'],'code':code,'note_id':note['note_id'],'field':note['field'],'start':m.start(),'end':m.end(),'matched_text':m.group(),'context':note['text'],'state':'Notta adlandırılmış','basis':'V09 explicit source-note adjudication; primary-text scope recorded separately','identity_level':'source-note','label_basis':reason,'audit_version':'0.3.3','review_rule':'supported-alias-or-role','review_note':reason}
   B['evidence'].append(item);audit.append({'evidence_id':eid,'report_id':rid,'domain':c['domain'],'label':c['label'],'note_id':note['note_id'],'field':note['field'],'source_locator':note.get('locator',''),'note':note['text'],'before':'no witness','after':'Notta adlandırılmış','rule':'supported-alias-or-role','reason':reason,'context_reviewed':True})
  # Keep ambiguous PRS expansions distinct, and public-dataset labels separate from local questionnaires.
  B['codebook'].extend([
@@ -143,9 +148,11 @@ def run():
     changes.append({'report_id':r['id'],'domain':domain,'label':label,'action':'add-positive' if label in r['methods'][domain] else 'remove-positive','before':int(label in old['methods'][domain]),'after':int(label in r['methods'][domain]),'evidence_ids':[x['evidence_id'] for x in relevant],'reasons':list(dict.fromkeys(x['reason'] for x in relevant))})
  r=next(r for r in B['reports'] if r['id']=='R02398');assert r['n0']==79 and r['n1'] is None;r['n1']=74
  common=[{'report_id':'R02398','field':'n1','before':None,'after':74,'source':'https://doi.org/10.1038/s41598-022-24637-0','locator':'PDF p.7 Results / Descriptive findings','reason':'Five of 79 recruits did not complete all sessions; the reported included sample is 74.','pdf_sha256':'ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde'}]
- B['version']='0.3.2';B['date']='2026-12-29';B['provenance'].update(version='0.3.2',date='2026-12-29',previous_active_version='0.3.1',previous_active_sha256=sha(previous),annotation_audit_version='0.3.2',coding_scope='Common fields inherited from the author-checked V47 map; one explicitly sourced analyzed-sample correction. All historical evidence screened; flagged contexts and interpretation-sensitive code families reviewed at note level with versioned decisions. Detailed annotations remain provisional. This AI-assisted audit is not independent second coding or a primary-PDF re-review of all reports.')
+ B['version']='0.3.3';B['date']='2026-12-30';B['provenance'].update(version='0.3.3',date='2026-12-30',derivation_input_version='0.3.1',derivation_input_sha256=sha(previous),previous_active_version='0.3.2',previous_active_sha256=load(A/'data/v032_metadata_reference.json')['bundle_sha256'],annotation_audit_version='0.3.3',coding_scope='Common fields inherited from the author-checked V47 map; one explicitly sourced analyzed-sample correction. All historical evidence screened; flagged contexts and interpretation-sensitive code families reviewed at note level with versioned decisions. Detailed annotations remain provisional. This AI-assisted audit is not independent second coding or a primary-PDF re-review of all reports.')
  B['provenance']['annotation_adjudications_sha256']=sha(A/'data/annotation_adjudications.json')
- summary={'version':'0.9.0','active_data_version':'0.3.2','reports':len(B['reports']),'historical_evidence_screened':len(before['evidence']),'active_evidence':len(B['evidence']),'notes':len(B['source_notes']),'context_reviewed_witnesses':sum(x['context_reviewed'] for x in audit),'existing_context_reviewed':sum(x['context_reviewed'] and x['before']!='no witness' for x in audit),'added_witnesses':sum(x['before']=='no witness' for x in audit),'changed_existing_states':sum(x['before']!=x['after'] and x['before']!='no witness' for x in audit),'report_label_changes':len(changes),'report_label_changes_by_action':dict(Counter(c['action'] for c in changes)),'affected_reports':len(set(c['report_id'] for c in changes)),'common_field_updates':common,'coverage_before':{d:sum(bool(r['methods'][d]) for r in before['reports']) for d in ['software','feature','output_role','self_report']},'coverage_after':{d:sum(bool(r['methods'][d]) for r in B['reports']) for d in ['software','feature','output_role','self_report']},'scope':'Corpus-wide rule screening of historical evidence plus AI-assisted adjudication of flagged notes and sensitive method families; no independent accuracy estimate or new participant data.'}
- write(A/'data/active_bundle.json',B);write(A/'data/annotation_audit.json',{'summary':summary,'evidence_review':audit,'report_label_changes':changes,'common_field_updates':common})
+ summary={'version':'0.10.0','active_data_version':'0.3.3','reports':len(B['reports']),'historical_evidence_screened':len(before['evidence']),'active_evidence':len(B['evidence']),'notes':len(B['source_notes']),'context_reviewed_witnesses':sum(x['context_reviewed'] for x in audit),'existing_context_reviewed':sum(x['context_reviewed'] and x['before']!='no witness' for x in audit),'added_witnesses':sum(x['before']=='no witness' for x in audit),'changed_existing_states':sum(x['before']!=x['after'] and x['before']!='no witness' for x in audit),'report_label_changes':len(changes),'report_label_changes_by_action':dict(Counter(c['action'] for c in changes)),'affected_reports':len(set(c['report_id'] for c in changes)),'common_field_updates':common,'coverage_before':{d:sum(bool(r['methods'][d]) for r in before['reports']) for d in ['software','feature','output_role','self_report']},'coverage_after':{d:sum(bool(r['methods'][d]) for r in B['reports']) for d in ['software','feature','output_role','self_report']},'scope':'Corpus-wide rule screening of historical evidence plus AI-assisted adjudication of flagged notes and sensitive method families; no independent accuracy estimate or new participant data.'}
+ metadata=normalize_metadata(B,audit)
+ summary.update(metadata_updates=metadata['updated_evidence'],schema_checked_evidence=metadata['checked_evidence'])
+ write(A/'data/active_bundle.json',B);write(A/'data/annotation_audit.json',{'summary':summary,'evidence_review':audit,'report_label_changes':changes,'common_field_updates':common,'metadata_refinement':metadata})
  print(json.dumps(summary,ensure_ascii=False,indent=2))
 if __name__=='__main__':run()
