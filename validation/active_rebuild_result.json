@@ -1,7 +1,8 @@
 {
-  "active_bundle_reproduced": true,
-  "public_html_reproduced": true,
-  "active_sha256": "b268d6bc6435b582f837c6568b66deb9c4289443e9503f49684e74be57e97ecd",
-  "public_html_sha256": "4fea16008b67cf413171847f11ad7fe95b69b9d22aadf541b494f8cfd0117df9",
+  "fresh_historical_derivation": true,
+  "active_sha256": "63594199c542ee1f995d736c6e0bfa1bd42f5947b1f48c4f7116b04111158aec",
+  "active_matches": true,
+  "public_matches": true,
+  "anonymous_matches": true,
   "passed": true
 }

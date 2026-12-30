@@ -1,6 +1,6 @@
 {
   "catalogue": {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "created": "2026-12-23",
     "scope": {
       "en": "Catalogue of implemented rule families, target guidance and software policies. It is a developer specification, not independent expert validation.",
@@ -1952,7 +1952,7 @@
     }
   ],
   "sensitivity": {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "purpose": "Bounded effect of four explicit provisional-code filters on coded-archive retrieval. No recoding, recall/precision estimate or inference of method non-use.",
     "selection": "Four illustrative queries, one per provisional domain. No claim that they represent all queries or were preregistered.",
     "queries": [
@@ -2237,8 +2237,8 @@
         "baselineCount": 250,
         "filteredCount": 3,
         "retainedFraction": 0.012,
-        "withoutPositiveCodeCount": 125,
-        "otherPositiveOnlyCount": 122,
+        "withoutPositiveCodeCount": 99,
+        "otherPositiveOnlyCount": 148,
         "baselineReportIds": [
           "R01197",
           "ARCH09358",
@@ -2510,29 +2510,24 @@
           "ARCH07302",
           "EK1246",
           "ARCH06785",
-          "R01188",
           "EK1232",
           "R01675",
           "ARCH11622",
-          "ARCH09177",
-          "R01190",
           "R01800",
           "ARCH06135",
           "ARCH09500",
-          "R01171",
           "EK1249",
           "S11",
           "R01777",
           "ARCH11618",
           "R01687",
-          "R01509",
+          "N21",
           "ARCH09718",
           "R01677",
           "ARCH04980",
           "N22",
           "R01148",
           "ARCH09189",
-          "R01624",
           "ARCH05014",
           "ARCH10684",
           "ARCH10719",
@@ -2548,7 +2543,6 @@
           "R01771",
           "ARCH03564",
           "ARCH10709",
-          "R01541",
           "ARCH04212",
           "R01478",
           "ARCH03797",
@@ -2561,66 +2555,46 @@
           "R01966",
           "ARCH03781",
           "ARCH04144",
-          "ARCH03786",
           "R01139",
           "ARCH02477",
           "ARCH02384",
           "ARCH02230",
-          "R01360",
-          "ARCH02206",
-          "ARCH03290",
           "ARCH02643",
-          "ARCH02036",
-          "ARCH02211",
           "R01349",
+          "ARCH02343",
           "ARCH02830",
           "N23",
+          "HAM008",
           "ARCH09696",
-          "ARCH02312",
-          "R01752",
           "ARCH02647",
-          "R01048",
           "R01757",
           "ARCH09251",
-          "ARCH11633",
-          "ARCH09357",
           "R00301",
-          "ARCH09408",
-          "R00223",
+          "ARCH09234",
           "ARCH02019",
           "R01816",
           "WEB-05",
-          "ARCH09417",
           "ARCH11624",
           "WEB-02",
-          "R01638",
           "ARCH09365",
-          "ARCH01192",
-          "ARCH01148",
           "ARCH01645",
           "ARCH09287",
           "ARCH10613",
           "ARCH11619",
-          "HAM002",
           "ARCH00919",
           "ARCH01437",
-          "ARCH09446",
           "N20",
-          "ARCH09127",
           "ARCH09139",
           "R01818",
-          "ARCH09380",
           "R01042",
           "R01633",
+          "ARCH09135",
           "N05",
-          "R01045",
-          "ARCH09421",
+          "ARCH01448",
           "R01156",
           "ARCH09363",
+          "ARCH09423",
           "ARCH01198",
-          "R01400",
-          "WEB-04",
-          "R01147",
           "R01951"
         ],
         "otherPositiveOnlyIds": [
@@ -2633,23 +2607,27 @@
           "S03",
           "R01943",
           "ARCH06537",
+          "R01188",
           "ARCH06670",
           "ARCH06860",
           "ARCH09503",
           "ARCH06228",
+          "ARCH09177",
+          "R01190",
           "R01564",
           "S04",
           "R01959",
           "ARCH09466",
           "ARCH06168",
+          "R01171",
           "ARCH09126",
           "ARCH06306",
           "ARCH09350",
           "ARCH09398",
           "ARCH06266",
           "R01758",
+          "R01509",
           "ARCH05630",
-          "N21",
           "ARCH05520",
           "ARCH05565",
           "N13",
@@ -2660,6 +2638,7 @@
           "N04",
           "R02398",
           "R01195",
+          "R01624",
           "N24",
           "R02272",
           "S07",
@@ -2673,6 +2652,7 @@
           "ARCH05450",
           "ARCH04764",
           "R01512",
+          "R01541",
           "ARCH03984",
           "ARCH04779",
           "ARCH03945",
@@ -2682,67 +2662,87 @@
           "ARCH03618",
           "ARCH09439",
           "ARCH10721",
+          "ARCH03786",
+          "R01360",
+          "ARCH02206",
           "ARCH11737",
           "ARCH02961",
+          "ARCH03290",
           "ARCH02777",
           "ARCH09474",
           "ARCH03231",
           "ARCH02033",
-          "ARCH02343",
+          "ARCH02036",
+          "ARCH02211",
           "R01403",
-          "HAM008",
           "ARCH10650",
           "N03",
           "WEB-03",
           "ARCH02304",
           "ARCH02467",
           "R01464",
+          "ARCH02312",
           "ARCH09173",
+          "R01752",
           "R01406",
+          "R01048",
           "ARCH11629",
           "ARCH02307",
+          "ARCH11633",
+          "ARCH09357",
           "N10",
+          "ARCH09408",
           "R01522",
+          "R00223",
           "ARCH11641",
-          "ARCH09234",
           "ARCH02513",
           "N02",
           "ARCH02272",
           "R01469",
+          "ARCH09417",
           "ARCH00534",
           "EK1252",
           "ARCH00971",
           "ARCH01187",
           "R01743",
+          "R01638",
           "ARCH00531",
+          "ARCH01192",
           "HAM003",
+          "ARCH01148",
           "ARCH11716",
           "ARCH00406",
           "ARCH09391",
+          "HAM002",
           "N07",
           "N15",
           "N17",
+          "ARCH09446",
           "R01141",
           "N09",
+          "ARCH09127",
           "N11",
           "ARCH00828",
+          "ARCH09380",
           "ARCH01168",
           "ARCH00677",
           "ARCH09308",
-          "ARCH09135",
+          "R01045",
           "ARCH01422",
-          "ARCH01448",
+          "ARCH09421",
           "R01556",
           "R02591",
           "R01906",
-          "ARCH09423",
           "ARCH09152",
           "ARCH11616",
           "ARCH09595",
           "ARCH00327",
           "ARCH11742",
+          "R01400",
           "R01597",
+          "WEB-04",
           "R00234",
+          "R01147",
           "ARCH00133",
           "ARCH11615",
           "ARCH11730"
@@ -2763,10 +2763,10 @@
         "domain": "self_report",
         "positiveLabel": "SAM",
         "baselineCount": 148,
-        "filteredCount": 6,
-        "retainedFraction": 0.04054054054054054,
-        "withoutPositiveCodeCount": 102,
-        "otherPositiveOnlyCount": 40,
+        "filteredCount": 3,
+        "retainedFraction": 0.02027027027027027,
+        "withoutPositiveCodeCount": 104,
+        "otherPositiveOnlyCount": 41,
         "baselineReportIds": [
           "ARCH11755",
           "R01197",
@@ -2920,10 +2920,7 @@
         "filteredReportIds": [
           "ARCH09126",
           "ARCH09398",
-          "R02398",
-          "R02272",
-          "R01859",
-          "ARCH01422"
+          "R02398"
         ],
         "withoutPositiveCodeIds": [
           "ARCH11755",
@@ -2959,6 +2956,7 @@
           "N22",
           "R01148",
           "ARCH09189",
+          "R02272",
           "ARCH04620",
           "N14",
           "ARCH11649",
@@ -3018,6 +3016,7 @@
           "R01818",
           "ARCH00828",
           "ARCH00677",
+          "ARCH01422",
           "R01156",
           "ARCH09363",
           "R02591",
@@ -3043,6 +3042,7 @@
           "R01541",
           "R00218",
           "ARCH03586",
+          "R01859",
           "ARCH03786",
           "ARCH02206",
           "ARCH11737",
@@ -3076,7 +3076,7 @@
   },
   "guide": {
     "traces": {
-      "version": "0.8.0",
+      "version": "0.9.0",
       "scope": "Four purposively selected traces spanning feature/software/self-report labels and a formula ambiguity. Four report-label edits; no independent validation or error-rate estimate.",
       "traces": [
         {
@@ -3264,7 +3264,7 @@
       ]
     },
     "codes": {
-      "version": "0.8.0",
+      "version": "0.9.0",
       "entries": [
         {
           "domain": "theme",
@@ -3645,7 +3645,7 @@
       }
     },
     "snapshots": {
-      "version": "0.8.0",
+      "version": "0.9.0",
       "scope": {
         "en": "Byte-level snapshots are distinct. The tested common fields match; no claim is made that every part of the two source files is identical.",
         "tr": "Dosya anlık kopyaları farklıdır. Kontrol edilen ortak alanlar eşleşir; iki kaynak dosyanın bütün bölümlerinin aynı olduğu iddia edilmez."
@@ -3673,8 +3673,8 @@
       "comparison": {
         "reports": 370,
         "labels_compared": 370,
-        "fields_per_report": 10,
-        "cells_compared": 3700,
+        "fields_per_report": 13,
+        "cells_compared": 4810,
         "differences": 0,
         "fields": [
           "family",
@@ -3686,18 +3686,2654 @@
           "output",
           "model_summary",
           "model_target",
-          "sam_example"
+          "sam_example",
+          "p",
+          "a",
+          "topics"
         ],
-        "checked_date": "2026-12-27",
-        "method": "Direct value comparison after mapping null/empty source cells; no primary-text recoding implied."
+        "checked_date": "2026-12-29",
+        "method": "Direct value comparison; explicit presentation/activity maps and unordered theme sets; frozen source reconciliation distinguished from documented active updates."
       },
       "active_layer": {
-        "version": "0.3.1",
+        "version": "0.3.2",
         "base": "0.3.0",
-        "report_label_edits": 4,
-        "common_fields_changed": false,
-        "correction_file": "coding_corrections.json"
+        "previous_active": "0.3.1",
+        "report_label_edits": 178,
+        "common_fields_changed": true,
+        "common_field_updates": [
+          {
+            "report_id": "R02398",
+            "field": "n1",
+            "before": null,
+            "after": 74,
+            "source": "https://doi.org/10.1038/s41598-022-24637-0",
+            "locator": "PDF p.7 Results / Descriptive findings",
+            "reason": "Five of 79 recruits did not complete all sessions; the reported included sample is 74.",
+            "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde"
+          }
+        ],
+        "correction_file": "annotation_audit.json"
       }
+    },
+    "audit": {
+      "summary": {
+        "version": "0.9.0",
+        "active_data_version": "0.3.2",
+        "reports": 370,
+        "historical_evidence_screened": 4219,
+        "active_evidence": 4291,
+        "notes": 3519,
+        "context_reviewed_witnesses": 742,
+        "existing_context_reviewed": 670,
+        "added_witnesses": 72,
+        "changed_existing_states": 135,
+        "report_label_changes": 178,
+        "report_label_changes_by_action": {
+          "add-positive": 66,
+          "remove-positive": 112
+        },
+        "affected_reports": 127,
+        "common_field_updates": [
+          {
+            "report_id": "R02398",
+            "field": "n1",
+            "before": null,
+            "after": 74,
+            "source": "https://doi.org/10.1038/s41598-022-24637-0",
+            "locator": "PDF p.7 Results / Descriptive findings",
+            "reason": "Five of 79 recruits did not complete all sessions; the reported included sample is 74.",
+            "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde"
+          }
+        ],
+        "coverage_before": {
+          "software": 253,
+          "feature": 294,
+          "output_role": 169,
+          "self_report": 85
+        },
+        "coverage_after": {
+          "software": 254,
+          "feature": 295,
+          "output_role": 199,
+          "self_report": 70
+        },
+        "scope": "Corpus-wide rule screening of historical evidence plus AI-assisted adjudication of flagged notes and sensitive method families; no independent accuracy estimate or new participant data."
+      },
+      "report_label_changes": [
+        {
+          "report_id": "R01698",
+          "domain": "preprocessing",
+          "label": "Normalizasyon / ölçekleme",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "e8411a4e17704f",
+            "V09-6f9fdf852b1fbe"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "The normalization operation is stated; its missing equation is a reproducibility limit, not non-use."
+          ]
+        },
+        {
+          "report_id": "R01698",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a2530915136b62"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "ARCH07744",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "0666edc6fa3594"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH07847",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "4d7b267e4eb654"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01948",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "26521aca46607e"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "R01702",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "eaafffe3a0cd4d"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "R01702",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "0d7ac27ab4bf52"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R00060",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "08f5181380e54e"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R00060",
+          "domain": "self_report",
+          "label": "NASA-TLX",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "2c771ba3f9c0b3"
+          ],
+          "reasons": [
+            "Coordinated negation covers both scales; behavioral tasks are separate."
+          ]
+        },
+        {
+          "report_id": "R00060",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "6fa402d5ba7047"
+          ],
+          "reasons": [
+            "Coordinated negation covers both scales; behavioral tasks are separate."
+          ]
+        },
+        {
+          "report_id": "R00060",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "df7f8f0604556b"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R00205",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "f0f20960235a5d",
+            "43996788b784a9"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R00205",
+          "domain": "feature",
+          "label": "ERP / VEP",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "5d6ed81d688ccb"
+          ],
+          "reasons": [
+            "N2 is a sleep stage here, not the N2 event-related component."
+          ]
+        },
+        {
+          "report_id": "ARCH07302",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "0da49b930a33e6"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01071",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "66abd0eb19f08f"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01943",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "99be8c7f6c6f9c"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01943",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "84e8952eddc8f8"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01188",
+          "domain": "preprocessing",
+          "label": "Filtreleme",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "4fed5f4c20ebb4"
+          ],
+          "reasons": [
+            "The note states the applied filtering details/pipeline are not reported; the name alone is not an applied procedure."
+          ]
+        },
+        {
+          "report_id": "R01188",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "d39073dd1bf25b",
+            "V09-c5713e15719f45"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09503",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "9530221fa76a08",
+            "0b590edd264d89"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09177",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "aa752c7e95d113"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09177",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-f60879585a860b"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01190",
+          "domain": "software",
+          "label": "R / RStudio",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "58e7378dd29dea"
+          ],
+          "reasons": [
+            "R–R denotes cardiac intervals, not the R statistical environment."
+          ]
+        },
+        {
+          "report_id": "R01190",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "f297c7c570cbd3",
+            "V09-1f226e81219147"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01800",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "dbae9c20b94ea2"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01564",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "0cfcba0f1ea485"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01564",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "fb51e3db81c421"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "ARCH06276",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "9d19bac37a2bcb"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH06168",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "1946767c75b93a"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R00213",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-d69be643e06f11"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01171",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-6945914a37aab5"
+          ],
+          "reasons": [
+            "Explicit actual nine-step SAM; a numeric suffix is not a negation or a different scale."
+          ]
+        },
+        {
+          "report_id": "R01171",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-20e0c39654e306"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "EK1227",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "7df37ae9debf3d"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09340",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-fda7d22995256b"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH05810",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "23f192fade4e9c"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R02559",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "2b98a3d590d8dd",
+            "V09-213ee11b077164"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH06306",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "c9e1d653fef090"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01777",
+          "domain": "feature",
+          "label": "Spektral / bant özelliği",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-f64f44b6c33baf"
+          ],
+          "reasons": [
+            "Spectral band features are explicit despite a glued numeric suffix or Greek band label; a band list is not a ratio."
+          ]
+        },
+        {
+          "report_id": "ARCH11618",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "c6c505e4a79efa"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R00209",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "db47dae02c7be4"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01758",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b1e3a7503e0cea",
+            "f04637dd439ed7",
+            "36c494fec71731"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01758",
+          "domain": "feature",
+          "label": "Üretici indisi / metrik",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "982ca1e1b3d81b"
+          ],
+          "reasons": [
+            "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+          ]
+        },
+        {
+          "report_id": "R01758",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "bb03c2f5094b6c",
+            "V09-3c9fb69afec56e"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01758",
+          "domain": "output_role",
+          "label": "Üretici indisi / hazır metrik",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "7c3ca40843021b"
+          ],
+          "reasons": [
+            "Ready-made spectral band values do not establish a proprietary psychological index."
+          ]
+        },
+        {
+          "report_id": "R01509",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "1977631c094a54",
+            "V09-d0251f67c33aeb"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09369",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "6461c0ed6ba6d4"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "N21",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ee3bad03de208f"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01942",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "24d8970a479429"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01811",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "dac6e6df14ac84",
+            "V09-51f518fad4960c"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A documented custom self-report/presence/annoyance rating is retained; negated SAM is not the supporting witness."
+          ]
+        },
+        {
+          "report_id": "ARCH09488",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a1413da7304402"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01148",
+          "domain": "software",
+          "label": "BrainVision Analyzer",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-b228f3363a1150"
+          ],
+          "reasons": [
+            "An explicitly named Brain Analyzer 2 alias is a processing environment, not an absent package."
+          ]
+        },
+        {
+          "report_id": "R02398",
+          "domain": "software",
+          "label": "BrainVision Analyzer",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-a648b6ae984128",
+            "V09-b0e4f90245c003"
+          ],
+          "reasons": [
+            "An explicitly named Brain Analyzer 2 alias is a processing environment, not an absent package."
+          ]
+        },
+        {
+          "report_id": "R01195",
+          "domain": "preprocessing",
+          "label": "Filtreleme",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "105f80d500bf42"
+          ],
+          "reasons": [
+            "The note states the applied filtering details/pipeline are not reported; the name alone is not an applied procedure."
+          ]
+        },
+        {
+          "report_id": "R01195",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "20eef39a461bfd"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "ARCH09189",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "7dd0b777f890d1"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01624",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-a3a5949ced809a"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R02272",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a6f317d0429e05"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "R02272",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "db6f0fc72c8f17"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01120",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "922304ee57e2d1"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09429",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b551581379c418",
+            "28a990e0cd697e"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01044",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "bde6e5587b7c20",
+            "f9aab262967d40"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH04919",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-4669e4e72e1364"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH10629",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-b6ad1e8200ecc5"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01393",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "faecd8a1cf7ed8"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH04764",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "2754c30d7558e5"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01512",
+          "domain": "feature",
+          "label": "ERP / VEP",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ff2edb48c6f90a",
+            "2796038a81f338"
+          ],
+          "reasons": [
+            "LPP/LPT models motivate a theoretical controller; an event-locked LPP measurement is not demonstrated."
+          ]
+        },
+        {
+          "report_id": "R01821",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a93470318b56ef"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01771",
+          "domain": "feature",
+          "label": "ERP / VEP",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "42a309947b8f11",
+            "63abedf270b7d0"
+          ],
+          "reasons": [
+            "The note distinguishes loose ERP terminology from the reported PSD/topographic output."
+          ]
+        },
+        {
+          "report_id": "R01541",
+          "domain": "preprocessing",
+          "label": "Filtreleme",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "0939a7099a2a37"
+          ],
+          "reasons": [
+            "The note states the applied filtering details/pipeline are not reported; the name alone is not an applied procedure."
+          ]
+        },
+        {
+          "report_id": "R01541",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "cb7e32a68a1bf7"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "R01541",
+          "domain": "feature",
+          "label": "Üretici indisi / metrik",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a9c79fb8c5024c"
+          ],
+          "reasons": [
+            "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+          ]
+        },
+        {
+          "report_id": "R01541",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "d1844614a003bd",
+            "V09-aa595f4406b6b2"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R00218",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "0f3fc1050f1b60",
+            "V09-dcdbeb2cb58483"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH03586",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-a1aad6d05a918d"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01859",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "7c99f128427ed6"
+          ],
+          "reasons": [
+            "A circumplex/custom semantic-differential questionnaire is explicitly not SAM."
+          ]
+        },
+        {
+          "report_id": "R01859",
+          "domain": "self_report",
+          "label": "SD / anlamsal farklılaştırma",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-12707a1d0252d8"
+          ],
+          "reasons": [
+            "Custom five-step semantic differential is retained as SD, not converted to SAM."
+          ]
+        },
+        {
+          "report_id": "R01609",
+          "domain": "feature",
+          "label": "Frontal alfa asimetrisi",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a1beea9e5a92ae"
+          ],
+          "reasons": [
+            "The single-channel note explicitly states that FAA cannot be calculated."
+          ]
+        },
+        {
+          "report_id": "R01347",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ffcce97ee7086a",
+            "e42e1d31da4380",
+            "78e6c7e4de8e0f",
+            "6404d5f2a718b3"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01347",
+          "domain": "feature",
+          "label": "Bağlantısallık / eşzamanlılık",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-d198a99c7a1b24"
+          ],
+          "reasons": [
+            "Lagged phase synchronization is a functional association; the causal/anatomical caveat does not negate its calculation."
+          ]
+        },
+        {
+          "report_id": "R01347",
+          "domain": "feature",
+          "label": "Spektral / bant özelliği",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-062b12b4579981"
+          ],
+          "reasons": [
+            "Spectral band features are explicit despite a glued numeric suffix or Greek band label; a band list is not a ratio."
+          ]
+        },
+        {
+          "report_id": "ARCH03988",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "470a006eabf5ec"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH03786",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-8185e4f8832c15"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01360",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "c87d52b57e9645",
+            "V09-d45b217b01f404"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH02400",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "30de9991d08c51"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "ARCH02206",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "e70d0751d6c428"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH02206",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-fc76320ff16c44"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH11737",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-40da6fec896e33"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH03290",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "131e02bd479c80"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH03290",
+          "domain": "feature",
+          "label": "Spektral / bant özelliği",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-d49ffb8ffb9520"
+          ],
+          "reasons": [
+            "Spectral band features are explicit despite a glued numeric suffix or Greek band label; a band list is not a ratio."
+          ]
+        },
+        {
+          "report_id": "ARCH03290",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-e4fb0c79a903aa"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH02036",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-abc5d3fbeae0c8"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH02211",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-fd1206c1f17244"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH02343",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "4c14ebdcda452c"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R00953",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "f25cfaf820c46d"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01403",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "79078072953383"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "HAM008",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "daf8d9261d2f5e"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01464",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "7d5f45ac76273c"
+          ],
+          "reasons": [
+            "SAM is proposed for future work, not applied."
+          ]
+        },
+        {
+          "report_id": "ARCH02312",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-05359a66c65b60"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01752",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a82cc5f6b1e14d"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "R01752",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "df8da7a87d6963",
+            "V09-7aab6147c93354"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01396",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b3e1fe13d48bbe"
+          ],
+          "reasons": [
+            "The source note explicitly says the named SAM assessment/results were not applied or reported."
+          ]
+        },
+        {
+          "report_id": "R01396",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a5733572dd715f"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01048",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "0ac5352c41e176",
+            "V09-c9ba61a17844ac"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH11633",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-abfe924d70ffed"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09357",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-10f4f74189a20e"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH02765",
+          "domain": "output_role",
+          "label": "Dış veri kümesinden özbildirim etiketi",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-bac23826557258"
+          ],
+          "reasons": [
+            "External DEAP labels are not local self-report."
+          ]
+        },
+        {
+          "report_id": "ARCH02765",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "87e84a4ab87917"
+          ],
+          "reasons": [
+            "DEAP training labels do not establish self-report administered to local participants."
+          ]
+        },
+        {
+          "report_id": "ARCH09408",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-ed17f7a61df38a"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01149",
+          "domain": "feature",
+          "label": "Bağlantısallık / eşzamanlılık",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "d5fa1ca1db834d",
+            "V09-a00846717d8efa"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "Scalp-channel Pearson association is retained within the broad connectivity family; it is not equated to coherence or source connectivity."
+          ]
+        },
+        {
+          "report_id": "R01522",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "38b427865f60de",
+            "V09-f1565979e51d77"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01540",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "e17d9daa069cf4",
+            "f1b4cb47b86224"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R00223",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "23a31a5aefebbd",
+            "V09-916e1731c967c8"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09234",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b58a18112df242"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01469",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "22418ec30f17bb",
+            "V09-196aefcf58736c"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A documented custom self-report/presence/annoyance rating is retained; negated SAM is not the supporting witness."
+          ]
+        },
+        {
+          "report_id": "ARCH09417",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b7791dd5191073",
+            "70f41a80fc4e37"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09417",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-e42c66f386738a"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "EK1252",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a0f2882dd8422a"
+          ],
+          "reasons": [
+            "A circumplex/custom semantic-differential questionnaire is explicitly not SAM."
+          ]
+        },
+        {
+          "report_id": "ARCH11721",
+          "domain": "feature",
+          "label": "Üretici indisi / metrik",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a9058eacaa6e6c"
+          ],
+          "reasons": [
+            "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+          ]
+        },
+        {
+          "report_id": "ARCH11721",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "785fa0de075ab9"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "ARCH01252",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b4e2ddcf598485"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH01786",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "8795814f249ccf"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01743",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "f69975a67da2ad"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01638",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "a0fa0700b6619a",
+            "V09-18e42ecffb0465"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH01192",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-bc505c8b868276"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH01135",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "6c71294bc1a6ef",
+            "acbf7e6b293218"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01329",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "49ca891ce22c61",
+            "V09-e0b3830dedbff6"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "HAM003",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "969b54ff57c457"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH01148",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-2261c6747cf77a"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01964",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-756f311eadb185"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH00616",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ed1d356631faef"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH11619",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "eaa8668067efad"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "HAM002",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-ae78bc0ca9f556"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "N17",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-095d450dab49ec"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09446",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ecd547c6cb383e"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09446",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-cca4c7bff66a4e"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "N20",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "1311c658f0ee07"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01141",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "a2f8b656e15488",
+            "V09-6adb59f2024197"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09127",
+          "domain": "self_report",
+          "label": "PRS / PRS-11",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "5eda26af0e6674",
+            "bead951dcf4f70"
+          ],
+          "reasons": [
+            "The source explicitly calls PRS Perceived Recovery Scale; its expansion is retained separately."
+          ]
+        },
+        {
+          "report_id": "ARCH09127",
+          "domain": "self_report",
+          "label": "PRS — kaynakta farklı açılım",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-ec2126b25fe57b"
+          ],
+          "reasons": [
+            "Source-specific Perceived Recovery Scale expansion retained separately."
+          ]
+        },
+        {
+          "report_id": "ARCH09127",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-80d2b3736f962c"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH09380",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "714e4a44b4e8ac"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09380",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-6878002ff60474"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH00587",
+          "domain": "feature",
+          "label": "Üretici indisi / metrik",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a45fcf566ee016"
+          ],
+          "reasons": [
+            "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+          ]
+        },
+        {
+          "report_id": "ARCH00587",
+          "domain": "output_role",
+          "label": "Üretici indisi / hazır metrik",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "3dc3410d1c9737"
+          ],
+          "reasons": [
+            "Ready-made spectral band values do not establish a proprietary psychological index."
+          ]
+        },
+        {
+          "report_id": "ARCH01168",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "c7cbed0c8a5a3b"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH01613",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "eac8a4b26302ac"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09135",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "8a9a2044fbc5c2"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "R01045",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "3219c32f337695",
+            "V09-64f908630f9cb0"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R00020",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "406b13e88f2c0b",
+            "V09-93244a9a16b702"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH01422",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "fdf436d9b41543"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH01422",
+          "domain": "self_report",
+          "label": "PANAS",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "85a01cd3a1b974"
+          ],
+          "reasons": [
+            "The note explicitly excludes background scales from tools applied in this study."
+          ]
+        },
+        {
+          "report_id": "ARCH01422",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "e1d915daaadb2a"
+          ],
+          "reasons": [
+            "The note explicitly excludes background scales from tools applied in this study."
+          ]
+        },
+        {
+          "report_id": "ARCH01448",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "9d20b31f49d05c"
+          ],
+          "reasons": [
+            "Introductory VAS/SAM examples are explicitly not this experiment’s measures."
+          ]
+        },
+        {
+          "report_id": "ARCH01448",
+          "domain": "self_report",
+          "label": "VAS",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "511005bb49d068"
+          ],
+          "reasons": [
+            "Introductory VAS/SAM examples are explicitly not this experiment’s measures."
+          ]
+        },
+        {
+          "report_id": "ARCH01448",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "a661cf6c2fef55"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "ARCH09421",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "e1b357d62ba1c6"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH09421",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-d34b6eb26f0313"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01556",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "f84735ca818c5e",
+            "V09-4b502fc578b882"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R02591",
+          "domain": "software",
+          "label": "EEGLAB",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "544b514e8b4ba1"
+          ],
+          "reasons": [
+            "The note explicitly states these EEG-processing environments are not reported; R is separately documented."
+          ]
+        },
+        {
+          "report_id": "R02591",
+          "domain": "software",
+          "label": "MATLAB",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "aed475cc74d1bb"
+          ],
+          "reasons": [
+            "The note explicitly states these EEG-processing environments are not reported; R is separately documented."
+          ]
+        },
+        {
+          "report_id": "R02591",
+          "domain": "software",
+          "label": "Python",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "2222aa7fc52f16"
+          ],
+          "reasons": [
+            "The note explicitly states these EEG-processing environments are not reported; R is separately documented."
+          ]
+        },
+        {
+          "report_id": "R01906",
+          "domain": "self_report",
+          "label": "POMS",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "3c00b724685827"
+          ],
+          "reasons": [
+            "Coordinated negation covers both scales and independent affect labels."
+          ]
+        },
+        {
+          "report_id": "R01906",
+          "domain": "self_report",
+          "label": "SAM",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "0439628e29a8a5"
+          ],
+          "reasons": [
+            "Coordinated negation covers both scales and independent affect labels."
+          ]
+        },
+        {
+          "report_id": "R01906",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "d0a677e0f1388d"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "ARCH09423",
+          "domain": "preprocessing",
+          "label": "ICA",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "b786272c6dfb8e"
+          ],
+          "reasons": [
+            "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+          ]
+        },
+        {
+          "report_id": "ARCH09423",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ce16fa4f531f3d"
+          ],
+          "reasons": [
+            "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+          ]
+        },
+        {
+          "report_id": "ARCH11742",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "21faf54c03a883"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "ARCH11742",
+          "domain": "feature",
+          "label": "Spektral / bant özelliği",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-6dd963db125638"
+          ],
+          "reasons": [
+            "Spectral band features are explicit despite a glued numeric suffix or Greek band label; a band list is not a ratio."
+          ]
+        },
+        {
+          "report_id": "R01400",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "e7bab4d4f88434"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01400",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "49b8667b042f8e",
+            "V09-0508ba21100c00"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A documented custom self-report/presence/annoyance rating is retained; negated SAM is not the supporting witness."
+          ]
+        },
+        {
+          "report_id": "R01597",
+          "domain": "software",
+          "label": "Cartool",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "3f9bbd424042c0"
+          ],
+          "reasons": [
+            "Software occurs in references; the note explicitly withholds an applied-use claim."
+          ]
+        },
+        {
+          "report_id": "R01597",
+          "domain": "software",
+          "label": "EEGLAB",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "ee8d33c60cb550"
+          ],
+          "reasons": [
+            "Software occurs in references; the note explicitly withholds an applied-use claim."
+          ]
+        },
+        {
+          "report_id": "R01597",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "4b15d21308a0a4",
+            "V09-9d96f47ff8f8ff"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "WEB-04",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "V09-cbe6199ee9a9eb"
+          ],
+          "reasons": [
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R00234",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "b072910950af7e",
+            "V09-07013a006330af"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "R01147",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "cf09f57e190290",
+            "0ee2a4a9aa2f18"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        },
+        {
+          "report_id": "R01147",
+          "domain": "output_role",
+          "label": "Özbildirim / öznel ölçek",
+          "action": "add-positive",
+          "before": 0,
+          "after": 1,
+          "evidence_ids": [
+            "38afcb17ab79fd",
+            "V09-995acdd6055bb6"
+          ],
+          "reasons": [
+            "Archived qualification retained.",
+            "A supported, applied local self-report scale provides the data-origin role; missing EEG validity is a separate issue."
+          ]
+        },
+        {
+          "report_id": "ARCH00133",
+          "domain": "feature",
+          "label": "Bant oranı / farkı",
+          "action": "remove-positive",
+          "before": 1,
+          "after": 0,
+          "evidence_ids": [
+            "cd1cf78c914131"
+          ],
+          "reasons": [
+            "The note lists bands, frequencies or statistical coefficients without an explicit power ratio, relative-power normalization or defined power contrast. No positive ratio/contrast is inferred."
+          ]
+        }
+      ],
+      "common_field_updates": [
+        {
+          "report_id": "R02398",
+          "field": "n1",
+          "before": null,
+          "after": 74,
+          "source": "https://doi.org/10.1038/s41598-022-24637-0",
+          "locator": "PDF p.7 Results / Descriptive findings",
+          "reason": "Five of 79 recruits did not complete all sessions; the reported included sample is 74.",
+          "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde"
+        }
+      ]
     }
   }
 }

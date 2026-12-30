@@ -1,7 +1,7 @@
 (function(scope){
   'use strict';
   const C=typeof module!=='undefined'&&module.exports?require('./core.js'):scope.EEGPlannerEngine;
-  const VERSION='0.8.0';
+  const VERSION='0.9.0';
   const DISTRIBUTION=scope.EEGPlannerDistribution||{edition:'public',publicEntryPoint:'https://bahadircertel.github.io/EEG-method-planner/'};
   const METHOD_FIELDS={software:'Yazılım / araç anımı',feature:'EEG özellik ailesi',output_role:'Çıktı rolü',self_report:'Öznel ölçüm anımı'};
   const DEFAULTS={...C.DEFAULTS,software:'',feature:'',outputRole:'',selfReport:'',algorithm:'',profile:''};

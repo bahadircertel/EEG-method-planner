@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "scope": {
     "en": "Byte-level snapshots are distinct. The tested common fields match; no claim is made that every part of the two source files is identical.",
     "tr": "Dosya anlık kopyaları farklıdır. Kontrol edilen ortak alanlar eşleşir; iki kaynak dosyanın bütün bölümlerinin aynı olduğu iddia edilmez."
@@ -27,8 +27,8 @@
   "comparison": {
     "reports": 370,
     "labels_compared": 370,
-    "fields_per_report": 10,
-    "cells_compared": 3700,
+    "fields_per_report": 13,
+    "cells_compared": 4810,
     "differences": 0,
     "fields": [
       "family",
@@ -40,16 +40,32 @@
       "output",
       "model_summary",
       "model_target",
-      "sam_example"
+      "sam_example",
+      "p",
+      "a",
+      "topics"
     ],
-    "checked_date": "2026-12-27",
-    "method": "Direct value comparison after mapping null/empty source cells; no primary-text recoding implied."
+    "checked_date": "2026-12-29",
+    "method": "Direct value comparison; explicit presentation/activity maps and unordered theme sets; frozen source reconciliation distinguished from documented active updates."
   },
   "active_layer": {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "base": "0.3.0",
-    "report_label_edits": 4,
-    "common_fields_changed": false,
-    "correction_file": "coding_corrections.json"
+    "previous_active": "0.3.1",
+    "report_label_edits": 178,
+    "common_fields_changed": true,
+    "common_field_updates": [
+      {
+        "report_id": "R02398",
+        "field": "n1",
+        "before": null,
+        "after": 74,
+        "source": "https://doi.org/10.1038/s41598-022-24637-0",
+        "locator": "PDF p.7 Results / Descriptive findings",
+        "reason": "Five of 79 recruits did not complete all sessions; the reported included sample is 74.",
+        "pdf_sha256": "ab0b6a32be78ff922e540918e393472da3c00d06b8a9c8da67b45cc157ed5fde"
+      }
+    ],
+    "correction_file": "annotation_audit.json"
   }
 }

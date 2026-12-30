@@ -62,7 +62,7 @@ function download(kind){
  const rows=E.filterReports(B,answers).map(r=>({...r,family:I.language==='en'?I.en(r.family):r.family}));
  let text=kind==='plan'?JSON.stringify(plan,null,2):E.csv(rows);
  if(kind==='csv'&&I.language==='en')text=text.replace(/^[^\r\n]+/,'\uFEFF'+['ID','Author/year','Title','Device family','Device/system','Presentation code','Activity code','Initial n','Analyzed n','Channels','DOI/URL'].map(x=>'"'+x+'"').join(';'));
- const blob=new Blob([text],{type:kind==='plan'?'application/json;charset=utf-8':'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=kind==='plan'?'EEG_method_plan_v080.json':'EEG_matched_reports.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
+ const blob=new Blob([text],{type:kind==='plan'?'application/json;charset=utf-8':'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=kind==='plan'?'EEG_method_plan_v090.json':'EEG_matched_reports.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1500);
 }
 
 document.addEventListener('change',ev=>{const k=ev.target.dataset.field;if(!k)return;answers[k]=ev.target.value;render();});

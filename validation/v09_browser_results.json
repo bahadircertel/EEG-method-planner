@@ -1,0 +1,21 @@
+{
+  "version": "0.9.0",
+  "checks": [
+    "public all 178 changes and thirteen-field reconciliation are inspectable",
+    "public audit change opens its retained source context",
+    "public corrected positive SAM sensitivity returns three",
+    "public sample correction, genuine aliases and nine-point SAM retained; lexical/background positives excluded",
+    "public current query exports corrected report membership",
+    "public Turkish audit guide remains usable at phone width",
+    "anonymous all 178 changes and thirteen-field reconciliation are inspectable",
+    "anonymous audit change opens its retained source context",
+    "anonymous corrected positive SAM sensitivity returns three",
+    "anonymous sample correction, genuine aliases and nine-point SAM retained; lexical/background positives excluded",
+    "anonymous current query exports corrected report membership",
+    "anonymous Turkish audit guide remains usable at phone width"
+  ],
+  "edition_semantics_equal": true,
+  "errors": [],
+  "passed": true,
+  "scope": "Developer browser regressions for the audited data layer; not independent annotation or user validation."
+}

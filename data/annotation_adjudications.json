@@ -1,0 +1,519 @@
+{
+  "version": "0.3.2",
+  "previous_active_sha256": "b268d6bc6435b582f837c6568b66deb9c4289443e9503f49684e74be57e97ecd",
+  "review_scope": "AI-assisted note-level adjudications after corpus-wide screening; primary-text checks are specifically identified, not asserted for all reports.",
+  "decisions": [
+    {
+      "report_id": "ARCH01422",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "background-only",
+      "reason": "The note explicitly excludes background scales from tools applied in this study."
+    },
+    {
+      "report_id": "ARCH01422",
+      "domain": "self_report",
+      "label": "PANAS",
+      "action": "exclude-positive",
+      "category": "background-only",
+      "reason": "The note explicitly excludes background scales from tools applied in this study."
+    },
+    {
+      "report_id": "ARCH01448",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "background-only",
+      "reason": "Introductory VAS/SAM examples are explicitly not this experiment’s measures."
+    },
+    {
+      "report_id": "ARCH01448",
+      "domain": "self_report",
+      "label": "VAS",
+      "action": "exclude-positive",
+      "category": "background-only",
+      "reason": "Introductory VAS/SAM examples are explicitly not this experiment’s measures."
+    },
+    {
+      "report_id": "R01464",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "future-use",
+      "reason": "SAM is proposed for future work, not applied."
+    },
+    {
+      "report_id": "R01702",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01698",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01821",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01564",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R02272",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R00209",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01942",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01943",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01396",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R01403",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The source note explicitly says the named SAM assessment/results were not applied or reported."
+    },
+    {
+      "report_id": "R00060",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "Coordinated negation covers both scales; behavioral tasks are separate."
+    },
+    {
+      "report_id": "R00060",
+      "domain": "self_report",
+      "label": "NASA-TLX",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "Coordinated negation covers both scales; behavioral tasks are separate."
+    },
+    {
+      "report_id": "R01906",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "Coordinated negation covers both scales and independent affect labels."
+    },
+    {
+      "report_id": "R01906",
+      "domain": "self_report",
+      "label": "POMS",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "Coordinated negation covers both scales and independent affect labels."
+    },
+    {
+      "report_id": "EK1252",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "different-construct",
+      "reason": "A circumplex/custom semantic-differential questionnaire is explicitly not SAM."
+    },
+    {
+      "report_id": "R01859",
+      "domain": "self_report",
+      "label": "SAM",
+      "action": "exclude-positive",
+      "category": "different-construct",
+      "reason": "A circumplex/custom semantic-differential questionnaire is explicitly not SAM."
+    },
+    {
+      "report_id": "ARCH09423",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R01752",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R01541",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R01195",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R01702",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R02272",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R01948",
+      "domain": "preprocessing",
+      "label": "ICA",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "ICA is explicitly not performed/reported, or only recommended without a documented applied pipeline."
+    },
+    {
+      "report_id": "R01188",
+      "domain": "preprocessing",
+      "label": "Filtreleme",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The note states the applied filtering details/pipeline are not reported; the name alone is not an applied procedure."
+    },
+    {
+      "report_id": "R01541",
+      "domain": "preprocessing",
+      "label": "Filtreleme",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The note states the applied filtering details/pipeline are not reported; the name alone is not an applied procedure."
+    },
+    {
+      "report_id": "R01195",
+      "domain": "preprocessing",
+      "label": "Filtreleme",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The note states the applied filtering details/pipeline are not reported; the name alone is not an applied procedure."
+    },
+    {
+      "report_id": "R01190",
+      "domain": "software",
+      "label": "R / RStudio",
+      "action": "exclude-positive",
+      "category": "lexical-collision",
+      "reason": "R–R denotes cardiac intervals, not the R statistical environment."
+    },
+    {
+      "report_id": "R01597",
+      "domain": "software",
+      "label": "EEGLAB",
+      "action": "exclude-positive",
+      "category": "reference-only",
+      "reason": "Software occurs in references; the note explicitly withholds an applied-use claim."
+    },
+    {
+      "report_id": "R01597",
+      "domain": "software",
+      "label": "Cartool",
+      "action": "exclude-positive",
+      "category": "reference-only",
+      "reason": "Software occurs in references; the note explicitly withholds an applied-use claim."
+    },
+    {
+      "report_id": "R02591",
+      "domain": "software",
+      "label": "MATLAB",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The note explicitly states these EEG-processing environments are not reported; R is separately documented."
+    },
+    {
+      "report_id": "R02591",
+      "domain": "software",
+      "label": "Python",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The note explicitly states these EEG-processing environments are not reported; R is separately documented."
+    },
+    {
+      "report_id": "R02591",
+      "domain": "software",
+      "label": "EEGLAB",
+      "action": "exclude-positive",
+      "category": "qualified-or-negative",
+      "reason": "The note explicitly states these EEG-processing environments are not reported; R is separately documented."
+    },
+    {
+      "report_id": "ARCH00587",
+      "domain": "feature",
+      "label": "Üretici indisi / metrik",
+      "action": "exclude-positive",
+      "category": "different-data-layer",
+      "reason": "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+    },
+    {
+      "report_id": "ARCH11721",
+      "domain": "feature",
+      "label": "Üretici indisi / metrik",
+      "action": "exclude-positive",
+      "category": "different-data-layer",
+      "reason": "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+    },
+    {
+      "report_id": "R01541",
+      "domain": "feature",
+      "label": "Üretici indisi / metrik",
+      "action": "exclude-positive",
+      "category": "different-data-layer",
+      "reason": "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+    },
+    {
+      "report_id": "R01758",
+      "domain": "feature",
+      "label": "Üretici indisi / metrik",
+      "action": "exclude-positive",
+      "category": "different-data-layer",
+      "reason": "Band summaries or author-calculated indices are not proprietary psychological vendor indices."
+    },
+    {
+      "report_id": "ARCH00587",
+      "domain": "output_role",
+      "label": "Üretici indisi / hazır metrik",
+      "action": "exclude-positive",
+      "category": "different-data-layer",
+      "reason": "Ready-made spectral band values do not establish a proprietary psychological index."
+    },
+    {
+      "report_id": "R01758",
+      "domain": "output_role",
+      "label": "Üretici indisi / hazır metrik",
+      "action": "exclude-positive",
+      "category": "different-data-layer",
+      "reason": "Ready-made spectral band values do not establish a proprietary psychological index."
+    },
+    {
+      "report_id": "R01771",
+      "domain": "feature",
+      "label": "ERP / VEP",
+      "action": "exclude-positive",
+      "category": "term-not-operationalized",
+      "reason": "The note distinguishes loose ERP terminology from the reported PSD/topographic output."
+    },
+    {
+      "report_id": "R00205",
+      "domain": "feature",
+      "label": "ERP / VEP",
+      "action": "exclude-positive",
+      "category": "lexical-collision",
+      "reason": "N2 is a sleep stage here, not the N2 event-related component."
+    },
+    {
+      "report_id": "R01512",
+      "domain": "feature",
+      "label": "ERP / VEP",
+      "action": "exclude-positive",
+      "category": "background-only",
+      "reason": "LPP/LPT models motivate a theoretical controller; an event-locked LPP measurement is not demonstrated."
+    },
+    {
+      "report_id": "R01609",
+      "domain": "feature",
+      "label": "Frontal alfa asimetrisi",
+      "action": "exclude-positive",
+      "category": "not-operationalizable",
+      "reason": "The single-channel note explicitly states that FAA cannot be calculated."
+    },
+    {
+      "report_id": "ARCH01448",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH02343",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH02400",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH06306",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH09135",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH09234",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH09423",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH09488",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH11721",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "HAM008",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "N21",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "R00060",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "R01564",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "R01943",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "R01906",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "R01396",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "no-applied-outcome",
+      "reason": "The note does not support an analyzed self-report outcome in the study: background, future, not measured/reported, or collected but unanalyzed."
+    },
+    {
+      "report_id": "ARCH02765",
+      "domain": "output_role",
+      "label": "Özbildirim / öznel ölçek",
+      "action": "exclude-positive",
+      "category": "external-dataset",
+      "reason": "DEAP training labels do not establish self-report administered to local participants."
+    }
+  ]
+}

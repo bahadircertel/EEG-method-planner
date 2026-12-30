@@ -1,0 +1,25 @@
+{
+  "version": "0.9.0",
+  "checks": [
+    "public version and active data",
+    "public source traces, code definitions and snapshots visible",
+    "public corrected FAA query returns four",
+    "public original qualified note retained",
+    "public bilingual guide refresh retains choices",
+    "public plan export has correct edition",
+    "public mobile guide has no page overflow",
+    "public tested offline paths make no network request",
+    "review version and active data",
+    "review source traces, code definitions and snapshots visible",
+    "review corrected FAA query returns four",
+    "review original qualified note retained",
+    "review bilingual guide refresh retains choices",
+    "review plan export has correct edition",
+    "review mobile guide has no page overflow",
+    "review tested offline paths make no network request"
+  ],
+  "edition_semantics_equal": true,
+  "errors": [],
+  "passed": true,
+  "scope": "Developer checks of packaging, corrected annotations, guides and export equivalence; not scientific annotation accuracy or user utility."
+}

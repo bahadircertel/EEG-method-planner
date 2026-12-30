@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "scope": "Four purposively selected traces spanning feature/software/self-report labels and a formula ambiguity. Four report-label edits; no independent validation or error-rate estimate.",
   "traces": [
     {

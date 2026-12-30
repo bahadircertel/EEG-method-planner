@@ -15,7 +15,7 @@ for(const [field,answer] of [['software','software'],['feature','feature'],['out
   test(`positive method set ${field}/${label}`,()=>assert.deepEqual(E.filterReports(B,{[answer]:label}).map(r=>r.id).sort(),B.reports.filter(r=>r.methods[field].includes(label)).map(r=>r.id).sort()));
  }
 }
-test('EEGLAB anchor is preserved',()=>assert.equal(E.filterReports(B,{software:'EEGLAB'}).length,97));
+test('EEGLAB anchor is preserved',()=>assert.equal(E.filterReports(B,{software:'EEGLAB'}).length,95));
 for(const topic of ['',...Object.keys(E.TOPICS)]){
  const rows=E.filterReports(B,{topic});const p=E.plan(B,{topic});
  test(`distribution conservation ${topic}`,()=>{for(const k of ['family','presentation','activity']){const d=p.distributions[k];assert.equal(d.items.reduce((n,x)=>n+x.count,0),rows.length);assert.equal(d.known+d.missing,rows.length);}for(const k of ['software','feature','output','selfReport']){const d=p.distributions[k];assert.equal(d.known+d.missing,rows.length);for(const x of d.items){assert(x.count<=rows.length);assert(x.percent>=0&&x.percent<=100);}}});
@@ -25,14 +25,14 @@ test('All-topic matrix memberships 958',()=>assert.equal(E.matrix(B.reports).cel
 test('Posture unknown keeps activity unfiltered',()=>{assert.equal(E.filterReports(B,{posture:'walking'}).length,370);assert(E.plan(B,{posture:'walking'}).notices.some(x=>x.id==='window-open'));});
 test('Fixed postures are never presented as separate coded cohorts',()=>{for(const posture of ['sitting','standing','lying']){assert.equal(E.filterReports(B,{posture,window:'during'}).length,248);assert(E.plan(B,{posture,window:'during'}).notices.some(x=>x.id==='posture-resolution'));}});
 test('Zero matches remain zero',()=>{const p=E.plan(B,{topic:'W',presentation:'AUD',software:'EEGLAB'});assert.equal(p.reportIds.length,0);assert.equal(p.sample.median,null);assert(p.notices.some(x=>x.id==='no-match'));assert(p.relaxations.every(x=>x.count>=0));assert(p.profiles.every(x=>x.familyReports===0));});
-test('Sample field missingness preserved',()=>{assert.equal(E.sample(B.reports,'n0').available,333);assert.equal(E.sample(B.reports,'n1').available,146);assert.equal(E.sample([],'n0').median,null);});
+test('Sample field missingness preserved',()=>{assert.equal(E.sample(B.reports,'n0').available,333);assert.equal(E.sample(B.reports,'n1').available,147);assert.equal(E.sample([],'n0').median,null);});
 test('Nominal F3/F4 checks: EPOC X versus Insight/Muse',()=>{const p=E.plan(B,{goal:'faa',pair:'F3/F4'});assert.equal(p.profiles.find(x=>x.name==='EMOTIV EPOC X').check,'pair-present');assert.equal(p.profiles.find(x=>x.name==='EMOTIV Insight').check,'pair-absent');assert.equal(p.profiles.find(x=>x.name==='Muse 2').check,'pair-absent');assert.equal(p.profiles.find(x=>x.name==='OpenBCI Cyton').check,'montage-check');});
 test('Fp1/Fp2 is not substituted for F3/F4',()=>assert.equal(E.plan(B,{goal:'faa',pair:'Fp1/Fp2'}).profiles.find(x=>x.name==='EMOTIV EPOC X').check,'pair-absent'));
 test('ERP and vendor indices conflict',()=>{const p=E.plan(B,{goal:'erp',dataAccess:'vendor'});assert(p.notices.some(x=>x.id==='target-data-conflict'));assert(!p.platforms.some(x=>x.name==='MNE-Python'));});
 test('Raw EEG platforms remain conditional candidates',()=>{const p=E.plan(B,{goal:'erp',dataAccess:'raw'});assert.deepEqual(p.platforms.map(x=>x.name),['MNE-Python','EEGLAB']);});
 test('Selected profile does not manufacture a report-level model filter',()=>assert.equal(E.filterReports(B,{profile:'EMOTIV Insight'}).length,370));
 test('Profile family conflict explained',()=>assert(E.plan(B,{profile:'EMOTIV Insight',family:'Muse'}).notices.some(x=>x.id==='profile-family-conflict')));
-test('Dataset versions distinguish common and derivative coding',()=>{assert.equal(B.provenance.source_release,'V47');assert(B.provenance.coding_scope.includes('provisional'));assert.equal(B.evidence.length,4219);assert.equal(B.source_notes.length,3519);});
+test('Dataset versions distinguish common and derivative coding',()=>{assert.equal(B.provenance.source_release,'V47');assert(B.provenance.coding_scope.includes('provisional'));assert.equal(B.evidence.length,4291);assert.equal(B.source_notes.length,3519);});
 const sourceIds=new Set(B.source_notes.map(n=>n.note_id)),recordIds=new Set(B.reports.map(r=>r.id));
 test('All derivative evidence points to an existing report/note',()=>{for(const e of B.evidence){assert(recordIds.has(e.id));assert(sourceIds.has(e.note_id));}});
 test('Negative mention retained but excluded from positive FAA labels',()=>{const r=B.reports.find(x=>x.id==='R01139');assert(B.evidence.some(e=>e.id===r.id&&/asimetri/i.test(e.label)));assert(!r.methods.feature.some(x=>/asimetr/i.test(x)));});

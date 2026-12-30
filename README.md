@@ -1,29 +1,31 @@
-# EEG Method Planner v0.8.0
+# EEG Method Planner v0.9.0
 
-Browser-based, evidence-linked method planning for architectural EEG research. Open index.html offline or visit https://bahadircertel.github.io/EEG-method-planner/ . English is the default; Turkish is available. No account, API key, Python or server is needed to use the app.
+Browser-based method planning for architectural EEG research. Open index.html offline or visit https://bahadircertel.github.io/EEG-method-planner/ . English is the default; Turkish is available. No account or installation is required for the delivered HTML.
 
-The application separates descriptive report frequencies, nominal technical checks and unresolved research decisions. It does not record or analyze EEG, train a classifier, select an optimal device or calculate a required sample size.
+The tool separates descriptive report frequencies, nominal channel checks and unresolved design decisions. It does not analyze EEG, identify an optimal device or determine a required sample size.
 
-## Evidence and version boundaries
+## Evidence and audit boundaries
 
-The immutable v0.3.0 archive contains 370 mapped reports. Active annotations v0.3.1 apply four explicit report-label corrections; common fields and report membership are unchanged. Its 494-record bibliographic catalogue is distinct from two auxiliary software documents (496 source objects). The 21 archived nominal profiles are illustrative; verify current montage, license, format and pilot performance. Detailed method annotations remain provisional. Eleven AI-assisted source checks cover selected clauses in twenty of 46 catalogue entries, not independent expert validation.
+The immutable v0.3.0 archive preserves 370 mapped reports. Versioned v0.3.1 corrections are followed by the active v0.3.2 audit. All 4,219 previous evidence records were screened; 670 existing flagged/sensitive witnesses were reviewed in their full archive-note context. There are 178 report-label changes across 127 reports (112 removals/qualifications and 66 additions), 72 new supporting witnesses and one primary-source correction of R02398 analyzed n to 74. The active layer contains 4,291 evidence records, 232 definitions and 3,519 retained notes. Detailed codes remain provisional: this AI-assisted archive-note audit is neither independent second coding nor a fresh primary-PDF review of every report.
 
-## Core planning behavior
+Theme, presentation and activity were compared alongside ten other common fields: 370 labels and 4,810 values agree between the actual V47 source workbook and the frozen archive. The active sample correction is separately declared. Historical and current hashes are retained. The 494-record bibliographic catalogue differs from the 496 source objects, which include two software documents. The 21 nominal device profiles are illustrative; verify current montage, access, formats and pilot behavior.
 
-- The selected nominal model check is retained in the plan and export even outside the chosen literature family.
-- Mixed experimental designs receive a reminder about within-participant dependence, between-group factors and interactions.
-- Four developer-defined examples return 85 / 18 / 0 / 17 reports. The 85-report category combines light, color, window and openness.
-- Four positive-code comparisons return 85→4, 18→3, 250→3 and 148→6. Base and filtered queries can be loaded separately; absent coding is not non-use.
-- JSON schema eeg-method-plan/0.5 adds selectedDeviceCheck while preserving application/data versions and active rule identifiers.
+## Current behavior
 
-## Reproduce and inspect
+- Four scenarios return 85 / 18 / 0 / 17 reports.
+- Four provisional-code sensitivity examples return 85→4, 18→3, 250→3 and 148→3. Missing coding does not establish method non-use.
+- A selected device remains checked and exported even outside the chosen literature family. Pair-status groups use alphabetical ordering within each group; family frequency does not rank devices.
+- The evidence/data guide displays all 178 changes and preserved source notes.
+- Public and anonymous editions have the same query semantics. Anonymous exports omit the public entry point.
 
-Source modules are in src; data and translations in data. With Python 3, run `python apply_corrections.py`, then `python rebuild.py`; both transformations are deterministic. For an anonymous HTML copy use `python rebuild.py --anonymous --output review/index.html`. The submission package supplies the anonymous copy alongside supplements. Node checks are listed in package.json. Browser checks use Playwright and a local Chrome installation; set EEG_CHROME_PATH when needed. Historical extraction replay is documented in extraction/README.md. The accompanying manuscript package supplies S1 rules, S2 scenarios, S3 checks, S4 extraction S5 a unified Excel workbook, and S6 four primary-source traces with snapshot reconciliation.
+## Reproduce
 
-840 developer engine/acceptance checks, 41 browser workflows and eight language checks passed. Nine deliberately introduced faults were detected. These do not establish independent content accuracy, device performance, user understanding or improved decisions.
+With Python 3 run `python annotation_audit.py`, then `python rebuild.py`. The audit derives historical active v0.3.1 automatically from the frozen archive and explicit inputs if needed. Run `python test_annotation_audit.py` for 129 audit-layer checks. Node checks are listed in package.json. Playwright browser checks require Chrome; EEG_CHROME_PATH can specify it. For an anonymous build: `python rebuild.py --anonymous --output review/index.html`.
 
-## Citation and reuse
+The immutable historical extraction is documented in extraction/README.md. Its evidence counts precede active corrections. S1–S7 in the manuscript package include rules, scenarios, technical evaluation, historical replay, a unified 37-sheet workbook, earlier source traces and the current annotation/field audit.
 
-Developers: Yavuz Bahadır Certel (0000-0001-6800-4719), Hacer Mutlu Danacı (0000-0002-7325-6168). See CITATION.cff. Original code is MIT; authors-owned original data, annotations and documentation are CC BY 4.0. Third-party content is excluded. No Zenodo DOI has been registered.
+841 engine/acceptance checks, 129 audit-layer checks, 41 existing browser workflows, 16 edition/guide regressions, 12 current-audit browser checks and eight language checks passed. Nine deliberately introduced defects were detected. These developer checks do not establish independent annotation accuracy, user benefit or device performance. Eleven AI-assisted catalogue passage checks cover selected clauses in twenty catalogue entries.
 
-Version 0.8.0 adds primary-source/note/code/query traces, a 31-entry common-code guide and explicit source-snapshot records. Q1 now returns four FAA mentions and self-report positive coverage is 85/370. Three false positive labels were removed and one reported ratio-family label added. These targeted AI-assisted corrections do not estimate corpus-wide accuracy. The public and anonymous editions preserve selection semantics; the latter omits author attribution and the public entry point.
+## Citation and licenses
+
+Developers: Yavuz Bahadır Certel (0000-0001-6800-4719), Hacer Mutlu Danacı (0000-0002-7325-6168). See CITATION.cff. Original code is MIT; author-owned original data/annotations/documentation are CC BY 4.0. Third-party content is excluded. No Zenodo DOI has been registered.

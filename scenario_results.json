@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "design": "Developer-defined acceptance scenarios evaluated against the existing coded archive; no human participants, expert agreement, device performance or decision-quality outcome.",
   "checks": 40,
   "failed": 0,
@@ -761,7 +761,7 @@
         {
           "key": "topic",
           "value": "W",
-          "count": 2
+          "count": 1
         },
         {
           "key": "software",
